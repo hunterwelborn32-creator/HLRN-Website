@@ -1246,7 +1246,7 @@ function start(){
   }
   if(!document.querySelector('script[data-hlrn-network-upgrades]')){
     const networkScript=document.createElement("script");
-    networkScript.src=url("assets/network-upgrades.js?v=20261109program");
+    networkScript.src=url("assets/network-upgrades.js?v=20261130reschedule1");
     networkScript.defer=true;
     networkScript.setAttribute("data-hlrn-network-upgrades","");
     document.head.appendChild(networkScript);

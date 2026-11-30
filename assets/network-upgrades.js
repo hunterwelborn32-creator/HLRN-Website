@@ -96,7 +96,7 @@ ready(async function(){
   let schedulesPromise=null;
   let dataPromise=null;
   function loadSchedules(){
-    if(!schedulesPromise) schedulesPromise=cachedJSON("schedule_2026",url("data/schedules-2026.json?v=20261001nx3"),6*60*60*1000);
+    if(!schedulesPromise) schedulesPromise=cachedJSON("schedule_2026_20261130",url("data/schedules-2026.json?v=20261130reschedule1"),6*60*60*1000);
     return schedulesPromise;
   }
   function loadData(){

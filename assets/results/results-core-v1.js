@@ -526,7 +526,7 @@ const mondaySchedule = [
 
     {
         week: 15,
-        date: "2026-11-30",
+        date: "2026-12-07",
         track: "DAYTONA",
         car: "ARCA",
         laps: 100,
@@ -541,7 +541,7 @@ const mondaySchedule = [
 
     {
         week: 16,
-        date: "2026-12-07",
+        date: "2026-12-14",
         track: "TALLADEGA",
         car: "GEN 7",
         laps: 100,

@@ -35,8 +35,8 @@ const SCHEDULES={
     {week:12,date:'2026-11-09',track:'IRACING SUPERSPEEDWAY',car:'TRUCKS',laps:100,tires:'5 SETS',miles:'2.50',banking:'31°',location:'IRACING',type:'SUPERSPEEDWAY',description:'iRacing Superspeedway provides high-speed pack racing with drafting and close side-by-side competition.'},
     {week:13,date:'2026-11-16',track:'KANSAS',car:'GEN 7',laps:175,tires:'5 SETS',miles:'1.50',banking:'15°',location:'KANSAS CITY, KS',type:'TRI-OVAL',description:'Kansas Speedway is a fast 1.5-mile tri-oval where tire wear and changing track conditions can determine the outcome.'},
     {week:14,date:'2026-11-23',track:'LAS VEGAS',car:'TRUCKS',laps:175,tires:'5 SETS',miles:'1.50',banking:'20°',location:'LAS VEGAS, NV',type:'TRI-OVAL',description:'Las Vegas Motor Speedway is a high-speed tri-oval known for long green-flag runs and multiple racing lanes.'},
-    {week:15,date:'2026-11-30',track:'DAYTONA',car:'ARCA',laps:100,tires:'5 SETS',miles:'2.50',banking:'31°',location:'DAYTONA BEACH, FL',type:'TRI-OVAL',description:'Daytona returns for another high-speed superspeedway race where drafting and strategy are critical.'},
-    {week:16,date:'2026-12-07',track:'TALLADEGA',car:'GEN 7',laps:100,tires:'5 SETS',miles:'2.66',banking:'33°',location:'TALLADEGA, AL',type:'SUPERSPEEDWAY',description:'Talladega closes the Monday season with a high-speed season finale where drafting and pack positioning can decide the winner.',finale:true}
+    {week:15,date:'2026-12-07',track:'DAYTONA',car:'ARCA',laps:100,tires:'5 SETS',miles:'2.50',banking:'31°',location:'DAYTONA BEACH, FL',type:'TRI-OVAL',description:'Daytona returns for another high-speed superspeedway race where drafting and strategy are critical.'},
+    {week:16,date:'2026-12-14',track:'TALLADEGA',car:'GEN 7',laps:100,tires:'5 SETS',miles:'2.66',banking:'33°',location:'TALLADEGA, AL',type:'SUPERSPEEDWAY',description:'Talladega closes the Monday season with a high-speed season finale where drafting and pack positioning can decide the winner.',finale:true}
   ]
 };
 

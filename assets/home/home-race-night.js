@@ -43,8 +43,8 @@ const SCHEDULES={
     {week:12,date:"2026-11-09",track:"IRACING SUPERSPEEDWAY",car:"TRUCKS",laps:100},
     {week:13,date:"2026-11-16",track:"KANSAS",car:"GEN 7",laps:175},
     {week:14,date:"2026-11-23",track:"LAS VEGAS",car:"TRUCKS",laps:175},
-    {week:15,date:"2026-11-30",track:"DAYTONA",car:"ARCA",laps:100},
-    {week:16,date:"2026-12-07",track:"TALLADEGA",car:"GEN 7",laps:100,finale:true}
+    {week:15,date:"2026-12-07",track:"DAYTONA",car:"ARCA",laps:100},
+    {week:16,date:"2026-12-14",track:"TALLADEGA",car:"GEN 7",laps:100,finale:true}
   ]
 };
 
