@@ -3218,10 +3218,10 @@ html.hlrn-christmas-2026[data-hlrn-theme="dark"] #hlrn-global-nav .hgn-mini-trac
   box-shadow:none!important;
 }
 html.hlrn-christmas-2026[data-hlrn-theme="light"] #hlrn-global-nav .hgn-mini-track.hgn-header-art {
-  background-image:url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1")!important;
+  background-image:url("homepage-art/HLRN-Christmas-Transparent.webp?v=20261130christmas3")!important;
 }
 html.hlrn-christmas-2026[data-hlrn-theme="dark"] #hlrn-global-nav .hgn-mini-track.hgn-header-art {
-  background-image:url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1")!important;
+  background-image:url("homepage-art/HLRN-Christmas-Transparent.webp?v=20261130christmas3")!important;
 }
 /* Christmas artwork uses a soft edge mask below. */
 html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art::after {
@@ -3502,7 +3502,7 @@ html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-h
   content:""!important;display:block!important;position:absolute!important;
   inset:0!important;margin:auto!important;width:min(100%,var(--christmas-art-width))!important;height:100%!important;
   border:0!important;border-radius:0!important;opacity:1!important;transform:none!important;box-shadow:none!important;
-  background:transparent url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1") center/contain no-repeat!important;
+  background:transparent url("homepage-art/HLRN-Christmas-Transparent.webp?v=20261130christmas3") center/contain no-repeat!important;
   -webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 91%,transparent)!important;
   -webkit-mask-composite:source-in!important;
   mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 91%,transparent)!important;
@@ -3610,4 +3610,18 @@ html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body
 @media(max-width:390px){
  html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body.hlrn-foundation #hlrn-global-nav .hgn-inner {gap:5px!important;}
  html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body.hlrn-foundation #hlrn-global-nav .hgn-mini-track.hgn-header-art {width:52vw!important;flex-basis:52vw!important;height:50px!important;--christmas-art-width:150px;}
+}
+
+/* Transparent Christmas emblem: full artwork, no scenery, fade or cropping. */
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art,
+html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body.hlrn-foundation #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+  background:transparent url("homepage-art/HLRN-Christmas-Transparent.webp?v=20261130christmas3") center center/contain no-repeat!important;
+  -webkit-mask-image:none!important;mask-image:none!important;
+  opacity:1!important;overflow:visible!important;
+  filter:none!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art::before,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art::after,
+html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body.hlrn-foundation #hlrn-global-nav .hgn-mini-track.hgn-header-art::before,html.hlrn-christmas-2026.hlrn-shell-ready[data-hlrn-route][data-hlrn-theme] body.hlrn-foundation #hlrn-global-nav .hgn-mini-track.hgn-header-art::after{
+  content:none!important;display:none!important;
 }
