@@ -3202,3 +3202,313 @@ html.hlrn-shell-ready[data-hlrn-route]:not([data-hlrn-route="home"]):not([data-h
   html.hlrn-shell-ready[data-hlrn-route="drivers"][data-hlrn-theme] body.hlrn-foundation .roster-tools:has(#search) > * { width:100%!important; min-width:0!important; grid-column:1!important; grid-row:auto!important; }
   html.hlrn-shell-ready[data-hlrn-route="drivers"][data-hlrn-theme] body.hlrn-foundation .roster-title { white-space:normal!important; }
 }
+
+/* HLRN CHRISTMAS 2026 — November 30 through December 31, Eastern Time. */
+html.hlrn-christmas-2026[data-hlrn-theme="light"] #hlrn-global-nav .hgn-mini-track.hgn-header-art,
+html.hlrn-christmas-2026[data-hlrn-theme="dark"] #hlrn-global-nav .hgn-mini-track.hgn-header-art {
+  display:block!important;
+  opacity:1!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  background-color:transparent!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme="light"] #hlrn-global-nav .hgn-mini-track.hgn-header-art {
+  background-image:url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1")!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme="dark"] #hlrn-global-nav .hgn-mini-track.hgn-header-art {
+  background-image:url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1")!important;
+}
+/* Christmas artwork uses a soft edge mask below. */
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art::after {
+  display:none!important;
+  content:none!important;
+}
+
+/* Christmas navigation styling, active through December 31. */
+html.hlrn-christmas-2026[data-hlrn-theme="light"] #hlrn-global-nav{
+  --hgn-bar:#f5f8fc;--hgn-ink:#142334;--hgn-muted:#3c4b5e;
+  --hgn-tile:#e9eef4;--hgn-line:rgba(56,85,111,.24);
+  --hgn-hover:#dce8e4;--hgn-select:#d9e8e0;
+  --christmas-accent:#b72035;--christmas-bright:#1a7752;
+  background:
+    radial-gradient(ellipse at 18% 0%,rgba(106,158,197,.20),transparent 36%),
+    linear-gradient(105deg,#f9fcff,#eff4f8 54%,#e8f0ee)!important;
+  border-top:3px solid #b72035!important;
+  border-bottom:1px solid #9eb5c1!important;
+  box-shadow:0 7px 24px rgba(28,53,78,.12)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme="dark"] #hlrn-global-nav{
+  --hgn-bar:#0b1520;--hgn-ink:#f0f7ff;--hgn-muted:#c6d6e4;
+  --hgn-tile:#152332;--hgn-line:rgba(145,188,212,.25);
+  --hgn-hover:#203e36;--hgn-select:#253c38;
+  --christmas-accent:#ee5961;--christmas-bright:#71d6a4;
+  background:
+    radial-gradient(ellipse at 16% -45%,rgba(57,119,157,.27),transparent 53%),
+    linear-gradient(110deg,#09131f,#101e29 52%,#09151b)!important;
+  border-top:3px solid #d73345!important;
+  border-bottom:1px solid #325c50!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.34)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav::after{
+  height:2px!important;
+  opacity:1!important;
+  background:linear-gradient(90deg,#c92038 0%,#238254 30%,#e6f2ff 51%,#299666 76%,#b51f36 100%)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-inner{
+  width:min(100%,1840px)!important;
+  min-height:74px!important;
+  padding-inline:clamp(12px,1.3vw,24px)!important;
+  gap:clamp(7px,.65vw,13px)!important;
+  flex-wrap:nowrap!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-brand{
+  flex:0 1 auto!important;
+  min-width:0!important;
+  margin-right:clamp(3px,.45vw,9px)!important;
+  padding-right:clamp(4px,.55vw,12px)!important;
+  border-right:1px solid var(--hgn-line)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+  flex:0 0 clamp(280px,18vw,340px)!important;
+  width:clamp(280px,18vw,340px)!important;
+  height:64px!important;
+  background-position:center!important;
+  background-size:contain!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links{
+  flex:1 1 0!important;
+  min-width:0!important;
+  align-items:center!important;
+  align-self:stretch!important;
+  justify-content:space-between!important;
+  gap:clamp(2px,.2vw,6px)!important;
+  padding:0!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap>.hgn-more-btn{
+  flex:0 1 auto!important;
+  min-width:0!important;
+  height:41px!important;
+  min-height:41px!important;
+  padding:0 clamp(6px,.54vw,11px)!important;
+  color:var(--hgn-muted)!important;
+  border:1px solid transparent!important;
+  border-radius:9px!important;
+  font-size:clamp(9px,.53vw,11px)!important;
+  font-weight:900!important;
+  letter-spacing:.015em!important;
+  background:transparent!important;
+  text-shadow:none!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link:hover,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap>.hgn-more-btn:hover,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link:focus-visible,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap>.hgn-more-btn:focus-visible{
+  color:var(--hgn-ink)!important;
+  background:var(--hgn-hover)!important;
+  border-color:var(--hgn-line)!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link.active,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap.active>.hgn-more-btn{
+  color:var(--hgn-ink)!important;
+  background:var(--hgn-select)!important;
+  border:1px solid var(--christmas-accent)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 3px 11px rgba(16,77,49,.12)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link.active::after,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap.active>.hgn-more-btn::after{
+  background:var(--christmas-accent)!important;
+  height:2px!important;
+  bottom:4px!important;
+  left:12px!important;
+  right:12px!important;
+  box-shadow:none!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-menu,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-account-panel{
+  background:var(--hgn-bar)!important;
+  color:var(--hgn-ink)!important;
+  border:1px solid var(--hgn-line)!important;
+  border-top:3px solid var(--christmas-accent)!important;
+  border-radius:12px!important;
+  box-shadow:0 18px 40px rgba(7,20,34,.25)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-item,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-account-title,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-account-name{
+  color:var(--hgn-ink)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-item:hover,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-item:focus-visible{
+  background:var(--hgn-hover)!important;
+  color:var(--hgn-ink)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-login,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-menu{
+  flex-shrink:0!important;
+  min-height:40px!important;height:40px!important;
+  border:1px solid var(--hgn-line)!important;
+  border-radius:9px!important;
+  background:var(--hgn-tile)!important;
+  color:var(--hgn-ink)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-login{
+  flex:0 1 130px!important;
+  width:auto!important;
+  min-width:76px!important;
+  max-width:130px!important;
+  padding-inline:9px!important;
+  font-size:9px!important;
+  text-overflow:ellipsis!important;
+  overflow:hidden!important;
+  letter-spacing:0!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle{
+  flex:0 0 122px!important;
+  min-width:122px!important;width:122px!important;
+  gap:7px!important;
+  padding-inline:7px!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle .hgn-theme-label{
+  font-size:9px!important;
+  color:var(--hgn-ink)!important;
+  -webkit-text-fill-color:var(--hgn-ink)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle .hgn-theme-status{
+  color:var(--hgn-muted)!important;
+  -webkit-text-fill-color:var(--hgn-muted)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-switch{
+  background:#385467!important;
+  border:1px solid #6b8ba0!important;
+  box-shadow:inset 0 1px 3px rgba(0,0,0,.24)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle[aria-checked="true"] .hgn-theme-switch{
+  background:#258351!important;
+  border-color:#71d6a4!important;
+  box-shadow:0 0 10px rgba(37,131,81,.24)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle[aria-checked="true"] .hgn-theme-knob{
+  background:#f3f9ff!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-login:hover,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle:hover,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-menu:hover{
+  background:var(--hgn-hover)!important;
+  border-color:var(--christmas-accent)!important;
+  color:var(--hgn-ink)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav :is(.hgn-brand,.hgn-link,.hgn-login,.hgn-theme-toggle,.hgn-menu,.hgn-more-btn,.hgn-more-item):focus-visible{
+  outline:2px solid var(--christmas-bright)!important;
+  outline-offset:2px!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile.open,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile-more-menu.open{
+  background:var(--hgn-bar)!important;
+  border-color:var(--hgn-line)!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile.open :is(a,button),
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile-more-menu a{
+  background:var(--hgn-tile)!important;
+  border:1px solid var(--hgn-line)!important;
+  color:var(--hgn-ink)!important;
+  border-radius:9px!important;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile.open a.active,
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mobile-more-menu a.active{
+  background:var(--hgn-select)!important;
+  border-color:var(--christmas-accent)!important;
+}
+@media(min-width:1281px) and (max-width:1510px){
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-inner{gap:7px!important;padding-inline:10px!important;}
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+    flex-basis:clamp(232px,18vw,273px)!important;
+    width:clamp(232px,18vw,273px)!important;
+    height:60px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-links>.hgn-link,
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-more-wrap>.hgn-more-btn{
+    padding-inline:5px!important;
+    font-size:9px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-login{
+    max-width:112px!important;font-size:8px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle{
+    flex-basis:112px!important;min-width:112px!important;width:112px!important;
+    padding-inline:5px!important;
+  }
+}
+@media(max-width:1280px){
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-inner{
+    min-height:66px!important;gap:10px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+    flex-basis:clamp(240px,29vw,330px)!important;
+    width:clamp(240px,29vw,330px)!important;
+    height:60px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle{
+    order:90!important;flex-basis:116px!important;
+    width:116px!important;min-width:116px!important;
+    margin-left:auto!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-menu{
+    order:100!important;flex:0 0 42px!important;width:42px!important;
+    margin-left:0!important;
+  }
+}
+@media(max-width:760px){
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-inner{
+    min-height:60px!important;gap:7px!important;padding-inline:8px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-brand{
+    margin-right:0!important;padding-right:0!important;border-right:0!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+    flex-basis:min(53vw,280px)!important;
+    width:min(53vw,280px)!important;
+    height:53px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle{
+    flex:0 0 52px!important;width:52px!important;min-width:52px!important;
+    padding:5px!important;margin-left:auto!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-theme-toggle .hgn-theme-copy{display:none!important}
+}
+@media(max-width:390px){
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+    flex-basis:54vw!important;width:54vw!important;height:50px!important;
+  }
+  html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-inner{gap:5px!important}
+}
+
+
+/* Preserve the full 3:1 artwork; fade the actual image, not the nav controls. */
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{
+  position:relative!important;background-image:none!important;overflow:visible!important;
+  --christmas-art-width:192px;
+}
+html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art::before{
+  content:""!important;display:block!important;position:absolute!important;
+  inset:0!important;margin:auto!important;width:min(100%,var(--christmas-art-width))!important;height:100%!important;
+  border:0!important;border-radius:0!important;opacity:1!important;transform:none!important;box-shadow:none!important;
+  background:transparent url("homepage-art/HLRN-Christmas-Nav.webp?v=20261130christmas1") center/contain no-repeat!important;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 91%,transparent)!important;
+  -webkit-mask-composite:source-in!important;
+  mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 91%,transparent)!important;
+  mask-composite:intersect!important;
+  pointer-events:none!important;
+}
+@media(max-width:1510px){html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{--christmas-art-width:180px;}}
+@media(max-width:760px){html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{--christmas-art-width:159px;}}
+@media(max-width:390px){html.hlrn-christmas-2026[data-hlrn-theme] #hlrn-global-nav .hgn-mini-track.hgn-header-art{--christmas-art-width:150px;}}
