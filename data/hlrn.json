@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:30:52.973Z",
+  "generatedAt": "2026-12-04T13:15:40.492Z",
   "leagues": {
     "sunday": {
       "drivers": [
@@ -34280,551 +34280,642 @@
   "hosted": {
     "latest": {
       "track": "Talladega Superspeedway",
-      "date": "11/29/2026",
-      "totalLaps": "75",
-      "cautions": "5",
-      "totalIncidents": 553,
-      "winner": "Brian Hennings",
-      "winnerCarNumber": "74",
-      "winnerCar": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+      "date": "12/3/2026",
+      "totalLaps": "77",
+      "cautions": "6",
+      "totalIncidents": 673,
+      "winner": "Hunter Welborn",
+      "winnerCarNumber": "66",
+      "winnerCar": "NASCAR Cup Series Next Gen Ford Mustang",
       "results": [
         {
           "position": "1",
-          "driver": "Brian Hennings",
-          "carNumber": "74",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "4",
-          "laps": "75",
-          "lapsLed": "12",
-          "incidents": "9",
-          "bestLap": "0:48.937",
-          "averageLap": "1:06.042",
-          "iRating": "4076"
+          "driver": "Hunter Welborn",
+          "carNumber": "66",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "11",
+          "laps": "77",
+          "lapsLed": "22",
+          "incidents": "2",
+          "bestLap": "0:48.485",
+          "averageLap": "1:08.982",
+          "iRating": "1453"
         },
         {
           "position": "2",
-          "driver": "Bradley Asbury",
-          "carNumber": "7",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "27",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "16",
-          "bestLap": "0:48.492",
-          "averageLap": "1:06.043",
-          "iRating": "1093"
+          "driver": "Justin X Johnson",
+          "carNumber": "10",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "22",
+          "laps": "77",
+          "lapsLed": "7",
+          "incidents": "12",
+          "bestLap": "0:48.585",
+          "averageLap": "1:08.983",
+          "iRating": "2629"
         },
         {
           "position": "3",
-          "driver": "Chris Waldron",
-          "carNumber": "3",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "17",
-          "laps": "75",
+          "driver": "Easton Collins",
+          "carNumber": "63",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "25",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "30",
-          "bestLap": "0:48.577",
-          "averageLap": "1:06.045",
-          "iRating": "3907"
+          "incidents": "20",
+          "bestLap": "0:48.419",
+          "averageLap": "1:08.983",
+          "iRating": "1183"
         },
         {
           "position": "4",
-          "driver": "Joseph Dye Jr",
-          "carNumber": "45",
+          "driver": "Dean Howard",
+          "carNumber": "39",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "29",
-          "laps": "75",
+          "start": "47",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "24",
-          "bestLap": "0:48.725",
-          "averageLap": "1:06.046",
-          "iRating": "2670"
+          "incidents": "20",
+          "bestLap": "0:49.011",
+          "averageLap": "1:08.983",
+          "iRating": "1288"
         },
         {
           "position": "5",
-          "driver": "Trevor Kelley",
-          "carNumber": "36",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "15",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "24",
-          "bestLap": "0:48.626",
-          "averageLap": "1:06.054",
-          "iRating": "2077"
-        },
-        {
-          "position": "6",
-          "driver": "Tommy Rogers",
-          "carNumber": "34",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "12",
-          "laps": "75",
-          "lapsLed": "20",
-          "incidents": "12",
-          "bestLap": "0:48.948",
-          "averageLap": "1:06.067",
-          "iRating": "1798"
-        },
-        {
-          "position": "7",
-          "driver": "Logan Banks",
-          "carNumber": "14",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "36",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "17",
-          "bestLap": "0:48.626",
-          "averageLap": "1:06.068",
-          "iRating": "1429"
-        },
-        {
-          "position": "8",
-          "driver": "Gerry Bergeron",
-          "carNumber": "42",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "30",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "8",
-          "bestLap": "0:48.806",
-          "averageLap": "1:06.081",
-          "iRating": "2578"
-        },
-        {
-          "position": "10",
-          "driver": "Doug Helfer",
-          "carNumber": "64",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "6",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "10",
-          "bestLap": "0:48.612",
-          "averageLap": "1:06.165",
-          "iRating": "1093"
-        },
-        {
-          "position": "11",
-          "driver": "Steven Harris10",
-          "carNumber": "44",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "25",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "34",
-          "bestLap": "0:48.795",
-          "averageLap": "1:06.266",
-          "iRating": "1413"
-        },
-        {
-          "position": "12",
-          "driver": "Jerry Fassett",
-          "carNumber": "71",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "37",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "12",
-          "bestLap": "0:48.466",
-          "averageLap": "1:06.284",
-          "iRating": "1345"
-        },
-        {
-          "position": "13",
-          "driver": "Jim Segredo",
-          "carNumber": "21",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "7",
-          "laps": "75",
-          "lapsLed": "3",
-          "incidents": "5",
-          "bestLap": "0:48.935",
-          "averageLap": "1:06.346",
-          "iRating": "1272"
-        },
-        {
-          "position": "14",
-          "driver": "Dylan Guffey",
-          "carNumber": "8",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "21",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "26",
-          "bestLap": "0:48.781",
-          "averageLap": "1:06.348",
-          "iRating": "1219"
-        },
-        {
-          "position": "15",
-          "driver": "Brian Duncan3",
-          "carNumber": "13",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "5",
-          "laps": "75",
-          "lapsLed": "0",
-          "incidents": "23",
-          "bestLap": "0:48.641",
-          "averageLap": "1:06.384",
-          "iRating": "1005"
-        },
-        {
-          "position": "16",
           "driver": "John Miles4",
           "carNumber": "69",
           "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "8",
-          "laps": "75",
-          "lapsLed": "2",
+          "start": "39",
+          "laps": "77",
+          "lapsLed": "7",
+          "incidents": "8",
+          "bestLap": "0:48.541",
+          "averageLap": "1:08.984",
+          "iRating": "2164"
+        },
+        {
+          "position": "6",
+          "driver": "BJ Bodnar",
+          "carNumber": "46",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "48",
+          "laps": "77",
+          "lapsLed": "0",
           "incidents": "24",
-          "bestLap": "0:48.847",
-          "averageLap": "1:06.394",
-          "iRating": "2125"
+          "bestLap": "0:48.931",
+          "averageLap": "1:08.984",
+          "iRating": "1103"
+        },
+        {
+          "position": "7",
+          "driver": "Evan Fuqua",
+          "carNumber": "75",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "13",
+          "laps": "77",
+          "lapsLed": "1",
+          "incidents": "16",
+          "bestLap": "0:48.517",
+          "averageLap": "1:08.985",
+          "iRating": "1405"
+        },
+        {
+          "position": "8",
+          "driver": "Jeremy Grossnickle",
+          "carNumber": "38",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "14",
+          "laps": "77",
+          "lapsLed": "0",
+          "incidents": "8",
+          "bestLap": "0:48.772",
+          "averageLap": "1:08.985",
+          "iRating": "3385"
+        },
+        {
+          "position": "9",
+          "driver": "Dylan Guffey",
+          "carNumber": "42",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "46",
+          "laps": "77",
+          "lapsLed": "0",
+          "incidents": "21",
+          "bestLap": "0:48.746",
+          "averageLap": "1:08.985",
+          "iRating": "1347"
+        },
+        {
+          "position": "10",
+          "driver": "Jt Huskins",
+          "carNumber": "45",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "17",
+          "laps": "77",
+          "lapsLed": "0",
+          "incidents": "16",
+          "bestLap": "0:48.660",
+          "averageLap": "1:08.986",
+          "iRating": "1274"
+        },
+        {
+          "position": "11",
+          "driver": "Tommy Rogers",
+          "carNumber": "34",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "10",
+          "laps": "77",
+          "lapsLed": "4",
+          "incidents": "9",
+          "bestLap": "0:48.597",
+          "averageLap": "1:08.986",
+          "iRating": "1798"
+        },
+        {
+          "position": "12",
+          "driver": "Trevor Haley",
+          "carNumber": "12",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "8",
+          "laps": "77",
+          "lapsLed": "16",
+          "incidents": "14",
+          "bestLap": "0:48.586",
+          "averageLap": "1:08.986",
+          "iRating": "4382"
+        },
+        {
+          "position": "13",
+          "driver": "Austin Grewell",
+          "carNumber": "40",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "29",
+          "laps": "77",
+          "lapsLed": "1",
+          "incidents": "20",
+          "bestLap": "0:48.680",
+          "averageLap": "1:08.986",
+          "iRating": "2263"
+        },
+        {
+          "position": "14",
+          "driver": "Gerry Bergeron",
+          "carNumber": "6",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "38",
+          "laps": "77",
+          "lapsLed": "2",
+          "incidents": "25",
+          "bestLap": "0:48.604",
+          "averageLap": "1:08.986",
+          "iRating": "2578"
+        },
+        {
+          "position": "15",
+          "driver": "Donny Beach",
+          "carNumber": "22",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "31",
+          "laps": "77",
+          "lapsLed": "0",
+          "incidents": "12",
+          "bestLap": "0:48.821",
+          "averageLap": "1:08.988",
+          "iRating": "2157"
+        },
+        {
+          "position": "16",
+          "driver": "Dylan Butler",
+          "carNumber": "96",
+          "car": "NASCAR Cup Series Next Gen Toyota Camry",
+          "start": "40",
+          "laps": "77",
+          "lapsLed": "0",
+          "incidents": "21",
+          "bestLap": "0:49.012",
+          "averageLap": "1:08.989",
+          "iRating": "1965"
         },
         {
           "position": "17",
-          "driver": "Gerald Pervall",
-          "carNumber": "99",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "23",
-          "laps": "75",
+          "driver": "Michael Hawkins6",
+          "carNumber": "14",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "20",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "21",
-          "bestLap": "0:49.205",
-          "averageLap": "1:06.400",
-          "iRating": "1508"
+          "incidents": "12",
+          "bestLap": "0:49.496",
+          "averageLap": "1:08.994",
+          "iRating": "1597"
         },
         {
           "position": "18",
-          "driver": "Donny Beach",
-          "carNumber": "11",
+          "driver": "Nathan Santos2",
+          "carNumber": "53",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "26",
-          "laps": "75",
+          "start": "12",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "21",
-          "bestLap": "0:48.949",
-          "averageLap": "1:06.486",
-          "iRating": "2139"
+          "incidents": "26",
+          "bestLap": "0:48.690",
+          "averageLap": "1:09.054",
+          "iRating": "1882"
         },
         {
           "position": "19",
-          "driver": "David Collins8",
-          "carNumber": "707",
+          "driver": "Chris James",
+          "carNumber": "82",
           "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "24",
-          "laps": "75",
+          "start": "4",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "21",
-          "bestLap": "0:48.661",
-          "averageLap": "1:06.499",
-          "iRating": "1048"
+          "incidents": "22",
+          "bestLap": "0:48.337",
+          "averageLap": "1:09.060",
+          "iRating": "5124"
         },
         {
           "position": "20",
-          "driver": "Edward Fiedler",
-          "carNumber": "66",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "20",
-          "laps": "75",
+          "driver": "Kenon Parnell",
+          "carNumber": "71",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "19",
+          "laps": "77",
           "lapsLed": "0",
-          "incidents": "24",
-          "bestLap": "0:48.818",
-          "averageLap": "1:06.539",
-          "iRating": "2441"
+          "incidents": "20",
+          "bestLap": "0:48.885",
+          "averageLap": "1:09.172",
+          "iRating": "1340"
         },
         {
           "position": "21",
-          "driver": "Eric Hayden",
-          "carNumber": "100",
+          "driver": "Craig Rowe",
+          "carNumber": "24",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "16",
-          "laps": "74",
-          "lapsLed": "0",
-          "incidents": "18",
-          "bestLap": "0:48.766",
-          "averageLap": "1:06.271",
-          "iRating": "1988"
+          "start": "6",
+          "laps": "77",
+          "lapsLed": "3",
+          "incidents": "30",
+          "bestLap": "0:48.498",
+          "averageLap": "1:09.221",
+          "iRating": "2778"
         },
         {
           "position": "22",
-          "driver": "Evan Parry",
-          "carNumber": "72",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "3",
-          "laps": "74",
-          "lapsLed": "7",
-          "incidents": "14",
-          "bestLap": "0:48.277",
-          "averageLap": "1:06.272",
-          "iRating": "2327"
+          "driver": "Kevin Dixon2",
+          "carNumber": "9",
+          "car": "NASCAR Cup Series Next Gen Toyota Camry",
+          "start": "9",
+          "laps": "76",
+          "lapsLed": "1",
+          "incidents": "17",
+          "bestLap": "0:48.773",
+          "averageLap": "1:09.256",
+          "iRating": "2528"
         },
         {
           "position": "23",
-          "driver": "Justin Lee Pearson",
-          "carNumber": "58",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "11",
-          "laps": "74",
-          "lapsLed": "0",
-          "incidents": "16",
-          "bestLap": "0:49.044",
-          "averageLap": "1:06.273",
-          "iRating": "3732"
-        },
-        {
-          "position": "24",
-          "driver": "Zane Bierman",
-          "carNumber": "55",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "10",
-          "laps": "74",
-          "lapsLed": "1",
-          "incidents": "10",
-          "bestLap": "0:48.356",
-          "averageLap": "1:06.278",
-          "iRating": "2249"
-        },
-        {
-          "position": "25",
-          "driver": "Cesar Deniz",
-          "carNumber": "54",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "32",
-          "laps": "59",
-          "lapsLed": "0",
-          "incidents": "38",
-          "bestLap": "0:48.479",
-          "averageLap": "1:23.129",
-          "iRating": "2107"
-        },
-        {
-          "position": "26",
-          "driver": "Steven Powers5",
-          "carNumber": "22",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "34",
-          "laps": "58",
-          "lapsLed": "0",
-          "incidents": "17",
-          "bestLap": "0:48.484",
-          "averageLap": "1:02.901",
-          "iRating": "1668"
-        },
-        {
-          "position": "27",
-          "driver": "Kenneth Blackburn",
-          "carNumber": "155",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "35",
-          "laps": "54",
-          "lapsLed": "0",
-          "incidents": "8",
-          "bestLap": "0:49.053",
-          "averageLap": "1:03.490",
-          "iRating": "1572"
-        },
-        {
-          "position": "28",
-          "driver": "Roger Buff Sr",
-          "carNumber": "89",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "1",
-          "laps": "40",
-          "lapsLed": "4",
-          "incidents": "10",
-          "bestLap": "0:48.465",
-          "averageLap": "1:03.022",
-          "iRating": "3124"
-        },
-        {
-          "position": "29",
           "driver": "Brian Hebbard2",
           "carNumber": "87",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "9",
-          "laps": "36",
-          "lapsLed": "0",
-          "incidents": "16",
-          "bestLap": "0:48.358",
-          "averageLap": "1:03.648",
+          "start": "5",
+          "laps": "76",
+          "lapsLed": "4",
+          "incidents": "26",
+          "bestLap": "0:48.574",
+          "averageLap": "1:09.258",
           "iRating": "1536"
         },
         {
-          "position": "30",
-          "driver": "Tony Edrington",
-          "carNumber": "77",
+          "position": "24",
+          "driver": "Joseph Augusta",
+          "carNumber": "17",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "13",
-          "laps": "34",
+          "start": "23",
+          "laps": "76",
           "lapsLed": "0",
-          "incidents": "12",
-          "bestLap": "0:49.218",
-          "averageLap": "1:04.505",
-          "iRating": "893"
+          "incidents": "22",
+          "bestLap": "0:48.509",
+          "averageLap": "1:09.258",
+          "iRating": "994"
+        },
+        {
+          "position": "25",
+          "driver": "Jim Segredo",
+          "carNumber": "21",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "3",
+          "laps": "76",
+          "lapsLed": "0",
+          "incidents": "9",
+          "bestLap": "0:48.353",
+          "averageLap": "1:09.260",
+          "iRating": "1272"
+        },
+        {
+          "position": "26",
+          "driver": "Eric Hayden",
+          "carNumber": "100",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "7",
+          "laps": "76",
+          "lapsLed": "0",
+          "incidents": "17",
+          "bestLap": "0:48.814",
+          "averageLap": "1:10.095",
+          "iRating": "1988"
+        },
+        {
+          "position": "27",
+          "driver": "Giovanni Occhipinti",
+          "carNumber": "0",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "1",
+          "laps": "68",
+          "lapsLed": "1",
+          "incidents": "16",
+          "bestLap": "0:48.674",
+          "averageLap": "1:04.669",
+          "iRating": "1945"
+        },
+        {
+          "position": "28",
+          "driver": "Christopher Peters",
+          "carNumber": "3",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "37",
+          "laps": "68",
+          "lapsLed": "3",
+          "incidents": "14",
+          "bestLap": "0:49.176",
+          "averageLap": "1:04.669",
+          "iRating": "2640"
+        },
+        {
+          "position": "29",
+          "driver": "Steven Harris10",
+          "carNumber": "1",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "30",
+          "laps": "68",
+          "lapsLed": "0",
+          "incidents": "28",
+          "bestLap": "0:49.032",
+          "averageLap": "1:04.671",
+          "iRating": "1245"
+        },
+        {
+          "position": "30",
+          "driver": "Evan Parry",
+          "carNumber": "72",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "2",
+          "laps": "56",
+          "lapsLed": "1",
+          "incidents": "13",
+          "bestLap": "0:48.571",
+          "averageLap": "1:03.850",
+          "iRating": "2626"
         },
         {
           "position": "31",
-          "driver": "Jeff Hale",
-          "carNumber": "29",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "18",
-          "laps": "29",
+          "driver": "Terry Janssen",
+          "carNumber": "0",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "15",
+          "laps": "56",
           "lapsLed": "0",
-          "incidents": "6",
-          "bestLap": "0:48.998",
-          "averageLap": "0:59.278",
-          "iRating": "2051"
+          "incidents": "14",
+          "bestLap": "0:49.029",
+          "averageLap": "1:04.935",
+          "iRating": "1214"
         },
         {
           "position": "32",
-          "driver": "Greg Speicher",
-          "carNumber": "65",
-          "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "14",
-          "laps": "28",
-          "lapsLed": "0",
-          "incidents": "6",
-          "bestLap": "0:49.107",
-          "averageLap": "1:18.431",
-          "iRating": "1716"
+          "driver": "Ted Lee",
+          "carNumber": "41",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "52",
+          "laps": "54",
+          "lapsLed": "1",
+          "incidents": "4",
+          "bestLap": "0:48.930",
+          "averageLap": "1:04.410",
+          "iRating": "1537"
         },
         {
           "position": "33",
-          "driver": "Brad Squires",
-          "carNumber": "15",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "19",
-          "laps": "16",
+          "driver": "Lee Bessert",
+          "carNumber": "37",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "34",
+          "laps": "54",
           "lapsLed": "0",
-          "incidents": "5",
-          "bestLap": "0:49.194",
-          "averageLap": "0:58.016",
-          "iRating": "1604"
+          "incidents": "4",
+          "bestLap": "0:48.358",
+          "averageLap": "1:04.416",
+          "iRating": "1423"
         },
         {
           "position": "34",
-          "driver": "Glenn Jamieson",
-          "carNumber": "63",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "22",
-          "laps": "7",
+          "driver": "Jarrod Laws2",
+          "carNumber": "420",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "32",
+          "laps": "49",
           "lapsLed": "0",
-          "incidents": "4",
-          "bestLap": "0:48.997",
-          "averageLap": "0:59.248",
-          "iRating": "2025"
+          "incidents": "8",
+          "bestLap": "0:48.937",
+          "averageLap": "1:01.983",
+          "iRating": "875"
         },
         {
           "position": "35",
-          "driver": "James Smith47",
-          "carNumber": "1",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "28",
-          "laps": "4",
+          "driver": "Glenn Mckee",
+          "carNumber": "44",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "44",
+          "laps": "47",
           "lapsLed": "0",
-          "incidents": "4",
-          "bestLap": "0:48.932",
-          "averageLap": "0:52.306",
-          "iRating": "1648"
+          "incidents": "16",
+          "bestLap": "0:49.232",
+          "averageLap": "1:01.920",
+          "iRating": "1509"
         },
         {
           "position": "36",
-          "driver": "Daniel L Dill",
-          "carNumber": "26",
+          "driver": "Chad Hartle",
+          "carNumber": "54",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "33",
-          "laps": "4",
+          "start": "18",
+          "laps": "45",
           "lapsLed": "0",
-          "incidents": "4",
-          "bestLap": "0:48.884",
-          "averageLap": "0:52.464",
-          "iRating": "1821"
+          "incidents": "19",
+          "bestLap": "0:49.202",
+          "averageLap": "1:03.305",
+          "iRating": "2352"
         },
         {
           "position": "37",
-          "driver": "Nate Blasdell",
-          "carNumber": "39",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "38",
-          "laps": "4",
-          "lapsLed": "0",
-          "incidents": "4",
-          "bestLap": "0:53.433",
-          "averageLap": "1:30.644",
-          "iRating": "892"
+          "driver": "Randy Schweitzer",
+          "carNumber": "77",
+          "car": "NASCAR Cup Series Next Gen Toyota Camry",
+          "start": "45",
+          "laps": "40",
+          "lapsLed": "1",
+          "incidents": "15",
+          "bestLap": "0:49.988",
+          "averageLap": "1:05.810",
+          "iRating": "1406"
         },
         {
           "position": "38",
-          "driver": "Alex Macisaac",
-          "carNumber": "20",
+          "driver": "Michael Rakes",
+          "carNumber": "11",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "31",
-          "laps": "0",
+          "start": "33",
+          "laps": "37",
           "lapsLed": "0",
-          "incidents": "0",
-          "bestLap": "",
-          "averageLap": "0:00.000",
-          "iRating": "2396"
+          "incidents": "4",
+          "bestLap": "0:48.052",
+          "averageLap": "1:04.046",
+          "iRating": "2245"
         },
         {
           "position": "39",
-          "driver": "Riley Halverson II",
-          "carNumber": "23",
+          "driver": "Nate Blasdell",
+          "carNumber": "52",
           "car": "NASCAR Cup Series Next Gen Toyota Camry",
-          "start": "39",
-          "laps": "0",
-          "lapsLed": "0",
-          "incidents": "0",
-          "bestLap": "",
-          "averageLap": "0:00.000",
-          "iRating": "4544"
+          "start": "24",
+          "laps": "32",
+          "lapsLed": "2",
+          "incidents": "8",
+          "bestLap": "0:48.598",
+          "averageLap": "1:06.083",
+          "iRating": "776"
         },
         {
           "position": "40",
-          "driver": "Gerry Turner",
-          "carNumber": "33",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "40",
-          "laps": "0",
+          "driver": "Camden Palmer2",
+          "carNumber": "8",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "35",
+          "laps": "31",
           "lapsLed": "0",
-          "incidents": "0",
-          "bestLap": "",
-          "averageLap": "0:00.000",
-          "iRating": "4171"
+          "incidents": "4",
+          "bestLap": "0:48.613",
+          "averageLap": "1:06.638",
+          "iRating": "2853"
         },
         {
           "position": "41",
-          "driver": "Brock Piper",
-          "carNumber": "51",
-          "car": "NASCAR Cup Series Next Gen Ford Mustang",
-          "start": "41",
-          "laps": "0",
+          "driver": "Joe Bremer",
+          "carNumber": "23",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "26",
+          "laps": "12",
           "lapsLed": "0",
-          "incidents": "0",
-          "bestLap": "",
-          "averageLap": "0:00.000",
-          "iRating": "2206"
+          "incidents": "4",
+          "bestLap": "0:48.398",
+          "averageLap": "1:11.005",
+          "iRating": "2880"
         },
         {
           "position": "42",
-          "driver": "Shawn Aarhus",
-          "carNumber": "73",
+          "driver": "Carl Cowles3",
+          "carNumber": "76",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "41",
+          "laps": "10",
+          "lapsLed": "0",
+          "incidents": "8",
+          "bestLap": "0:50.901",
+          "averageLap": "1:48.361",
+          "iRating": "1905"
+        },
+        {
+          "position": "43",
+          "driver": "Brandon France",
+          "carNumber": "28",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "28",
+          "laps": "7",
+          "lapsLed": "0",
+          "incidents": "4",
+          "bestLap": "0:48.547",
+          "averageLap": "1:25.834",
+          "iRating": "1226"
+        },
+        {
+          "position": "44",
+          "driver": "Douglas Gosse",
+          "carNumber": "4",
           "car": "NASCAR Cup Series Next Gen Ford Mustang",
           "start": "42",
+          "laps": "7",
+          "lapsLed": "0",
+          "incidents": "10",
+          "bestLap": "0:48.447",
+          "averageLap": "1:26.029",
+          "iRating": "1900"
+        },
+        {
+          "position": "45",
+          "driver": "Dennis Nicoll",
+          "carNumber": "51",
+          "car": "NASCAR Cup Series Next Gen Toyota Camry",
+          "start": "27",
+          "laps": "3",
+          "lapsLed": "0",
+          "incidents": "4",
+          "bestLap": "0:48.317",
+          "averageLap": "0:56.508",
+          "iRating": "1706"
+        },
+        {
+          "position": "46",
+          "driver": "Gregory Smith15",
+          "carNumber": "58",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "21",
+          "laps": "2",
+          "lapsLed": "0",
+          "incidents": "8",
+          "bestLap": "0:48.931",
+          "averageLap": "0:55.005",
+          "iRating": "1434"
+        },
+        {
+          "position": "47",
+          "driver": "Ricky Miles",
+          "carNumber": "5",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "16",
+          "laps": "72",
+          "lapsLed": "0",
+          "incidents": "19",
+          "bestLap": "0:48.467",
+          "averageLap": "1:08.838",
+          "iRating": "1145"
+        },
+        {
+          "position": "48",
+          "driver": "Andrew K Hamilton",
+          "carNumber": "25",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "36",
           "laps": "0",
           "lapsLed": "0",
           "incidents": "0",
           "bestLap": "",
           "averageLap": "0:00.000",
-          "iRating": "1569"
+          "iRating": "3009"
         },
         {
-          "position": "43",
-          "driver": "Jace Vines",
-          "carNumber": "710",
+          "position": "49",
+          "driver": "James Smith47",
+          "carNumber": "19",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
           "start": "43",
           "laps": "0",
@@ -34832,37 +34923,99 @@
           "incidents": "0",
           "bestLap": "",
           "averageLap": "0:00.000",
-          "iRating": "1402"
+          "iRating": "1648"
         },
         {
-          "position": "44",
-          "driver": "JD Wright",
-          "carNumber": "701",
-          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "44",
+          "position": "50",
+          "driver": "Coby Ceccarelli",
+          "carNumber": "31",
+          "car": "NASCAR Cup Series Next Gen Ford Mustang",
+          "start": "49",
           "laps": "0",
           "lapsLed": "0",
           "incidents": "0",
           "bestLap": "",
           "averageLap": "0:00.000",
-          "iRating": "1245"
+          "iRating": "3591"
         },
         {
-          "position": "45",
-          "driver": "Shaun Hilmes",
-          "carNumber": "16",
+          "position": "51",
+          "driver": "Charles Meador",
+          "carNumber": "36",
           "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
-          "start": "45",
+          "start": "50",
           "laps": "0",
           "lapsLed": "0",
           "incidents": "0",
           "bestLap": "",
           "averageLap": "0:00.000",
-          "iRating": "1165"
+          "iRating": "2052"
+        },
+        {
+          "position": "52",
+          "driver": "Logan Hale3",
+          "carNumber": "35",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "51",
+          "laps": "0",
+          "lapsLed": "0",
+          "incidents": "0",
+          "bestLap": "",
+          "averageLap": "0:00.000",
+          "iRating": "1728"
+        },
+        {
+          "position": "53",
+          "driver": "GK Johnson",
+          "carNumber": "56",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "53",
+          "laps": "0",
+          "lapsLed": "0",
+          "incidents": "0",
+          "bestLap": "",
+          "averageLap": "0:00.000",
+          "iRating": "827"
+        },
+        {
+          "position": "54",
+          "driver": "Jordan Vrooman",
+          "carNumber": "421",
+          "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+          "start": "54",
+          "laps": "0",
+          "lapsLed": "0",
+          "incidents": "0",
+          "bestLap": "",
+          "averageLap": "0:00.000",
+          "iRating": "667"
+        },
+        {
+          "position": "55",
+          "driver": "William D Greer",
+          "carNumber": "18",
+          "car": "NASCAR Cup Series Next Gen Toyota Camry",
+          "start": "55",
+          "laps": "0",
+          "lapsLed": "0",
+          "incidents": "0",
+          "bestLap": "",
+          "averageLap": "0:00.000",
+          "iRating": "563"
         }
       ]
     },
     "sessions": [
+      {
+        "date": "12/3/2026",
+        "track": "Talladega Superspeedway",
+        "carNumber": "66",
+        "driver": "Hunter Welborn",
+        "start": "11",
+        "lapsLed": "22",
+        "incidents": "2",
+        "averageLap": "1:08.982"
+      },
       {
         "date": "11/29/2026",
         "track": "Talladega Superspeedway",
@@ -37518,11 +37671,11 @@
       {
         "rank": "1",
         "driver": "Trevor Haley",
-        "races": "97",
+        "races": "98",
         "wins": "25",
         "top5": "57",
         "top10": "71",
-        "averageFinish": "8.12"
+        "averageFinish": "8.16"
       },
       {
         "rank": "2",
@@ -37544,30 +37697,30 @@
       },
       {
         "rank": "4",
-        "driver": "Jim Segredo",
-        "races": "192",
-        "wins": "6",
-        "top5": "29",
-        "top10": "75",
-        "averageFinish": "15.86"
+        "driver": "Hunter Welborn",
+        "races": "85",
+        "wins": "7",
+        "top5": "23",
+        "top10": "42",
+        "averageFinish": "13.88"
       },
       {
         "rank": "5",
+        "driver": "Jim Segredo",
+        "races": "193",
+        "wins": "6",
+        "top5": "29",
+        "top10": "75",
+        "averageFinish": "15.91"
+      },
+      {
+        "rank": "6",
         "driver": "Ryan Wilson21",
         "races": "130",
         "wins": "6",
         "top5": "29",
         "top10": "50",
         "averageFinish": "14.55"
-      },
-      {
-        "rank": "6",
-        "driver": "Hunter Welborn",
-        "races": "84",
-        "wins": "6",
-        "top5": "22",
-        "top10": "41",
-        "averageFinish": "14.04"
       },
       {
         "rank": "7",
@@ -37581,20 +37734,20 @@
       {
         "rank": "8",
         "driver": "Eric Hayden",
-        "races": "197",
+        "races": "198",
         "wins": "5",
         "top5": "38",
         "top10": "81",
-        "averageFinish": "13.95"
+        "averageFinish": "14.02"
       },
       {
         "rank": "9",
         "driver": "Tommy Rogers",
-        "races": "161",
+        "races": "162",
         "wins": "5",
         "top5": "31",
         "top10": "61",
-        "averageFinish": "14.59"
+        "averageFinish": "14.57"
       },
       {
         "rank": "10",
@@ -37662,11 +37815,11 @@
       {
         "rank": "17",
         "driver": "Chris James",
-        "races": "88",
+        "races": "89",
         "wins": "4",
         "top5": "21",
         "top10": "42",
-        "averageFinish": "11.91"
+        "averageFinish": "11.99"
       },
       {
         "rank": "18",
@@ -37680,11 +37833,11 @@
       {
         "rank": "19",
         "driver": "Craig Rowe",
-        "races": "78",
+        "races": "79",
         "wins": "4",
         "top5": "15",
         "top10": "25",
-        "averageFinish": "20.28"
+        "averageFinish": "20.29"
       },
       {
         "rank": "20",
@@ -37698,18 +37851,18 @@
       {
         "rank": "21",
         "driver": "John Miles4",
-        "races": "116",
+        "races": "117",
         "wins": "4",
-        "top5": "13",
-        "top10": "30",
-        "averageFinish": "17.33"
+        "top5": "14",
+        "top10": "31",
+        "averageFinish": "17.22"
       }
     ],
     "driverRatings": {
       "johnmiles": {
         "driver": "John Miles4",
-        "iRating": 2125,
-        "date": "11/29/2026"
+        "iRating": 2164,
+        "date": "12/3/2026"
       },
       "danielldill": {
         "driver": "Daniel L Dill",
@@ -37748,13 +37901,13 @@
       },
       "randyschweitzer": {
         "driver": "Randy Schweitzer",
-        "iRating": 1237,
-        "date": "11/12/2026"
+        "iRating": 1406,
+        "date": "12/3/2026"
       },
       "rickymiles": {
         "driver": "Ricky Miles",
-        "iRating": 1342,
-        "date": "11/15/2026"
+        "iRating": 1145,
+        "date": "12/3/2026"
       },
       "coltontutt": {
         "driver": "Colton Tutt",
@@ -37813,8 +37966,8 @@
       },
       "evanparry": {
         "driver": "Evan Parry",
-        "iRating": 2327,
-        "date": "11/29/2026"
+        "iRating": 2626,
+        "date": "12/3/2026"
       },
       "theresaspeicher": {
         "driver": "Theresa Speicher",
@@ -37838,8 +37991,8 @@
       },
       "bjbodnar": {
         "driver": "BJ Bodnar",
-        "iRating": 1109,
-        "date": "11/12/2026"
+        "iRating": 1103,
+        "date": "12/3/2026"
       },
       "jarrettcrezee": {
         "driver": "Jarrett Crezee",
@@ -38078,13 +38231,13 @@
       },
       "douglasgosse": {
         "driver": "Douglas Gosse",
-        "iRating": 1449,
-        "date": "11/7/2026"
+        "iRating": 1900,
+        "date": "12/3/2026"
       },
       "donnybeach": {
         "driver": "Donny Beach",
-        "iRating": 2139,
-        "date": "11/29/2026"
+        "iRating": 2157,
+        "date": "12/3/2026"
       },
       "sebastianmicheals": {
         "driver": "Sebastian Micheals",
@@ -38118,8 +38271,8 @@
       },
       "jthuskins": {
         "driver": "Jt Huskins",
-        "iRating": 1335,
-        "date": "11/11/2026"
+        "iRating": 1274,
+        "date": "12/3/2026"
       },
       "tylerafreeman": {
         "driver": "Tyler A Freeman",
@@ -38503,8 +38656,8 @@
       },
       "jeremygrossnickle": {
         "driver": "Jeremy Grossnickle",
-        "iRating": 2695,
-        "date": "10/21/2026"
+        "iRating": 3385,
+        "date": "12/3/2026"
       },
       "jamessmith": {
         "driver": "James Smith47",
@@ -38538,8 +38691,8 @@
       },
       "joebremer": {
         "driver": "Joe Bremer",
-        "iRating": 2838,
-        "date": "10/24/2026"
+        "iRating": 2880,
+        "date": "12/3/2026"
       },
       "rexbecker": {
         "driver": "Rex Becker",
@@ -38718,8 +38871,8 @@
       },
       "gregorysmith": {
         "driver": "Gregory Smith15",
-        "iRating": 1365,
-        "date": "10/22/2026"
+        "iRating": 1434,
+        "date": "12/3/2026"
       },
       "shanepierson": {
         "driver": "Shane Pierson",
@@ -38763,8 +38916,8 @@
       },
       "josephaugusta": {
         "driver": "Joseph Augusta",
-        "iRating": 1057,
-        "date": "10/24/2026"
+        "iRating": 994,
+        "date": "12/3/2026"
       },
       "alfonsonixon": {
         "driver": "Alfonso Nixon",
@@ -38793,8 +38946,8 @@
       },
       "giovanniocchipinti": {
         "driver": "Giovanni Occhipinti",
-        "iRating": 2001,
-        "date": "10/24/2026"
+        "iRating": 1945,
+        "date": "12/3/2026"
       },
       "kyledean": {
         "driver": "Kyle Dean9",
@@ -38823,8 +38976,8 @@
       },
       "gkjohnson": {
         "driver": "GK Johnson",
-        "iRating": 984,
-        "date": "10/24/2026"
+        "iRating": 827,
+        "date": "12/3/2026"
       },
       "austinelliston": {
         "driver": "Austin Elliston",
@@ -38863,8 +39016,8 @@
       },
       "stevenharris": {
         "driver": "Steven Harris10",
-        "iRating": 1413,
-        "date": "11/29/2026"
+        "iRating": 1245,
+        "date": "12/3/2026"
       },
       "jerrymaggard": {
         "driver": "Jerry Maggard",
@@ -39158,8 +39311,8 @@
       },
       "glennmckee": {
         "driver": "Glenn Mckee",
-        "iRating": 1631,
-        "date": "11/12/2026"
+        "iRating": 1509,
+        "date": "12/3/2026"
       },
       "landonjohnson": {
         "driver": "Landon Johnson4",
@@ -39188,8 +39341,8 @@
       },
       "dylanbutler": {
         "driver": "Dylan Butler",
-        "iRating": 2076,
-        "date": "11/12/2026"
+        "iRating": 1965,
+        "date": "12/3/2026"
       },
       "lylebonnet": {
         "driver": "Lyle Bonnet",
@@ -39228,8 +39381,8 @@
       },
       "evanfuqua": {
         "driver": "Evan Fuqua",
-        "iRating": 1283,
-        "date": "11/7/2026"
+        "iRating": 1405,
+        "date": "12/3/2026"
       },
       "jarrettpannell": {
         "driver": "Jarrett Pannell",
@@ -39543,8 +39696,8 @@
       },
       "dylanguffey": {
         "driver": "Dylan Guffey",
-        "iRating": 1219,
-        "date": "11/29/2026"
+        "iRating": 1347,
+        "date": "12/3/2026"
       },
       "cesardeniz": {
         "driver": "Cesar Deniz",
@@ -39578,8 +39731,8 @@
       },
       "nateblasdell": {
         "driver": "Nate Blasdell",
-        "iRating": 892,
-        "date": "11/29/2026"
+        "iRating": 776,
+        "date": "12/3/2026"
       },
       "alexmacisaac": {
         "driver": "Alex Macisaac",
@@ -39620,6 +39773,116 @@
         "driver": "Shaun Hilmes",
         "iRating": 1165,
         "date": "11/29/2026"
+      },
+      "justinxjohnson": {
+        "driver": "Justin X Johnson",
+        "iRating": 2629,
+        "date": "12/3/2026"
+      },
+      "deanhoward": {
+        "driver": "Dean Howard",
+        "iRating": 1288,
+        "date": "12/3/2026"
+      },
+      "austingrewell": {
+        "driver": "Austin Grewell",
+        "iRating": 2263,
+        "date": "12/3/2026"
+      },
+      "michaelhawkins": {
+        "driver": "Michael Hawkins6",
+        "iRating": 1597,
+        "date": "12/3/2026"
+      },
+      "nathansantos": {
+        "driver": "Nathan Santos2",
+        "iRating": 1882,
+        "date": "12/3/2026"
+      },
+      "kenonparnell": {
+        "driver": "Kenon Parnell",
+        "iRating": 1340,
+        "date": "12/3/2026"
+      },
+      "christopherpeters": {
+        "driver": "Christopher Peters",
+        "iRating": 2640,
+        "date": "12/3/2026"
+      },
+      "terryjanssen": {
+        "driver": "Terry Janssen",
+        "iRating": 1214,
+        "date": "12/3/2026"
+      },
+      "tedlee": {
+        "driver": "Ted Lee",
+        "iRating": 1537,
+        "date": "12/3/2026"
+      },
+      "leebessert": {
+        "driver": "Lee Bessert",
+        "iRating": 1423,
+        "date": "12/3/2026"
+      },
+      "jarrodlaws": {
+        "driver": "Jarrod Laws2",
+        "iRating": 875,
+        "date": "12/3/2026"
+      },
+      "chadhartle": {
+        "driver": "Chad Hartle",
+        "iRating": 2352,
+        "date": "12/3/2026"
+      },
+      "michaelrakes": {
+        "driver": "Michael Rakes",
+        "iRating": 2245,
+        "date": "12/3/2026"
+      },
+      "camdenpalmer": {
+        "driver": "Camden Palmer2",
+        "iRating": 2853,
+        "date": "12/3/2026"
+      },
+      "brandonfrance": {
+        "driver": "Brandon France",
+        "iRating": 1226,
+        "date": "12/3/2026"
+      },
+      "dennisnicoll": {
+        "driver": "Dennis Nicoll",
+        "iRating": 1706,
+        "date": "12/3/2026"
+      },
+      "andrewkhamilton": {
+        "driver": "Andrew K Hamilton",
+        "iRating": 3009,
+        "date": "12/3/2026"
+      },
+      "cobyceccarelli": {
+        "driver": "Coby Ceccarelli",
+        "iRating": 3591,
+        "date": "12/3/2026"
+      },
+      "charlesmeador": {
+        "driver": "Charles Meador",
+        "iRating": 2052,
+        "date": "12/3/2026"
+      },
+      "loganhale": {
+        "driver": "Logan Hale3",
+        "iRating": 1728,
+        "date": "12/3/2026"
+      },
+      "jordanvrooman": {
+        "driver": "Jordan Vrooman",
+        "iRating": 667,
+        "date": "12/3/2026"
+      },
+      "williamdgreer": {
+        "driver": "William D Greer",
+        "iRating": 563,
+        "date": "12/3/2026"
       }
     }
   }

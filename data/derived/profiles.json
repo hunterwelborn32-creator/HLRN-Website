@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:30:52.973Z",
+  "generatedAt": "2026-12-04T13:15:40.492Z",
   "drivers": [
     {
       "series": "sunday",
@@ -14242,11 +14242,11 @@
       "photoSlug": "trevor-haley",
       "rank": 1,
       "points": null,
-      "races": 97,
+      "races": 98,
       "wins": 25,
       "top5": 57,
       "top10": 71,
-      "avgFinish": 8.12,
+      "avgFinish": 8.16,
       "results": []
     },
     {
@@ -14281,17 +14281,32 @@
     },
     {
       "series": "hosted",
+      "id": "hunter-welborn",
+      "name": "Hunter Welborn",
+      "sourceName": "Hunter Welborn",
+      "photoSlug": "hunter-welborn",
+      "rank": 4,
+      "points": null,
+      "races": 85,
+      "wins": 7,
+      "top5": 23,
+      "top10": 42,
+      "avgFinish": 13.88,
+      "results": []
+    },
+    {
+      "series": "hosted",
       "id": "jim-segredo",
       "name": "Jim Segredo",
       "sourceName": "Jim Segredo",
       "photoSlug": "jim-segredo",
-      "rank": 4,
+      "rank": 5,
       "points": null,
-      "races": 192,
+      "races": 193,
       "wins": 6,
       "top5": 29,
       "top10": 75,
-      "avgFinish": 15.86,
+      "avgFinish": 15.91,
       "results": []
     },
     {
@@ -14300,28 +14315,13 @@
       "name": "Ryan Wilson21",
       "sourceName": "Ryan Wilson21",
       "photoSlug": "ryan-wilson",
-      "rank": 5,
+      "rank": 6,
       "points": null,
       "races": 130,
       "wins": 6,
       "top5": 29,
       "top10": 50,
       "avgFinish": 14.55,
-      "results": []
-    },
-    {
-      "series": "hosted",
-      "id": "hunter-welborn",
-      "name": "Hunter Welborn",
-      "sourceName": "Hunter Welborn",
-      "photoSlug": "hunter-welborn",
-      "rank": 6,
-      "points": null,
-      "races": 84,
-      "wins": 6,
-      "top5": 22,
-      "top10": 41,
-      "avgFinish": 14.04,
       "results": []
     },
     {
@@ -14347,11 +14347,11 @@
       "photoSlug": "eric-hayden",
       "rank": 8,
       "points": null,
-      "races": 197,
+      "races": 198,
       "wins": 5,
       "top5": 38,
       "top10": 81,
-      "avgFinish": 13.95,
+      "avgFinish": 14.02,
       "results": []
     },
     {
@@ -14362,11 +14362,11 @@
       "photoSlug": "tommy-rogers",
       "rank": 9,
       "points": null,
-      "races": 161,
+      "races": 162,
       "wins": 5,
       "top5": 31,
       "top10": 61,
-      "avgFinish": 14.59,
+      "avgFinish": 14.57,
       "results": []
     },
     {
@@ -14482,11 +14482,11 @@
       "photoSlug": "chris-james",
       "rank": 17,
       "points": null,
-      "races": 88,
+      "races": 89,
       "wins": 4,
       "top5": 21,
       "top10": 42,
-      "avgFinish": 11.91,
+      "avgFinish": 11.99,
       "results": []
     },
     {
@@ -14512,11 +14512,11 @@
       "photoSlug": "craig-rowe",
       "rank": 19,
       "points": null,
-      "races": 78,
+      "races": 79,
       "wins": 4,
       "top5": 15,
       "top10": 25,
-      "avgFinish": 20.28,
+      "avgFinish": 20.29,
       "results": []
     },
     {
@@ -14542,11 +14542,11 @@
       "photoSlug": "john-miles",
       "rank": 21,
       "points": null,
-      "races": 116,
+      "races": 117,
       "wins": 4,
-      "top5": 13,
-      "top10": 30,
-      "avgFinish": 17.33,
+      "top5": 14,
+      "top10": 31,
+      "avgFinish": 17.22,
       "results": []
     }
   ]
