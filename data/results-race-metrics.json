@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-24T02:55:37.386Z",
+  "generatedAt": "2026-12-08T03:20:37.597Z",
   "source": "SimRacerHub race pages",
   "races": [
     {
@@ -351,6 +351,31 @@
         "driverId": "62821",
         "carNumber": "93",
         "lap": 3
+      }
+    },
+    {
+      "key": "monday|15|395284",
+      "league": "monday",
+      "raceNumber": 15,
+      "raceId": "395284",
+      "track": "Daytona International Speedway",
+      "date": "Mon Dec 07 2026 00:00:00 GMT-0500 (Eastern Standard Time)",
+      "source": "SimRacerHub",
+      "sourceRaceId": "395284",
+      "duration": "1h 21m",
+      "raceLaps": 100,
+      "leaders": 12,
+      "leadChanges": 19,
+      "cautions": 1,
+      "cautionLaps": 4,
+      "penalties": 0,
+      "fastestLap": {
+        "time": 46.738,
+        "formatted": "46.738",
+        "driver": "Evan Fuqua",
+        "driverId": "132994",
+        "carNumber": "76",
+        "lap": 91
       }
     },
     {
