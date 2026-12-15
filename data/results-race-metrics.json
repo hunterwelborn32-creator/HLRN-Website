@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T03:25:38.776Z",
+  "generatedAt": "2026-12-15T03:30:41.246Z",
   "source": "SimRacerHub race pages",
   "races": [
     {
@@ -376,6 +376,31 @@
         "driverId": "132994",
         "carNumber": "76",
         "lap": 91
+      }
+    },
+    {
+      "key": "monday|16|396332",
+      "league": "monday",
+      "raceNumber": 16,
+      "raceId": "396332",
+      "track": "Talladega Superspeedway",
+      "date": "Mon Dec 14 2026 00:00:00 GMT-0500 (Eastern Standard Time)",
+      "source": "SimRacerHub",
+      "sourceRaceId": "396332",
+      "duration": "1h 27m",
+      "raceLaps": 100,
+      "leaders": 14,
+      "leadChanges": 39,
+      "cautions": 3,
+      "cautionLaps": 9,
+      "penalties": 0,
+      "fastestLap": {
+        "time": 48.455,
+        "formatted": "48.455",
+        "driver": "Jerry Fassett",
+        "driverId": "116496",
+        "carNumber": "71",
+        "lap": 19
       }
     },
     {
