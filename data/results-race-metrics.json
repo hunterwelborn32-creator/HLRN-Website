@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T03:20:37.597Z",
+  "generatedAt": "2026-12-15T03:25:38.776Z",
   "source": "SimRacerHub race pages",
   "races": [
     {
@@ -426,6 +426,31 @@
         "driverId": "98668",
         "carNumber": "58",
         "lap": 72
+      }
+    },
+    {
+      "key": "monday||396332",
+      "league": "monday",
+      "raceNumber": null,
+      "raceId": "396332",
+      "track": "",
+      "date": null,
+      "source": "SimRacerHub",
+      "sourceRaceId": "396332",
+      "duration": "1h 27m",
+      "raceLaps": 100,
+      "leaders": 14,
+      "leadChanges": 39,
+      "cautions": 3,
+      "cautionLaps": 9,
+      "penalties": 0,
+      "fastestLap": {
+        "time": 48.455,
+        "formatted": "48.455",
+        "driver": "Jerry Fassett",
+        "driverId": "116496",
+        "carNumber": "71",
+        "lap": 19
       }
     },
     {
