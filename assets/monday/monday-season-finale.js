@@ -10,7 +10,15 @@ async function start(){
  const today=parts.year+"-"+parts.month+"-"+parts.day;
  if(today<=finale||rows.some(r=>r&&!r.off&&r.track&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||"")&&r.date>finale))return;
  const card=document.querySelector(".h10-upcoming-card.monday"),week=document.querySelector(".h10-week-card.monday"),pulse=document.querySelector(".h20-panel.monday");
- if(card)card.classList.add("hlrn-monday-champion-card");
+ if(card){
+  const art=byId("hlrnMondayChampionArtwork");
+  if(art){
+   const ready=()=>{if(art.naturalWidth>0){art.hidden=false;card.classList.add("hlrn-monday-champion-card");}};
+   const failed=()=>{card.classList.remove("hlrn-monday-champion-card");art.hidden=true;};
+   art.addEventListener("load",ready);art.addEventListener("error",failed);
+   if(art.complete){if(art.naturalWidth>0)ready();else failed();}
+  }
+ }
  function refresh(){
  set(byId("h10UpcomingMondayTrack"),"BILL DANIELS");set(byId("h10UpcomingMondayDate"),"2026 Monday Night League Champion");
  const time=byId("h10UpcomingMondayTime");if(time&&!time.hidden)time.hidden=true;
