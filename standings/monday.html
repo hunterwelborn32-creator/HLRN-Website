@@ -4047,8 +4047,9 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
 @media(max-width:700px){#drivers .m2-driver-search-wrap{align-items:stretch}#drivers .m2-driver-search-wrap label{flex:1 0 100%}#drivers #m2DriverSearch{flex-basis:100%}#drivers .m2-search-status{width:100%}#drivers .hlrn-mobile-driver-card{min-width:0}}
 </style>
 <link rel="stylesheet" href="../assets/monday/monday-season-finale.css?v=20261215championart2">
+<link rel="stylesheet" href="../assets/monday/monday-standings-finale-layout.css?v=20261215sundaymatch1">
 </head>
-<body>
+<body class="hlrn-monday-season-done">
 <div class="hlrn-standings-wallpaper" aria-hidden="true"></div>
 <nav class="hlrn-series-switcher" aria-label="HLRN standings series">
   <a href="./hosted.html" data-series="hosted">Hosted</a>
@@ -4057,7 +4058,33 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
 </nav>
 <div class="page-wrap">
 <section id="hlrnMondayS2Takeover" aria-label="Bill Daniels Monday Season 2 championship">
-  <img src="../assets/home/bill-daniels-champion.png" width="706" height="883" alt="Congratulations Bill Daniels, 2026 HLRN Monday Night League champion, holding the championship trophy at Talladega" loading="eager" decoding="async">
+  <div class="m2-champion-copy">
+    <span class="m2-champion-kicker">High Line Racing Network • Monday Night League</span>
+    <span class="m2-champion-year">2026 • SEASON 2</span>
+    <h1>BILL<br>DANIELS</h1>
+    <span class="m2-champion-badge">SEASON 2 CHAMPION</span>
+    <p>Congratulations to the #91 driver on winning the Monday Night League championship.</p>
+    <div class="m2-champion-stats" aria-label="Championship statistics">
+      <div><strong>734</strong><small>FINAL POINTS</small></div>
+      <div><strong>2</strong><small>WINS</small></div>
+      <div><strong>29</strong><small>WINNING MARGIN</small></div>
+    </div>
+  </div>
+  <div class="m2-champion-art">
+    <img src="../assets/home/bill-daniels-champion.png" width="706" height="883" alt="Congratulations Bill Daniels, 2026 HLRN Monday Night League champion, holding the championship trophy at Talladega" loading="eager" decoding="async">
+  </div>
+</section>
+<section id="hlrnMondaySeasonFinished" aria-label="Monday Season 2 complete">
+  <div class="monday-final-copy">
+    <span class="monday-final-kicker">🏁 High Line Racing Network • Monday Night League • Season 2</span>
+    <h2>THE CHECKERED FLAG <em>HAS FALLEN.</em></h2>
+    <p>16 races. One championship. Congratulations to driver champion Bill Daniels and team champions Highline Racing (HLR) — 594.8 team points, a 10.3-point winning margin. Talladega finale • December 14, 2026.</p>
+  </div>
+  <div class="monday-final-actions">
+    <span class="monday-final-stamp">✓ OFFICIAL • SEASON COMPLETE</span>
+    <a class="monday-final-link" href="#drivers" data-monday-final-tab="drivers">EXPLORE FINAL STANDINGS →</a>
+    <a class="monday-final-team-link" href="#teams" data-monday-final-tab="teams">VIEW TEAM STANDINGS →</a>
+  </div>
 </section>
 <div class="cc-topline">
   <div class="cc-brand">HLRN <b>Monday Championship</b></div>
@@ -4067,13 +4094,13 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
 <section class="hero">
   <div class="cc-hero-grid">
     <div class="cc-hero-main">
-      <div class="cc-kicker">High Line Racing Network • Monday Night League</div>
+      <div class="cc-kicker">High Line Racing Network • Monday Night League • Season 2 Complete</div>
       <div class="cc-title">Championship <span>Final Results</span></div>
       <div class="cc-sub">The 2026 Monday Night League season is complete. Explore final driver standings, team rankings and Talladega race results.</div>
       <div class="cc-live-row">
         <div class="cc-pill red"><strong id="updateTime">Live • Loading...</strong></div>
         <div class="cc-pill yellow">Season <strong>2</strong></div>
-        <div class="cc-pill green">Race Night <strong>Monday • 8:30 PM ET</strong></div>
+        <div class="cc-pill green">Finale <strong>Talladega • December 14</strong></div>
       </div>
     </div>
     <aside class="cc-hero-side">
@@ -4084,15 +4111,6 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
       <div class="cc-gap" id="ccLeaderGap">Calculating championship gap...</div>
     </aside>
   </div>
-</section>
-<section class="hlrn-monday-final" aria-label="2026 Monday Night League championship winners">
-<div class="mf-kicker">🏁 HLRN • Monday Night League • Season 2 complete</div>
-<h2 class="mf-heading">2026 Championship Final</h2>
-<p class="mf-meta">Talladega Superspeedway • December 14, 2026 • 16-race season</p>
-<div class="mf-grid">
-<article class="mf-card"><span class="mf-label">🏆 Driver champion</span><strong class="mf-name">#91 Bill Daniels</strong><span class="mf-stats">734 points • 2 wins • 29-point championship margin</span></article>
-<article class="mf-card"><span class="mf-label">🏆 Team champions</span><strong class="mf-name">Highline Racing (HLR)</strong><span class="mf-stats">594.8 team points • 10.3-point championship margin</span></article>
-</div><a class="mf-link" href="#drivers">View final driver &amp; team standings →</a>
 </section>
 <div class="cc-dashboard" aria-label="Monday final championship dashboard">
   <div class="cc-card"><div class="cc-card-label">P1 vs P2 Battle</div><div class="cc-card-value" id="ccBattleText">Loading standings</div><div class="cc-card-sub" id="ccBattleSub">Championship gap</div></div>
@@ -6770,5 +6788,16 @@ button,input,select,textarea,.btn,.button,.pill,.chip,.filter,.filter-btn,.tab,.
   }
 })();
 </script>
-\n</body>
+\n<script id="hlrn-monday-final-links">
+(function(){
+ document.querySelectorAll("[data-monday-final-tab]").forEach(function(link){
+  link.addEventListener("click",function(event){
+   var tab=link.getAttribute("data-monday-final-tab");
+   var button=Array.from(document.querySelectorAll(".page-wrap > .tabs .tab-btn")).find(function(b){return (b.getAttribute("onclick")||"").includes("'"+tab+"'");});
+   if(button&&typeof window.showTab==="function"){event.preventDefault();window.showTab(tab,button);var panel=document.getElementById(tab);if(panel)panel.scrollIntoView({block:"start"});}
+  });
+ });
+})();
+</script>
+</body>
 </html>

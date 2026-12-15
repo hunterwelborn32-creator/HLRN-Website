@@ -1,0 +1,49 @@
+/* Monday finale: same takeover + completion stripe hierarchy as Sunday,
+   scoped to the Monday standings page. Keep portrait intact and league green. */
+body.hlrn-monday-season-done #hlrnMondayS2Takeover{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:stretch;position:relative!important;isolation:isolate;max-width:1500px!important;width:100%!important;min-height:0!important;aspect-ratio:1672/941;margin:18px auto 28px!important;padding:0!important;overflow:hidden!important;border:1px solid #55b932!important;border-top:4px solid #55b932!important;border-radius:14px!important;background:radial-gradient(ellipse at 64% 75%,#273b1b 0,transparent 53%),linear-gradient(130deg,#080e0c,#112018 65%,#080d0b)!important;color:#fff!important;box-shadow:0 12px 30px rgba(0,0,0,.28)!important}
+body.hlrn-monday-season-done #hlrnMondayS2Takeover::before{content:""!important;display:block!important;position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(130deg,transparent 0 24px,#ffffff05 25px 26px)}
+body.hlrn-monday-season-done #hlrnMondayS2Takeover::after{display:none!important}
+#hlrnMondayS2Takeover .m2-champion-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(18px,4vw,58px);position:relative}
+#hlrnMondayS2Takeover .m2-champion-kicker{font:900 clamp(10px,1.1vw,15px)/1.4 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#a0ea72!important}
+#hlrnMondayS2Takeover .m2-champion-year{margin-top:16px;color:#f3ce76!important;font-size:clamp(11px,1.2vw,17px);font-weight:900;letter-spacing:.16em}
+#hlrnMondayS2Takeover h1{font-family:'Barlow Condensed',Impact,'Arial Narrow',sans-serif;font-weight:900;font-size:clamp(46px,7.4vw,124px);line-height:.83;letter-spacing:-.035em;text-transform:uppercase;margin:12px 0 18px;color:#fff!important;text-shadow:0 5px 20px #0008}
+#hlrnMondayS2Takeover .m2-champion-badge{display:inline-block;background:linear-gradient(110deg,#23691c,#55b932);color:#fff!important;border:1px solid #8de163;padding:8px 15px;border-radius:3px;font:900 italic clamp(17px,2.3vw,34px)/1 'Barlow Condensed',Impact,Arial,sans-serif;white-space:normal}
+#hlrnMondayS2Takeover .m2-champion-copy p{font:600 clamp(12px,1.2vw,16px)/1.55 Inter,Arial,sans-serif;color:#d8e4d6!important;max-width:420px;margin:15px 0}
+#hlrnMondayS2Takeover .m2-champion-stats{display:flex;flex-wrap:wrap;gap:9px;margin-top:7px;width:100%}
+#hlrnMondayS2Takeover .m2-champion-stats>div{flex:1 1 80px;min-width:0;padding:9px 10px;border:1px solid #477a36;border-radius:6px;background:#0b140f;color:#fff!important}
+#hlrnMondayS2Takeover .m2-champion-stats strong{display:block;font:900 clamp(22px,3vw,40px)/1 'Barlow Condensed',Impact,Arial,sans-serif;color:#a0ea72!important}
+#hlrnMondayS2Takeover .m2-champion-stats small{display:block;margin-top:4px;color:#d6e2d4!important;font-size:9px;font-weight:800;letter-spacing:.04em}
+#hlrnMondayS2Takeover .m2-champion-art{min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;padding:clamp(8px,1.5vw,22px);background:radial-gradient(ellipse at center,#3e48273a,transparent 75%)}
+#hlrnMondayS2Takeover .m2-champion-art img{display:block!important;width:100%!important;height:100%!important;max-height:100%!important;max-width:100%!important;object-fit:contain!important;margin:0!important;border:0!important;border-radius:7px;filter:none!important}
+/* Sunday completion stripe geometry, adapted to Monday's green accent. */
+#hlrnMondaySeasonFinished{position:relative;isolation:isolate;overflow:hidden;border-radius:11px;display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:1500px;margin:-8px auto 24px;padding:18px clamp(16px,3vw,28px);border:1px solid #55b932;background:linear-gradient(110deg,#121b15,#1a281c 70%,#253a20);color:#fff!important;box-shadow:0 9px 24px #0003}
+#hlrnMondaySeasonFinished::before{content:"";position:absolute;inset:0 0 0 auto;width:29%;pointer-events:none;opacity:.10;background:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/32px 32px;transform:skewX(-15deg)}
+#hlrnMondaySeasonFinished .monday-final-copy,#hlrnMondaySeasonFinished .monday-final-actions{position:relative;z-index:1}
+#hlrnMondaySeasonFinished .monday-final-kicker{display:block;color:#a0ea72!important;font-size:11px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+#hlrnMondaySeasonFinished h2{font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:clamp(27px,3.4vw,48px);line-height:1.08;margin:5px 0 6px;letter-spacing:.01em;text-transform:uppercase;color:#fff!important}
+#hlrnMondaySeasonFinished h2 em{font-style:normal;color:#a0ea72!important}
+#hlrnMondaySeasonFinished p{margin:0;font-size:clamp(12px,1.1vw,15px);line-height:1.5;color:#e0eadc!important}
+#hlrnMondaySeasonFinished .monday-final-actions{flex:0 0 auto;display:grid;gap:9px}
+#hlrnMondaySeasonFinished .monday-final-stamp{font-size:10px;letter-spacing:.12em;font-weight:900;color:#a0ea72!important}
+#hlrnMondaySeasonFinished .monday-final-link,#hlrnMondaySeasonFinished .monday-final-team-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border:1px solid #8cde66;border-radius:5px;background:#75d34c;color:#101a0e!important;text-decoration:none!important;font-size:12px;font-weight:900;white-space:nowrap}
+#hlrnMondaySeasonFinished .monday-final-team-link{background:transparent;color:#a0ea72!important}
+#hlrnMondaySeasonFinished a:hover{filter:brightness(1.1)}
+#hlrnMondaySeasonFinished a:focus-visible{outline:3px solid #75d34c;outline-offset:4px}
+html[data-hlrn-theme="light"] #hlrnMondaySeasonFinished{background:linear-gradient(110deg,#fff,#f4fbef 74%,#e1f0d9);color:#171717!important;border-color:#55b932;box-shadow:0 8px 22px #17171114}
+html[data-hlrn-theme="light"] #hlrnMondaySeasonFinished h2{color:#141414!important}
+html[data-hlrn-theme="light"] #hlrnMondaySeasonFinished p{color:#33432c!important}
+html[data-hlrn-theme="light"] #hlrnMondaySeasonFinished :is(h2 em,.monday-final-kicker,.monday-final-stamp,.monday-final-team-link){color:#286820!important}
+body.hlrn-monday-season-done .cc-hero-main .cc-title span{color:#69e000!important}
+body.hlrn-monday-season-done #drivers tbody tr:has(.position.top1),body.hlrn-monday-season-done #teams tbody tr:has(.position.top1){background:linear-gradient(90deg,rgba(85,185,50,.15),transparent 70%)!important}
+@media(max-width:780px){
+ body.hlrn-monday-season-done #hlrnMondayS2Takeover{grid-template-columns:1fr;aspect-ratio:auto}
+ #hlrnMondayS2Takeover .m2-champion-copy{padding:22px}
+ #hlrnMondayS2Takeover h1{font-size:clamp(48px,12vw,76px)}
+ #hlrnMondayS2Takeover h1 br{display:none}
+ #hlrnMondayS2Takeover .m2-champion-art{padding:0 16px 16px}
+ #hlrnMondayS2Takeover .m2-champion-art img{height:auto!important;max-height:520px!important}
+ #hlrnMondaySeasonFinished{flex-direction:column;align-items:flex-start;gap:10px;padding:16px}
+ #hlrnMondaySeasonFinished .monday-final-actions{display:flex;flex-wrap:wrap;align-items:center}
+ #hlrnMondaySeasonFinished .monday-final-actions a{white-space:normal}
+}
+@media(min-width:781px) and (max-width:1050px){body.hlrn-monday-season-done #hlrnMondayS2Takeover{aspect-ratio:auto;min-height:440px}}
