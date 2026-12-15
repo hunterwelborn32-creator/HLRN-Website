@@ -10,10 +10,11 @@ async function start(){
  const today=parts.year+"-"+parts.month+"-"+parts.day;
  if(today<=finale||rows.some(r=>r&&!r.off&&r.track&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||"")&&r.date>finale))return;
  const card=document.querySelector(".h10-upcoming-card.monday"),week=document.querySelector(".h10-week-card.monday"),pulse=document.querySelector(".h20-panel.monday");
+ if(card)card.classList.add("hlrn-monday-champion-card");
  function refresh(){
  set(byId("h10UpcomingMondayTrack"),"BILL DANIELS");set(byId("h10UpcomingMondayDate"),"2026 Monday Night League Champion");
  const time=byId("h10UpcomingMondayTime");if(time&&!time.hidden)time.hidden=true;
- if(card){card.setAttribute("aria-label","Bill Daniels — 2026 Monday Night League Champion");const link=card.querySelector("a");if(link){if(link.getAttribute("href")!=="standings/monday.html")link.setAttribute("href","standings/monday.html");set(link,"Monday Final Standings →");}}
+ if(card){card.setAttribute("aria-label","Bill Daniels — 2026 Monday Night League Champion");const link=card.querySelector("a");if(link){if(link.getAttribute("href")!=="standings/monday.html")link.setAttribute("href","standings/monday.html");link.setAttribute("aria-label","Bill Daniels, 2026 Monday Night League champion — view final standings");set(link,"Monday Final Standings →");}}
  set(byId("v7MondayTrack"),"SEASON COMPLETE");set(byId("v7MondayDate"),"Talladega finale • December 14, 2026");
  const details=byId("v7MondayDetails");if(details&&!details.hidden)details.hidden=true;
  if(week){if(week.getAttribute("href")!=="standings/monday.html")week.setAttribute("href","standings/monday.html");set(week.querySelector("b"),"View Final Standings →");}

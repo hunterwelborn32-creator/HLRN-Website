@@ -11,3 +11,28 @@
 .hlrn-monday-final .mf-stats{color:#d2d5da!important;font-size:13px;font-weight:600;line-height:1.5}
 .hlrn-monday-final .mf-link{display:inline-block;margin-top:16px;color:#f5d77e!important;font-size:12px;font-weight:900;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:560px){.hlrn-monday-final .mf-grid{grid-template-columns:1fr}.hlrn-monday-final .mf-card{padding:14px}}
+
+/* Full artwork includes its own text, CTA and green border. Do not overlay duplicate text.
+   Keep the live link over the entire card and retain its accessible name. */
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card{
+ position:relative!important;isolation:isolate;overflow:hidden!important;min-height:213px!important;
+ padding:18px!important;border:0!important;border-radius:13px!important;
+ background:#050806 url('/assets/home/bill-daniels-champion-banner.png') center center/contain no-repeat!important;
+ box-shadow:0 10px 26px rgba(0,0,0,.24)!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card::before,
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card::after{content:none!important;display:none!important}
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card > :is(small,h3,p,span){visibility:hidden!important}
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card > a{
+ position:absolute!important;inset:0!important;z-index:3!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+ color:transparent!important;font-size:0!important;text-shadow:none!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:13px!important;
+}
+html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card > a:focus-visible{outline:3px solid #8bea55!important;outline-offset:-5px!important}
+@media(max-width:440px){html[data-hlrn-theme] body.home-v10-page #hlrnRaceDayHome .h10-upcoming-card.monday.hlrn-monday-champion-card{min-height:200px!important}}
+/* Same top-of-standings placement as the Sunday takeover. The supplied
+   Monday portrait is intentionally contained rather than stretched or cropped. */
+#hlrnMondayS2Takeover{display:block!important;position:relative!important;width:100%!important;max-width:1500px!important;margin:18px auto 28px!important;padding:0!important;overflow:hidden!important;border:1px solid #aa883d!important;border-radius:14px!important;background:radial-gradient(ellipse at center,#28221a,#080a0d 72%)!important;box-shadow:0 12px 30px rgba(0,0,0,.28)!important;min-height:0!important}
+#hlrnMondayS2Takeover::before,#hlrnMondayS2Takeover::after{display:none!important}
+#hlrnMondayS2Takeover>img{display:block!important;width:100%!important;height:auto!important;max-height:760px!important;object-fit:contain!important;margin:0 auto!important;padding:0!important;border:0!important}
+@media(max-width:780px){#hlrnMondayS2Takeover>img{max-height:none!important}}
