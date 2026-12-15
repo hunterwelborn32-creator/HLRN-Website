@@ -1,0 +1,13 @@
+/* Monday 2026 championship feature */
+.hlrn-monday-final{box-sizing:border-box;margin:18px 0 24px;padding:clamp(16px,3vw,30px);border:1px solid #81672b;border-top:4px solid #eac25b;border-radius:12px;background:radial-gradient(ellipse at top right,#493617 0,transparent 60%),linear-gradient(125deg,#14181d,#090b0e 70%);color:#fff!important;text-align:left;box-shadow:0 12px 32px #0003;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
+.hlrn-monday-final *{box-sizing:border-box}
+.hlrn-monday-final .mf-kicker{color:#eac25b;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 8px}
+.hlrn-monday-final .mf-heading{color:#fff!important;font-size:clamp(23px,4vw,40px);font-weight:900;line-height:1.05;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 8px}
+.hlrn-monday-final .mf-meta{color:#d2d5da!important;font-size:13px;line-height:1.5;margin:0 0 18px}
+.hlrn-monday-final .mf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hlrn-monday-final .mf-card{display:flex;flex-direction:column;gap:5px;min-width:0;padding:18px;border:1px solid #5b4b2b;border-radius:8px;background:linear-gradient(135deg,#27231c,#11151b)}
+.hlrn-monday-final .mf-label{color:#eac25b;font-size:11px;letter-spacing:.10em;font-weight:900;text-transform:uppercase}
+.hlrn-monday-final .mf-name{color:#fff!important;font-size:clamp(22px,3.6vw,35px);font-weight:900;line-height:1.1;overflow-wrap:anywhere}
+.hlrn-monday-final .mf-stats{color:#d2d5da!important;font-size:13px;font-weight:600;line-height:1.5}
+.hlrn-monday-final .mf-link{display:inline-block;margin-top:16px;color:#f5d77e!important;font-size:12px;font-weight:900;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){.hlrn-monday-final .mf-grid{grid-template-columns:1fr}.hlrn-monday-final .mf-card{padding:14px}}

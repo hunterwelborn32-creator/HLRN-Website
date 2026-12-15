@@ -4046,6 +4046,7 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
 #drivers .m2-no-matches td{text-align:center;padding:28px 12px;white-space:normal}
 @media(max-width:700px){#drivers .m2-driver-search-wrap{align-items:stretch}#drivers .m2-driver-search-wrap label{flex:1 0 100%}#drivers #m2DriverSearch{flex-basis:100%}#drivers .m2-search-status{width:100%}#drivers .hlrn-mobile-driver-card{min-width:0}}
 </style>
+<link rel="stylesheet" href="../assets/monday/monday-season-finale.css?v=20261215">
 </head>
 <body>
 <div class="hlrn-standings-wallpaper" aria-hidden="true"></div>
@@ -4064,8 +4065,8 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
   <div class="cc-hero-grid">
     <div class="cc-hero-main">
       <div class="cc-kicker">High Line Racing Network • Monday Night League</div>
-      <div class="cc-title">Chase to the <span>Championship</span></div>
-      <div class="cc-sub">Live standings, championship movement, team battle, and last-race intelligence — all driven by the HLRN Monday data feed.</div>
+      <div class="cc-title">Championship <span>Final Results</span></div>
+      <div class="cc-sub">The 2026 Monday Night League season is complete. Explore final driver standings, team rankings and Talladega race results.</div>
       <div class="cc-live-row">
         <div class="cc-pill red"><strong id="updateTime">Live • Loading...</strong></div>
         <div class="cc-pill yellow">Season <strong>2</strong></div>
@@ -4073,7 +4074,7 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
       </div>
     </div>
     <aside class="cc-hero-side">
-      <div class="cc-leader-label">Championship Leader</div>
+      <div class="cc-leader-label">2026 Driver Champion</div>
       <div class="cc-leader-rank">P1</div>
       <div class="cc-leader-name" id="ccLeaderName">Loading...</div>
       <div class="cc-leader-points"><span id="ccLeaderPoints">--</span> <small>PTS</small></div>
@@ -4081,11 +4082,20 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
     </aside>
   </div>
 </section>
-<div class="cc-dashboard" aria-label="Monday championship battle dashboard">
+<section class="hlrn-monday-final" aria-label="2026 Monday Night League championship winners">
+<div class="mf-kicker">🏁 HLRN • Monday Night League • Season 2 complete</div>
+<h2 class="mf-heading">2026 Championship Final</h2>
+<p class="mf-meta">Talladega Superspeedway • December 14, 2026 • 16-race season</p>
+<div class="mf-grid">
+<article class="mf-card"><span class="mf-label">🏆 Driver champion</span><strong class="mf-name">#91 Bill Daniels</strong><span class="mf-stats">734 points • 2 wins • 29-point championship margin</span></article>
+<article class="mf-card"><span class="mf-label">🏆 Team champions</span><strong class="mf-name">Highline Racing (HLR)</strong><span class="mf-stats">594.8 team points • 10.3-point championship margin</span></article>
+</div><a class="mf-link" href="#drivers">View final driver &amp; team standings →</a>
+</section>
+<div class="cc-dashboard" aria-label="Monday final championship dashboard">
   <div class="cc-card"><div class="cc-card-label">P1 vs P2 Battle</div><div class="cc-card-value" id="ccBattleText">Loading standings</div><div class="cc-card-sub" id="ccBattleSub">Championship gap</div></div>
   <div class="cc-card"><div class="cc-card-label">Hottest Driver</div><div class="cc-card-value" id="ccHotLeader">--</div><div class="cc-card-sub" id="ccHotValue">Recent form loading</div></div>
   <div class="cc-card"><div class="cc-card-label">Biggest Mover</div><div class="cc-card-value" id="ccMoverLeader">--</div><div class="cc-card-sub" id="ccMoverValue">Standings movement</div></div>
-  <div class="cc-card"><div class="cc-card-label">Team Leader</div><div class="cc-card-value" id="ccTeamBattleLeader">--</div><div class="cc-card-sub" id="ccTeamBattleValue">Team championship</div></div>
+  <div class="cc-card"><div class="cc-card-label">2026 Team Champions</div><div class="cc-card-value" id="ccTeamBattleLeader">--</div><div class="cc-card-sub" id="ccTeamBattleValue">Team championship</div></div>
   <div class="cc-card"><div class="cc-card-label">Last 3 Points</div><div class="cc-card-value" id="ccMomentumLeader">--</div><div class="cc-card-sub" id="ccMomentumValue">Recent points leader</div></div>
 </div>
 <div class="cc-battle" id="ccTopFive"></div>
@@ -4104,7 +4114,7 @@ html[data-hlrn-theme="light"] #drivers #m2DriverSearch{background:#fff;color:#16
       SEASON 2 • HIGH LINE RACING NETWORK
     </div>
   </div>
-  <div class="ticker-network">HLRN // CHAMPIONSHIP MODE</div>
+  <div class="ticker-network">HLRN // SEASON COMPLETE</div>
 </section>
 <div class="tabs">
 <button class="tab-btn active" data-mobile-label="Drivers"
@@ -4229,7 +4239,7 @@ Loading Monday team standings...
 </div>
 <div class="cc-race-spotlight">
   <div class="cc-spotlight-card"><div class="cc-spot-label">Latest Winner</div><div class="cc-spot-main" id="ccLatestWinner">Loading...</div><div class="cc-spot-sub" id="ccLatestRace">Last race result</div></div>
-  <div class="cc-spotlight-card alt"><div class="cc-spot-label">Team Championship Leader</div><div class="cc-spot-main" id="ccTeamLeader">Loading...</div><div class="cc-spot-sub" id="ccTeamLeaderPts">Team points</div></div>
+  <div class="cc-spotlight-card alt"><div class="cc-spot-label">2026 Team Champions</div><div class="cc-spot-main" id="ccTeamLeader">Loading...</div><div class="cc-spot-sub" id="ccTeamLeaderPts">Team points</div></div>
 </div>
 <div
 id="lastRaceSummary"
@@ -4821,7 +4831,7 @@ Loading race results...
 })();
   </script>
 </section>
-<div class="cc-footer"><div><div class="cc-footer-main">HIGH LINE RACING NETWORK</div><div class="cc-footer-sub">Monday Night League • Chase to the Championship</div></div><div class="cc-footer-right">Drivers • Teams • Results • Live Data</div></div>
+<div class="cc-footer"><div><div class="cc-footer-main">HIGH LINE RACING NETWORK</div><div class="cc-footer-sub">Monday Night League • 2026 Championship Final</div></div><div class="cc-footer-right">Drivers • Teams • Results • Live Data</div></div>
 </div>
 <script>const LEAGUE = "monday";
 let drivers = [];
@@ -5944,7 +5954,7 @@ message
       const lp=safeNum(leader?.points);
       top5.innerHTML=sorted.slice(0,5).map((d,i)=>{
         const gap=lp-safeNum(d.points);
-        return '<div class="cc-battle-item"><div class="cc-battle-pos">P'+(i+1)+'</div><div class="cc-battle-name">'+escapeHTML(d.driver)+'</div><div class="cc-battle-pts">'+formatNumber(d.points)+' PTS</div><div class="cc-battle-gap">'+(i===0?'LEADER':'-'+formatNumber(gap))+'</div></div>';
+        return '<div class="cc-battle-item"><div class="cc-battle-pos">P'+(i+1)+'</div><div class="cc-battle-name">'+escapeHTML(d.driver)+'</div><div class="cc-battle-pts">'+formatNumber(d.points)+' PTS</div><div class="cc-battle-gap">'+(i===0?'CHAMPION':'-'+formatNumber(gap))+'</div></div>';
       }).join('');
     }
     const p5=sorted[4],p6=sorted[5];
