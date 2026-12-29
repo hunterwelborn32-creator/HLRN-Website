@@ -865,6 +865,7 @@ function start(){
     ["rules","Rules","rules/"],
     ["adventures","Adventures","adventures/"],
     ["admins","Meet the Admins","meet-the-admins/"],
+    ["trading-paints","Trading Paints","trading-paints/"],
     ["store","Store","store/"]
   ];
 
@@ -1215,7 +1216,7 @@ function start(){
       <div class="hgf-inner">
         <div class="hgf-brand"><span class="hgf-mark">HL</span><span><strong>High Line Racing Network</strong><small>Where the racing never stops</small></span></div>
         <nav class="hgf-links" aria-label="HLRN footer navigation">
-          <a href="${url("live/")}">Live</a><a href="${url("standings/")}">Standings</a><a href="${url("drivers/")}">Drivers</a><a href="${url("adventures/")}">Adventures</a><a href="${url("broadcasters/")}">Broadcasts</a>
+          <a href="${url("live/")}">Live</a><a href="${url("standings/")}">Standings</a><a href="${url("drivers/")}">Drivers</a><a href="${url("adventures/")}">Adventures</a><a href="${url("broadcasters/")}">Broadcasts</a><a href="${url("trading-paints/")}">Trading Paints</a>
         </nav>
         <div class="hgf-copy">© ${year} HLRN<br>High Line Racing Network</div>
       </div>`;

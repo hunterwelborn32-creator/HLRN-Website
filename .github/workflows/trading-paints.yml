@@ -1,0 +1,40 @@
+name: Trading Paints gallery refresh
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/trading-paints.yml"
+      - "tools/refresh_trading_paints.py"
+permissions:
+  contents: write
+concurrency:
+  group: trading-paints-gallery
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            trading-paints
+            tools/refresh_trading_paints.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/refresh_trading_paints.py
+      - name: Publish verified gallery changes
+        run: |
+          git add trading-paints/paints.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "HLRN Trading Paints Sync"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Refresh public Trading Paints collection"
+          git pull --rebase origin main
+          git push origin HEAD:main

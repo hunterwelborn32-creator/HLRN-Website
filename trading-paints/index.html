@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-hlrn-theme="light">
+<head>
+<script>(function(){try{var t=localStorage.getItem("hlrn_site_theme_v2")==="dark"?"dark":"light";document.documentElement.dataset.hlrnTheme=t;document.documentElement.style.colorScheme=t}catch(e){}})()</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trading Paints | Hunter Welborn | HLRN</title>
+<meta name="description" content="Browse Hunter Welborn's iRacing paint schemes, latest uploads and full Trading Paints collection.">
+<link rel="canonical" href="https://highlineracingnetwork.com/trading-paints/">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/site-shell.css?v=20261130christmas3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+html[data-hlrn-theme="light"]{--tp-bg:#eef1f5;--tp-panel:#fff;--tp-ink:#101722;--tp-muted:#536175;--tp-line:#d4dce5}
+html[data-hlrn-theme="dark"]{--tp-bg:#080d14;--tp-panel:#121a25;--tp-ink:#f5f7fb;--tp-muted:#b1bdcb;--tp-line:#2a3543}
+body.tp-page{margin:0;background:var(--tp-bg)!important;color:var(--tp-ink)!important;font-family:Barlow,Arial,sans-serif}
+#paint-showroom{max-width:1440px;margin:auto;padding:24px 24px 64px}
+#paint-showroom *{box-sizing:border-box}
+.tp-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:345px;background:#101721;color:#fff;border-top:4px solid #e31837;border-radius:12px;overflow:hidden;box-shadow:0 14px 40px #080b1420}
+.tp-hero-copy{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.tp-hero h1{font:900 clamp(44px,6vw,88px)/.9 "Barlow Condensed",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase;margin:12px 0 16px;color:#fff}
+.tp-hero p{font-size:17px;line-height:1.55;color:#d6dce4;max-width:390px;margin:0 0 22px}
+.tp-kicker{font-size:13px;font-weight:800;color:#ff526c;letter-spacing:.12em;text-transform:uppercase}
+.tp-hero-art{position:relative;overflow:hidden;min-height:245px;background:linear-gradient(135deg,#101721,#263749)}
+.tp-hero-art img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.tp-hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101721 0%,transparent 35%)}
+.tp-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:6px;background:#d51735;color:#fff!important;text-decoration:none;font-weight:800;min-height:44px}
+.tp-btn:hover{background:#af122b}
+.tp-section{margin-top:36px}.tp-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.tp-head h2{font:800 clamp(30px,4vw,43px)/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;margin:0;color:var(--tp-ink)}
+.tp-head p,.tp-status{color:var(--tp-muted);font-size:14px;margin:0}
+.tp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tp-card{min-width:0;background:var(--tp-panel);border:1px solid var(--tp-line);border-radius:10px;overflow:hidden;box-shadow:0 5px 16px #080b140a}
+.tp-card>a{display:block;color:var(--tp-ink)!important;text-decoration:none}
+.tp-card>a:hover h3{text-decoration:underline}
+.tp-image{aspect-ratio:16/9;overflow:hidden;background:#202a38;display:grid;place-items:center;color:#fff;font-size:13px}
+.tp-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.tp-card:hover img{transform:scale(1.035)}
+.tp-card-copy{padding:15px 16px 17px}
+.tp-card h3{font:800 23px/1.12 "Barlow Condensed",Arial,sans-serif;margin:0 0 5px;color:var(--tp-ink)}
+.tp-card p{font-size:14px;margin:0;color:var(--tp-muted);line-height:1.35}
+.tp-card .tp-view{display:block;color:var(--tp-ink);font-size:13px;font-weight:800;margin-top:12px}
+.tp-tools{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 20px}
+.tp-field{display:flex;flex-direction:column;gap:5px;flex:1;min-width:160px}
+.tp-field label{font-size:13px;color:var(--tp-muted);font-weight:700}
+.tp-field input,.tp-field select{width:100%;background:var(--tp-panel);border:1px solid var(--tp-line);color:var(--tp-ink);border-radius:6px;padding:12px;font:600 15px Barlow,Arial,sans-serif}
+.tp-field:first-child{flex:2}
+.tp-status a{color:inherit;text-decoration:underline}
+.tp-card a:focus-visible,.tp-btn:focus-visible,.tp-field input:focus-visible,.tp-field select:focus-visible{outline:3px solid #e31837;outline-offset:3px}
+@media(max-width:860px){.tp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tp-hero{grid-template-columns:1fr}.tp-hero-art:after{background:linear-gradient(180deg,#101721,transparent 30%)}}
+@media(max-width:540px){#paint-showroom{padding:16px 12px 40px}.tp-grid{grid-template-columns:1fr;gap:12px}.tp-hero-art{min-height:210px}.tp-field{min-width:100%;}.tp-hero-copy{padding:24px}.tp-section{margin-top:26px}}
+@media(prefers-reduced-motion:reduce){.tp-image img{transition:none}}
+</style>
+</head>
+<body class="tp-page">
+<main id="paint-showroom">
+<section class="tp-hero">
+<div class="tp-hero-copy"><span class="tp-kicker">HLRN / Hunter Welborn</span><h1>Trading Paints</h1><p>Explore my custom iRacing liveries, browse the latest releases and find your next paint scheme on Trading Paints.</p><a class="tp-btn" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Visit my full Trading Paints profile ↗</a></div>
+<div class="tp-hero-art"><img id="tp-hero-img" src="https://showroom-assets.tradingpaints.gg/thumbs/1270618_1.jpg" alt="Ghost Energy race car paint preview"></div>
+</section>
+<section class="tp-section" aria-labelledby="tp-latest-title"><div class="tp-head"><h2 id="tp-latest-title">Latest uploads</h2><p>Newest public releases</p></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
+<section class="tp-section" aria-labelledby="tp-collection-title"><div class="tp-head"><h2 id="tp-collection-title">Full collection</h2><p id="tp-count" aria-live="polite">Loading collection…</p></div>
+<div class="tp-tools"><div class="tp-field"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search name or vehicle"></div><div class="tp-field"><label for="tp-vehicle">Vehicle</label><select id="tp-vehicle"><option value="">All vehicles</option></select></div><div class="tp-field"><label for="tp-sort">Sort</label><select id="tp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Name A–Z</option></select></div></div>
+<div id="tp-all" class="tp-grid"></div><p id="tp-status" class="tp-status" role="status"></p>
+<noscript><p>Enable JavaScript for the gallery, or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view every paint on Trading Paints</a>.</p></noscript>
+</section></main>
+<script defer src="/assets/site-shell.js?v=20261229paints1"></script>
+<script defer src="./gallery.js?v=1"></script>
+</body></html>
