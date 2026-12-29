@@ -58,6 +58,7 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 @media(max-width:480px){html body.tp-page #paint-showroom{width:calc(100% - 24px)!important}#paint-showroom .tp-mast{padding:21px 18px}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:1fr}#paint-showroom .tp-card h3{font-size:23px}#paint-showroom .tp-section{margin-top:25px}#paint-showroom .tp-tools{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#paint-showroom .tp-card{transition:none}}
 </style>
+<link rel="stylesheet" href="./viewer.css?v=1">
 </head>
 <body class="tp-page">
 <main id="paint-showroom">
@@ -65,6 +66,34 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 <div><p class="tp-byline">Hunter Welborn · HLRN</p><h1>Trading Paints</h1><p class="tp-sub">Custom iRacing paint schemes for the grid. Discover the latest releases and explore the entire collection.</p></div>
 <div class="tp-profile"><div class="tp-metrics"><div class="tp-metric"><strong id="tp-total">—</strong><span>Public paints</span></div><div class="tp-metric"><strong id="tp-vehicles">—</strong><span>Vehicle models</span></div></div><div class="tp-actions"><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Trading Paints profile ↗</a><a class="tp-secondary" href="#tp-collection-title">Browse all</a></div></div>
 </header>
+<section class="tp-section tp-viewer-section" id="tp-viewer" aria-labelledby="tp-viewer-title">
+  <div class="tp-head"><h2 id="tp-viewer-title">Interactive showroom</h2><p id="tp-view-mode">Paint viewer</p></div>
+  <div class="tp-viewer-panel">
+    <div class="tp-viewer-stage" id="tp-stage" tabindex="0" role="group" aria-label="Interactive car image. Left and right arrows change views; plus and minus zoom.">
+      <img id="tp-view-image" alt="" draggable="false" hidden>
+      <p id="tp-view-error" role="status">Loading paint preview…</p>
+      <div class="tp-view-overlay" aria-hidden="true"><span id="tp-view-badge">SHOWROOM</span><span id="tp-view-counter"></span></div>
+      <div class="tp-zoom-stack" aria-label="Zoom controls">
+        <button type="button" id="tp-zoom-in" aria-label="Zoom in">+</button>
+        <output id="tp-zoom-level">100%</output>
+        <button type="button" id="tp-zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="tp-zoom-reset" aria-label="Reset zoom" title="Reset zoom">⟲</button>
+      </div>
+      <div class="tp-view-hint" id="tp-view-hint">Zoom to inspect details</div>
+    </div>
+    <div class="tp-viewer-info">
+      <div><p class="tp-view-kicker">PAINT DETAIL</p><h3 id="tp-view-name">Choose a paint</h3><p id="tp-view-car"></p></div>
+      <div class="tp-view-actions"><a id="tp-view-link" class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">View on Trading Paints ↗</a></div>
+    </div>
+    <div class="tp-view-navigation">
+      <button type="button" id="tp-view-prev" aria-label="Previous angle">‹</button>
+      <div id="tp-view-frames" aria-label="Available angles"></div>
+      <input id="tp-frame-slider" type="range" min="0" max="0" value="0" aria-label="Turntable angle" hidden>
+      <button type="button" id="tp-view-next" aria-label="Next angle">›</button>
+    </div>
+    <p id="tp-view-note" class="tp-view-note" aria-live="polite"></p>
+  </div>
+</section>
 <section class="tp-section" aria-labelledby="tp-latest-title"><div class="tp-head"><h2 id="tp-latest-title">Latest uploads</h2><p>Newest releases</p></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
 <section class="tp-section" aria-labelledby="tp-collection-title"><div class="tp-head"><h2 id="tp-collection-title">Full collection</h2><p id="tp-count" aria-live="polite">Loading collection…</p></div>
 <div class="tp-tools"><div class="tp-field"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search name or vehicle"></div><div class="tp-field"><label for="tp-vehicle">Vehicle</label><select id="tp-vehicle"><option value="">All vehicles</option></select></div><div class="tp-field"><label for="tp-sort">Sort</label><select id="tp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Name A–Z</option></select></div></div>
@@ -72,5 +101,6 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 <noscript><p>Enable JavaScript for the gallery, or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view every paint on Trading Paints</a>.</p></noscript>
 </section></main>
 <script defer src="/assets/site-shell.js?v=20261229regularbrand1"></script>
-<script defer src="./gallery.js?v=2"></script>
+<script defer src="./viewer.js?v=1"></script>
+<script defer src="./gallery.js?v=3"></script>
 </body></html>

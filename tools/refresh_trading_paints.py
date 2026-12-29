@@ -5,10 +5,14 @@ import json
 import re
 import urllib.robotparser
 from pathlib import Path
+from urllib.parse import urlparse
+from time import sleep
 from playwright.sync_api import sync_playwright
 
 PROFILE = "https://www.tradingpaints.com/profile/527551/Hunter-Welborn"
 OUT = Path("trading-paints/paints.json")
+old = json.loads(OUT.read_text()) if OUT.exists() else None
+previous = {p["id"]: p for p in (old or {}).get("paints", [])}
 SELECTOR = '#showroom_list a[href*="/showroom/view/"]'
 robot = urllib.robotparser.RobotFileParser("https://www.tradingpaints.com/robots.txt")
 robot.read()
@@ -46,6 +50,42 @@ with sync_playwright() as playwright:
         title: parts[0], vehicle: parts.slice(1).join(" "),
         image: a.querySelector("img")?.src, url: a.href}
     })""")
+    # Preserve verified photo URLs, then enrich new and previously unscanned
+    # paints in small batches. Detail failures never interrupt the profile sync.
+    for item in items:
+        photos = previous.get(item.get("id"), {}).get("photos")
+        if isinstance(photos, list) and photos:
+            item["photos"] = photos
+    if len(items) == expected and len({p.get("id") for p in items}) == expected:
+        candidates = sorted(items, key=lambda p: int(p.get("id") or "0"), reverse=True)
+        candidates = [p for p in candidates if not p.get("photos")][:10]
+        for item in candidates:
+            url = item.get("url") or ""
+            ident = item.get("id") or ""
+            if (not re.fullmatch(r"\d+", ident) or
+                    not url.startswith(f"https://www.tradingpaints.com/showroom/view/{ident}/") or
+                    not robot.can_fetch("HLRN-Paint-Gallery", url)):
+                continue
+            try:
+                sleep(1)
+                response = page.goto(url, wait_until="domcontentloaded", timeout=12000)
+                if not response or not response.ok:
+                    continue
+                page.locator("#showroom_pics img").first.wait_for(timeout=5000)
+                raw = page.locator("#showroom_pics img").evaluate_all(
+                    "imgs => imgs.map(i => i.src)")
+                photos = []
+                for src in raw:
+                    parsed = urlparse(src)
+                    if (parsed.scheme == "https" and parsed.netloc == "showroom-assets.tradingpaints.gg"
+                            and parsed.path.startswith(f"/pics/{ident}_")
+                            and re.search(r"\.(?:jpe?g|png|webp)$", parsed.path, re.I)
+                            and src not in photos):
+                        photos.append(src)
+                if photos:
+                    item["photos"] = photos
+            except Exception as exc:
+                print(f"Photo angles unavailable for {ident}: {type(exc).__name__}")
     browser.close()
 if len(items) != expected or len({p.get("id") for p in items}) != expected:
     raise RuntimeError(f"Incomplete collection: {len(items)} of {expected}")
@@ -57,7 +97,6 @@ for p in items:
         raise RuntimeError("Unexpected paint metadata")
 items.sort(key=lambda p: int(p["id"]), reverse=True)
 data = {"profile": PROFILE, "name": "Hunter Welborn", "paints": items}
-old = json.loads(OUT.read_text()) if OUT.exists() else None
 if old != data:
     OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 print(f"Verified {len(items)} public paints.")
