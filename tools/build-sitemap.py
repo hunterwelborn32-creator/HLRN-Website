@@ -25,6 +25,7 @@ STATIC_ROUTES = [
     "/broadcast/",
     "/broadcasters/",
     "/store/",
+    "/trading-paints/",
 ]
 
 def pretty_name(name):
