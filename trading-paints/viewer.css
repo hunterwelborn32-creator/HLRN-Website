@@ -27,3 +27,8 @@
 #paint-showroom #tp-viewer{scroll-margin-top:100px}
 @media(max-width:600px){#paint-showroom .tp-zoom-stack{top:7px;right:7px;gap:0;padding:3px}#paint-showroom .tp-zoom-stack button{width:32px;height:30px;font-size:20px}#paint-showroom .tp-zoom-stack output{font-size:10px;min-width:32px}#paint-showroom .tp-view-overlay{top:7px;left:7px;gap:4px}#paint-showroom .tp-view-overlay span,#paint-showroom .tp-view-hint{font-size:10px;padding:5px 7px}#paint-showroom .tp-view-hint{bottom:7px}#paint-showroom .tp-viewer-info,#paint-showroom .tp-view-navigation{padding-left:12px;padding-right:12px}#paint-showroom .tp-view-note{padding-left:12px;padding-right:12px}#paint-showroom #tp-view-frames button{width:75px}}
 #paint-showroom #tp-view-frames[hidden]{display:none!important}
+
+/* Keep the viewing stage full width even when the height cap applies. */
+#paint-showroom .tp-viewer-stage{width:100%;max-width:none!important;min-width:0}
+#paint-showroom .tp-zoom-stack button,#paint-showroom .tp-view-navigation>button{font-size:24px!important;line-height:1!important;letter-spacing:0!important}
+@media(max-width:600px){#paint-showroom .tp-zoom-stack button{font-size:20px!important}}
