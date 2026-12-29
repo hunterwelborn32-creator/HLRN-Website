@@ -792,7 +792,7 @@ function start(){
 
   // Always use the current shared shell stylesheet. This gives every page
   // the same global mobile layer without requiring page-by-page CSS edits.
-  const SHELL_CSS_VERSION="20261130christmas3";
+  const SHELL_CSS_VERSION="20261229regularbrand1";
   let shellCss=[...document.querySelectorAll('link[rel="stylesheet"]')].find(link=>/\/site-shell\.css(?:\?|$)/i.test(link.getAttribute("href")||""));
   if(!shellCss){
     shellCss=document.createElement("link");
@@ -954,10 +954,10 @@ function start(){
     const y=parts.find(part=>part.type==="year")?.value;
     const m=parts.find(part=>part.type==="month")?.value;
     const d=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",day:"2-digit"}).format(new Date());
-    const isChristmas2026=y==="2026"&&(m==="12"||(m==="11"&&Number(d)>=30));
-    const isNovember2026=y==="2026"&&m==="11"&&!isChristmas2026;
+    const isNovember2026=y==="2026"&&m==="11"&&Number(d)<30;
     document.documentElement.classList.toggle("hlrn-thanksgiving-2026",isNovember2026);
-    document.documentElement.classList.toggle("hlrn-christmas-2026",isChristmas2026);
+    // Restore standard Day/Night branding after the 2026 holiday campaign.
+    document.documentElement.classList.remove("hlrn-christmas-2026");
     syncHarvestEffects(isNovember2026);
   }
   syncThanksgivingNav();
