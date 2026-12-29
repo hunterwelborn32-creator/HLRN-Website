@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:37:41Z",
+  "generatedAt": "2026-12-29T15:04:17Z",
   "count": 86,
   "drivers": [
     {
@@ -95,7 +95,7 @@
       "number": "27",
       "photoSlug": "brandon-beyke",
       "hasPhoto": true,
-      "iRating": 5532,
+      "iRating": 5619,
       "series": [
         "monday",
         "sunday"
@@ -218,7 +218,7 @@
       "number": "28",
       "photoSlug": "bryce-hinton",
       "hasPhoto": true,
-      "iRating": 2762,
+      "iRating": 2702,
       "series": [
         "hosted",
         "monday",
@@ -404,7 +404,7 @@
       "number": "11",
       "photoSlug": "donny-beach",
       "hasPhoto": true,
-      "iRating": 2139,
+      "iRating": 2238,
       "series": [
         "monday",
         "sunday"
@@ -595,7 +595,7 @@
       "number": "72",
       "photoSlug": "evan-parry",
       "hasPhoto": true,
-      "iRating": 2327,
+      "iRating": 2638,
       "series": [
         "monday",
         "sunday"
@@ -762,7 +762,7 @@
       "number": "93",
       "photoSlug": "javone-thompson",
       "hasPhoto": true,
-      "iRating": 3611,
+      "iRating": 3519,
       "series": [
         "monday",
         "sunday"
@@ -885,7 +885,7 @@
       "number": "69",
       "photoSlug": "john-miles",
       "hasPhoto": true,
-      "iRating": 2125,
+      "iRating": 2096,
       "series": [
         "hosted",
         "monday",
@@ -970,10 +970,10 @@
       "name": "Jt Huskins",
       "slug": "jt-huskins",
       "url": "/drivers/jt-huskins/",
-      "number": "—",
+      "number": "45",
       "photoSlug": "",
       "hasPhoto": false,
-      "iRating": 1335,
+      "iRating": 1470,
       "series": [
         "monday",
         "sunday"
@@ -1039,7 +1039,7 @@
       "number": "58",
       "photoSlug": "justin-lee-pearson",
       "hasPhoto": true,
-      "iRating": 3732,
+      "iRating": 3619,
       "series": [
         "hosted"
       ],
@@ -1285,7 +1285,7 @@
       "number": "27",
       "photoSlug": "",
       "hasPhoto": false,
-      "iRating": 892,
+      "iRating": 776,
       "series": [
         "monday"
       ],
@@ -1326,7 +1326,7 @@
       "number": "60",
       "photoSlug": "nicholas-moody",
       "hasPhoto": true,
-      "iRating": 1212,
+      "iRating": 1296,
       "series": [
         "monday",
         "sunday"
@@ -1345,18 +1345,21 @@
       "name": "Patrick Craven",
       "slug": "patrick-craven",
       "url": "/drivers/patrick-craven/",
-      "number": "—",
+      "number": "3",
       "photoSlug": "",
       "hasPhoto": false,
-      "iRating": 1461,
+      "iRating": 1383,
       "series": [
+        "monday",
         "sunday"
       ],
       "ids": {
-        "sunday": "122861"
+        "sunday": "122861",
+        "monday": "122861"
       },
       "teams": {
-        "sunday": "GEN X"
+        "sunday": "GEN X",
+        "monday": null
       },
       "aliases": []
     },
@@ -1367,7 +1370,7 @@
       "number": "78",
       "photoSlug": "randy-schweitzer",
       "hasPhoto": true,
-      "iRating": 1237,
+      "iRating": 1355,
       "series": [
         "sunday"
       ],
@@ -1405,7 +1408,7 @@
       "number": "05",
       "photoSlug": "ricky-miles",
       "hasPhoto": true,
-      "iRating": 1008,
+      "iRating": 1131,
       "series": [
         "monday"
       ],
@@ -1550,7 +1553,7 @@
       "number": "09",
       "photoSlug": "shawn-stamper",
       "hasPhoto": true,
-      "iRating": 3122,
+      "iRating": 3152,
       "series": [
         "hosted",
         "monday",
@@ -1755,7 +1758,7 @@
       "number": "07",
       "photoSlug": "",
       "hasPhoto": false,
-      "iRating": 2760,
+      "iRating": 2573,
       "series": [
         "sunday"
       ],
