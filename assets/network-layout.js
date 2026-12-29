@@ -15,7 +15,7 @@
     "race-intelligence":"Race intelligence",
     "drivers":"Driver roster", "team-pages":"Team headquarters", "standings":"Standings",
     "adventures":"Adventures", "news":"Race recaps", "broadcasters":"Broadcasts",
-    "store":"Store", "meet-the-admins":"Meet the admins", "rules":"Rulebook",
+    "store":"Store", "trading-paints":"Trading Paints", "meet-the-admins":"Meet the admins", "rules":"Rulebook",
     "control-center":"Network control", "my-hlrn":"My HLRN", "foundation-check.html":"Site diagnostics"
   };
   const key = labels[section] ? section : "404";
@@ -24,7 +24,7 @@
     ["competition", ["standings","results","race-preview"]],
     ["timing", ["live","racing","race-intelligence"]],
     ["garage", ["drivers","team-pages","my-hlrn","meet-the-admins"]],
-    ["features", ["news","broadcasters","adventures","store"]],
+    ["features", ["news","broadcasters","adventures","store","trading-paints"]],
   ];
   html.dataset.networkLayout = key;
   html.dataset.networkGroup = grouped.find(([, routes]) => routes.includes(key))?.[0] || "network";

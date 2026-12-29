@@ -10,59 +10,67 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
-html[data-hlrn-theme="light"]{--tp-bg:#eef1f5;--tp-panel:#fff;--tp-ink:#101722;--tp-muted:#536175;--tp-line:#d4dce5}
-html[data-hlrn-theme="dark"]{--tp-bg:#080d14;--tp-panel:#121a25;--tp-ink:#f5f7fb;--tp-muted:#b1bdcb;--tp-line:#2a3543}
-body.tp-page{margin:0;background:var(--tp-bg)!important;color:var(--tp-ink)!important;font-family:Barlow,Arial,sans-serif}
-#paint-showroom{max-width:1440px;margin:auto;padding:24px 24px 64px}
+html[data-hlrn-theme="light"]{--tp-bg:#f0f2f6;--tp-panel:#fff;--tp-ink:#101722;--tp-muted:#536175;--tp-line:#d7dee8;--tp-shadow:0 5px 18px #1826380d;--tp-accent:#bc1732}
+html[data-hlrn-theme="dark"]{--tp-bg:#080e18;--tp-panel:#111b29;--tp-ink:#f5f7fb;--tp-muted:#a8b7c9;--tp-line:#2a384a;--tp-shadow:0 6px 20px #0003;--tp-accent:#ff526c}
+html body.tp-page{margin:0;background:var(--tp-bg)!important;color:var(--tp-ink)!important;font-family:Barlow,Arial,sans-serif;min-width:0}
+html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 64px),1520px)!important;max-width:1520px!important;min-width:0!important;margin:0 auto!important;padding:26px 0 60px!important;align-self:center!important;box-sizing:border-box;border:none!important;background:transparent!important;box-shadow:none!important;text-align:left!important}
 #paint-showroom *{box-sizing:border-box}
-.tp-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:345px;background:#101721;color:#fff;border-top:4px solid #e31837;border-radius:12px;overflow:hidden;box-shadow:0 14px 40px #080b1420}
-.tp-hero-copy{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.tp-hero h1{font:900 clamp(44px,6vw,88px)/.9 "Barlow Condensed",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase;margin:12px 0 16px;color:#fff}
-.tp-hero p{font-size:17px;line-height:1.55;color:#d6dce4;max-width:390px;margin:0 0 22px}
-.tp-kicker{font-size:13px;font-weight:800;color:#ff526c;letter-spacing:.12em;text-transform:uppercase}
-.tp-hero-art{position:relative;overflow:hidden;min-height:245px;background:linear-gradient(135deg,#101721,#263749)}
-.tp-hero-art img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
-.tp-hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101721 0%,transparent 35%)}
-.tp-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:6px;background:#d51735;color:#fff!important;text-decoration:none;font-weight:800;min-height:44px}
-.tp-btn:hover{background:#af122b}
-.tp-section{margin-top:36px}.tp-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
-.tp-head h2{font:800 clamp(30px,4vw,43px)/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;margin:0;color:var(--tp-ink)}
-.tp-head p,.tp-status{color:var(--tp-muted);font-size:14px;margin:0}
-.tp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.tp-card{min-width:0;background:var(--tp-panel);border:1px solid var(--tp-line);border-radius:10px;overflow:hidden;box-shadow:0 5px 16px #080b140a}
-.tp-card>a{display:block;color:var(--tp-ink)!important;text-decoration:none}
-.tp-card>a:hover h3{text-decoration:underline}
-.tp-image{aspect-ratio:16/9;overflow:hidden;background:#202a38;display:grid;place-items:center;color:#fff;font-size:13px}
-.tp-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
-.tp-card:hover img{transform:scale(1.035)}
-.tp-card-copy{padding:15px 16px 17px}
-.tp-card h3{font:800 23px/1.12 "Barlow Condensed",Arial,sans-serif;margin:0 0 5px;color:var(--tp-ink)}
-.tp-card p{font-size:14px;margin:0;color:var(--tp-muted);line-height:1.35}
-.tp-card .tp-view{display:block;color:var(--tp-ink);font-size:13px;font-weight:800;margin-top:12px}
-.tp-tools{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 20px}
-.tp-field{display:flex;flex-direction:column;gap:5px;flex:1;min-width:160px}
-.tp-field label{font-size:13px;color:var(--tp-muted);font-weight:700}
-.tp-field input,.tp-field select{width:100%;background:var(--tp-panel);border:1px solid var(--tp-line);color:var(--tp-ink);border-radius:6px;padding:12px;font:600 15px Barlow,Arial,sans-serif}
-.tp-field:first-child{flex:2}
-.tp-status a{color:inherit;text-decoration:underline}
-.tp-card a:focus-visible,.tp-btn:focus-visible,.tp-field input:focus-visible,.tp-field select:focus-visible{outline:3px solid #e31837;outline-offset:3px}
-@media(max-width:860px){.tp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tp-hero{grid-template-columns:1fr}.tp-hero-art:after{background:linear-gradient(180deg,#101721,transparent 30%)}}
-@media(max-width:540px){#paint-showroom{padding:16px 12px 40px}.tp-grid{grid-template-columns:1fr;gap:12px}.tp-hero-art{min-height:210px}.tp-field{min-width:100%;}.tp-hero-copy{padding:24px}.tp-section{margin-top:26px}}
-@media(prefers-reduced-motion:reduce){.tp-image img{transition:none}}
+#paint-showroom .tp-mast{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px;padding:32px 36px;border:1px solid #34445a;border-left:5px solid #e31837;border-radius:9px;color:#fff;background:radial-gradient(ellipse at 83% 10%,#283e57 0%,transparent 55%),linear-gradient(112deg,#0d1624,#151f2e 64%,#0c1420);box-shadow:0 12px 32px #05091120}
+#paint-showroom .tp-mast:after{content:"";position:absolute;z-index:-1;right:-8%;top:-85%;width:48%;height:270%;transform:skewX(-28deg);background:repeating-linear-gradient(90deg,transparent 0 42px,#ffffff09 42px 44px,transparent 44px 70px);pointer-events:none}
+#paint-showroom .tp-byline{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#aabbd0!important;margin:0 0 9px}
+#paint-showroom h1{font:900 clamp(44px,4.8vw,72px)/.95 "Barlow Condensed",Arial,sans-serif;letter-spacing:-.015em;text-transform:uppercase;margin:0 0 12px;color:#fff!important;max-width:none!important;text-shadow:none!important;overflow-wrap:normal}
+#paint-showroom .tp-sub{font-size:16px;line-height:1.45;color:#d7e0ec!important;margin:0;max-width:60ch}
+#paint-showroom .tp-profile{display:flex;flex-direction:column;gap:15px;min-width:270px;align-items:stretch}
+#paint-showroom .tp-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+#paint-showroom .tp-metric{border-left:2px solid #e31837;padding:0 14px}
+#paint-showroom .tp-metric strong{display:block;font:800 34px/1 "Barlow Condensed",Arial,sans-serif;color:#fff!important;font-variant-numeric:tabular-nums}
+#paint-showroom .tp-metric span{display:block;font-size:12px;font-weight:700;color:#b8c6d6!important;margin-top:4px}
+#paint-showroom .tp-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#paint-showroom .tp-cta{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 15px;border-radius:5px;background:#d71937;color:#fff!important;text-decoration:none!important;font-size:14px;font-weight:800;white-space:normal}
+#paint-showroom .tp-cta:hover{background:#b3132c}
+#paint-showroom .tp-secondary{color:#e2e9f4!important;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+#paint-showroom .tp-section{margin-top:32px}
+#paint-showroom .tp-head{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:1px solid var(--tp-line);padding-bottom:12px;margin-bottom:16px;flex-wrap:wrap}
+#paint-showroom .tp-head h2{display:flex;align-items:center;gap:10px;font:800 clamp(28px,3vw,38px)/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;margin:0;color:var(--tp-ink)!important;text-shadow:none!important;letter-spacing:0!important}
+#paint-showroom .tp-head h2:before{content:"";width:4px;height:.85em;background:#e31837;transform:skewX(-12deg);flex:none}
+#paint-showroom .tp-head p,#paint-showroom .tp-status{color:var(--tp-muted)!important;font-size:14px;margin:0;font-weight:600}
+#paint-showroom .tp-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;min-width:0}
+#paint-showroom #tp-latest{grid-template-columns:repeat(3,minmax(0,1fr))}
+#paint-showroom .tp-card{min-width:0;max-width:none;background:var(--tp-panel)!important;border:1px solid var(--tp-line)!important;border-radius:8px;overflow:hidden;box-shadow:var(--tp-shadow);transition:transform .18s,border-color .18s;display:flex}
+#paint-showroom .tp-card:hover{border-color:var(--tp-accent)!important;transform:translateY(-2px)}
+#paint-showroom .tp-card>a{display:flex;flex-direction:column;min-width:0;width:100%;color:var(--tp-ink)!important;text-decoration:none!important}
+#paint-showroom .tp-image{position:relative;aspect-ratio:16/9;overflow:hidden;background:#141c28;display:grid;place-items:center;color:#fff;font-size:13px}
+#paint-showroom .tp-image img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain;display:block;margin:0!important;border-radius:0!important}
+#paint-showroom .tp-card-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px 13px;flex:1}
+#paint-showroom .tp-card h3{font:800 22px/1.13 "Barlow Condensed",Arial,sans-serif;margin:0 0 4px;color:var(--tp-ink)!important;overflow-wrap:anywhere;text-shadow:none!important;letter-spacing:0!important}
+#paint-showroom .tp-card p{font-size:13px;margin:0;color:var(--tp-muted)!important;line-height:1.3}
+#paint-showroom .tp-link-icon{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--tp-line);border-radius:5px;color:var(--tp-accent)!important;font-weight:900;font-size:19px}
+#paint-showroom .tp-card:hover .tp-link-icon{background:#d71937;border-color:#d71937;color:#fff!important}
+#paint-showroom .tp-tools{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:12px;margin:0 0 20px;padding:14px;background:var(--tp-panel);border:1px solid var(--tp-line);border-radius:8px}
+#paint-showroom .tp-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+#paint-showroom .tp-field label{font-size:12px;color:var(--tp-muted)!important;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+#paint-showroom .tp-field input,#paint-showroom .tp-field select{width:100%!important;min-width:0;background:var(--tp-bg)!important;border:1px solid var(--tp-line)!important;color:var(--tp-ink)!important;border-radius:5px;padding:12px;font:600 14px Barlow,Arial,sans-serif;min-height:43px}
+#paint-showroom .tp-status{margin-top:15px;line-height:1.5}
+#paint-showroom .tp-status a{color:var(--tp-accent)!important;text-decoration:underline}
+#paint-showroom .tp-card a:focus-visible,#paint-showroom .tp-cta:focus-visible,#paint-showroom .tp-field input:focus-visible,#paint-showroom .tp-field select:focus-visible{outline:3px solid #e31837;outline-offset:3px}
+@media(max-width:1150px){#paint-showroom .tp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){html body.tp-page #paint-showroom{width:calc(100% - 32px)!important;padding-top:18px!important}#paint-showroom .tp-mast{grid-template-columns:1fr;gap:22px;padding:24px}#paint-showroom .tp-profile{min-width:0}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#paint-showroom .tp-tools{grid-template-columns:1fr 1fr}#paint-showroom .tp-field:first-child{grid-column:1/-1}}
+@media(max-width:480px){html body.tp-page #paint-showroom{width:calc(100% - 24px)!important}#paint-showroom .tp-mast{padding:21px 18px}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:1fr}#paint-showroom .tp-card h3{font-size:23px}#paint-showroom .tp-section{margin-top:25px}#paint-showroom .tp-tools{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#paint-showroom .tp-card{transition:none}}
 </style>
 </head>
 <body class="tp-page">
 <main id="paint-showroom">
-<section class="tp-hero">
-<div class="tp-hero-copy"><span class="tp-kicker">HLRN / Hunter Welborn</span><h1>Trading Paints</h1><p>Explore my custom iRacing liveries, browse the latest releases and find your next paint scheme on Trading Paints.</p><a class="tp-btn" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Visit my full Trading Paints profile ↗</a></div>
-<div class="tp-hero-art"><img id="tp-hero-img" src="https://showroom-assets.tradingpaints.gg/thumbs/1270618_1.jpg" alt="Ghost Energy race car paint preview"></div>
-</section>
-<section class="tp-section" aria-labelledby="tp-latest-title"><div class="tp-head"><h2 id="tp-latest-title">Latest uploads</h2><p>Newest public releases</p></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
+<header class="tp-mast">
+<div><p class="tp-byline">Hunter Welborn · HLRN</p><h1>Trading Paints</h1><p class="tp-sub">Custom iRacing paint schemes for the grid. Discover the latest releases and explore the entire collection.</p></div>
+<div class="tp-profile"><div class="tp-metrics"><div class="tp-metric"><strong id="tp-total">—</strong><span>Public paints</span></div><div class="tp-metric"><strong id="tp-vehicles">—</strong><span>Vehicle models</span></div></div><div class="tp-actions"><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Trading Paints profile ↗</a><a class="tp-secondary" href="#tp-collection-title">Browse all</a></div></div>
+</header>
+<section class="tp-section" aria-labelledby="tp-latest-title"><div class="tp-head"><h2 id="tp-latest-title">Latest uploads</h2><p>Newest releases</p></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
 <section class="tp-section" aria-labelledby="tp-collection-title"><div class="tp-head"><h2 id="tp-collection-title">Full collection</h2><p id="tp-count" aria-live="polite">Loading collection…</p></div>
 <div class="tp-tools"><div class="tp-field"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search name or vehicle"></div><div class="tp-field"><label for="tp-vehicle">Vehicle</label><select id="tp-vehicle"><option value="">All vehicles</option></select></div><div class="tp-field"><label for="tp-sort">Sort</label><select id="tp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Name A–Z</option></select></div></div>
 <div id="tp-all" class="tp-grid"></div><p id="tp-status" class="tp-status" role="status"></p>
 <noscript><p>Enable JavaScript for the gallery, or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view every paint on Trading Paints</a>.</p></noscript>
 </section></main>
-<script defer src="/assets/site-shell.js?v=20261229paints1"></script>
-<script defer src="./gallery.js?v=1"></script>
+<script defer src="/assets/site-shell.js?v=20261229paints2"></script>
+<script defer src="./gallery.js?v=2"></script>
 </body></html>
