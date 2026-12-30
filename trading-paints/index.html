@@ -4,82 +4,39 @@
 <script>(function(){try{var t=localStorage.getItem("hlrn_site_theme_v2")==="dark"?"dark":"light";document.documentElement.dataset.hlrnTheme=t;document.documentElement.style.colorScheme=t}catch(e){}})()</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trading Paints | Hunter Welborn | HLRN</title>
-<meta name="description" content="Browse Hunter Welborn's iRacing paint schemes, latest uploads and full Trading Paints collection.">
+<meta name="description" content="Explore Hunter Welborn’s HLRN iRacing paint collection, with interactive Next Gen Ford, Chevrolet and Toyota 3D models.">
 <link rel="canonical" href="https://highlineracingnetwork.com/trading-paints/">
 <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/site-shell.css?v=20261229regularbrand1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
-<style>
-html[data-hlrn-theme="light"]{--tp-bg:#f0f2f6;--tp-panel:#fff;--tp-ink:#101722;--tp-muted:#536175;--tp-line:#d7dee8;--tp-shadow:0 5px 18px #1826380d;--tp-accent:#bc1732}
-html[data-hlrn-theme="dark"]{--tp-bg:#080e18;--tp-panel:#111b29;--tp-ink:#f5f7fb;--tp-muted:#a8b7c9;--tp-line:#2a384a;--tp-shadow:0 6px 20px #0003;--tp-accent:#ff526c}
-html body.tp-page{margin:0;background:var(--tp-bg)!important;color:var(--tp-ink)!important;font-family:Barlow,Arial,sans-serif;min-width:0}
-html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 64px),1520px)!important;max-width:1520px!important;min-width:0!important;margin:0 auto!important;padding:26px 0 60px!important;align-self:center!important;box-sizing:border-box;border:none!important;background:transparent!important;box-shadow:none!important;text-align:left!important}
-#paint-showroom *{box-sizing:border-box}
-#paint-showroom .tp-mast{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px;padding:32px 36px;border:1px solid #34445a;border-left:5px solid #e31837;border-radius:9px;color:#fff;background:radial-gradient(ellipse at 83% 10%,#283e57 0%,transparent 55%),linear-gradient(112deg,#0d1624,#151f2e 64%,#0c1420);box-shadow:0 12px 32px #05091120}
-#paint-showroom .tp-mast:after{content:"";position:absolute;z-index:-1;right:-8%;top:-85%;width:48%;height:270%;transform:skewX(-28deg);background:repeating-linear-gradient(90deg,transparent 0 42px,#ffffff09 42px 44px,transparent 44px 70px);pointer-events:none}
-#paint-showroom .tp-byline{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#aabbd0!important;margin:0 0 9px}
-#paint-showroom h1{font:900 clamp(44px,4.8vw,72px)/.95 "Barlow Condensed",Arial,sans-serif;letter-spacing:-.015em;text-transform:uppercase;margin:0 0 12px;color:#fff!important;max-width:none!important;text-shadow:none!important;overflow-wrap:normal}
-#paint-showroom .tp-sub{font-size:16px;line-height:1.45;color:#d7e0ec!important;margin:0;max-width:60ch}
-#paint-showroom .tp-profile{display:flex;flex-direction:column;gap:15px;min-width:270px;align-items:stretch}
-#paint-showroom .tp-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-#paint-showroom .tp-metric{border-left:2px solid #e31837;padding:0 14px}
-#paint-showroom .tp-metric strong{display:block;font:800 34px/1 "Barlow Condensed",Arial,sans-serif;color:#fff!important;font-variant-numeric:tabular-nums}
-#paint-showroom .tp-metric span{display:block;font-size:12px;font-weight:700;color:#b8c6d6!important;margin-top:4px}
-#paint-showroom .tp-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
-#paint-showroom .tp-cta{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 15px;border-radius:5px;background:#d71937;color:#fff!important;text-decoration:none!important;font-size:14px;font-weight:800;white-space:normal}
-#paint-showroom .tp-cta:hover{background:#b3132c}
-#paint-showroom .tp-secondary{color:#e2e9f4!important;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-#paint-showroom .tp-section{margin-top:32px}
-#paint-showroom .tp-head{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:1px solid var(--tp-line);padding-bottom:12px;margin-bottom:16px;flex-wrap:wrap}
-#paint-showroom .tp-head h2{display:flex;align-items:center;gap:10px;font:800 clamp(28px,3vw,38px)/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;margin:0;color:var(--tp-ink)!important;text-shadow:none!important;letter-spacing:0!important}
-#paint-showroom .tp-head h2:before{content:"";width:4px;height:.85em;background:#e31837;transform:skewX(-12deg);flex:none}
-#paint-showroom .tp-head p,#paint-showroom .tp-status{color:var(--tp-muted)!important;font-size:14px;margin:0;font-weight:600}
-#paint-showroom .tp-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;min-width:0}
-#paint-showroom #tp-latest{grid-template-columns:repeat(3,minmax(0,1fr))}
-#paint-showroom .tp-card{min-width:0;max-width:none;background:var(--tp-panel)!important;border:1px solid var(--tp-line)!important;border-radius:8px;overflow:hidden;box-shadow:var(--tp-shadow);transition:transform .18s,border-color .18s;display:flex}
-#paint-showroom .tp-card:hover{border-color:var(--tp-accent)!important;transform:translateY(-2px)}
-#paint-showroom .tp-card>a{display:flex;flex-direction:column;min-width:0;width:100%;color:var(--tp-ink)!important;text-decoration:none!important}
-#paint-showroom .tp-image{position:relative;aspect-ratio:16/9;overflow:hidden;background:#141c28;display:grid;place-items:center;color:#fff;font-size:13px}
-#paint-showroom .tp-image img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain;display:block;margin:0!important;border-radius:0!important}
-#paint-showroom .tp-card-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px 13px;flex:1}
-#paint-showroom .tp-card h3{font:800 22px/1.13 "Barlow Condensed",Arial,sans-serif;margin:0 0 4px;color:var(--tp-ink)!important;overflow-wrap:anywhere;text-shadow:none!important;letter-spacing:0!important}
-#paint-showroom .tp-card p{font-size:13px;margin:0;color:var(--tp-muted)!important;line-height:1.3}
-#paint-showroom .tp-link-icon{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--tp-line);border-radius:5px;color:var(--tp-accent)!important;font-weight:900;font-size:19px}
-#paint-showroom .tp-card:hover .tp-link-icon{background:#d71937;border-color:#d71937;color:#fff!important}
-#paint-showroom .tp-tools{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:12px;margin:0 0 20px;padding:14px;background:var(--tp-panel);border:1px solid var(--tp-line);border-radius:8px}
-#paint-showroom .tp-field{display:flex;flex-direction:column;gap:5px;min-width:0}
-#paint-showroom .tp-field label{font-size:12px;color:var(--tp-muted)!important;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
-#paint-showroom .tp-field input,#paint-showroom .tp-field select{width:100%!important;min-width:0;background:var(--tp-bg)!important;border:1px solid var(--tp-line)!important;color:var(--tp-ink)!important;border-radius:5px;padding:12px;font:600 14px Barlow,Arial,sans-serif;min-height:43px}
-#paint-showroom .tp-status{margin-top:15px;line-height:1.5}
-#paint-showroom .tp-status a{color:var(--tp-accent)!important;text-decoration:underline}
-#paint-showroom .tp-card a:focus-visible,#paint-showroom .tp-cta:focus-visible,#paint-showroom .tp-field input:focus-visible,#paint-showroom .tp-field select:focus-visible{outline:3px solid #e31837;outline-offset:3px}
-@media(max-width:1150px){#paint-showroom .tp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){html body.tp-page #paint-showroom{width:calc(100% - 32px)!important;padding-top:18px!important}#paint-showroom .tp-mast{grid-template-columns:1fr;gap:22px;padding:24px}#paint-showroom .tp-profile{min-width:0}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#paint-showroom .tp-tools{grid-template-columns:1fr 1fr}#paint-showroom .tp-field:first-child{grid-column:1/-1}}
-@media(max-width:480px){html body.tp-page #paint-showroom{width:calc(100% - 24px)!important}#paint-showroom .tp-mast{padding:21px 18px}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:1fr}#paint-showroom .tp-card h3{font-size:23px}#paint-showroom .tp-section{margin-top:25px}#paint-showroom .tp-tools{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){#paint-showroom .tp-card{transition:none}}
- 
-#paint-showroom #tp-live-showroom{background:#10151f;border:1px solid #34445a;border-radius:9px;overflow:hidden}
-#paint-showroom #tp-live-showroom[hidden],#paint-showroom .tp-viewer-panel[hidden]{display:none!important}
-#paint-showroom #tp-live-frame{display:block;border:0;width:100%;height:840px;background:#090c12}
-#paint-showroom .tp-live-actions{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;background:#131c29;color:#e2e9f4;font-size:14px}
-#paint-showroom .tp-live-actions a,#paint-showroom .tp-live-actions button{color:#fff!important;font-weight:700;padding:9px 13px;background:#26354b;border:1px solid #50627e;border-radius:5px;cursor:pointer;text-decoration:none!important;font:inherit}
-#paint-showroom .tp-live-actions a:hover,#paint-showroom .tp-live-actions button:hover{background:#d71937}
-@media(max-width:920px){#paint-showroom #tp-live-frame{height:930px}}
-@media(max-width:600px){#paint-showroom #tp-live-frame{height:820px}}
-</style>
+<link rel="stylesheet" href="./showroom.css?v=20261230garage1">
 <link rel="stylesheet" href="./viewer.css?v=2">
 </head>
 <body class="tp-page">
 <main id="paint-showroom">
-<header class="tp-mast">
-<div><p class="tp-byline">Hunter Welborn · HLRN</p><h1>Trading Paints</h1><p class="tp-sub">Custom iRacing paint schemes for the grid. Discover the latest releases and explore the entire collection.</p></div>
-<div class="tp-profile"><div class="tp-metrics"><div class="tp-metric"><strong id="tp-total">—</strong><span>Public paints</span></div><div class="tp-metric"><strong id="tp-vehicles">—</strong><span>Vehicle models</span></div></div><div class="tp-actions"><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Trading Paints profile ↗</a><a class="tp-secondary" href="#tp-collection-title">Browse all</a><a class="tp-secondary" href="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/" target="_blank" rel="noopener">Open 3D showroom ↗</a></div></div>
-</header>
+<section class="tp-mast" aria-labelledby="tp-title">
+  <div class="tp-hero-copy">
+    <p class="tp-byline">High Line Racing Network / Hunter Welborn</p>
+    <h1 id="tp-title">TRADING <span>PAINTS.</span></h1>
+    <p class="tp-sub">Custom NASCAR Next Gen liveries. Explore the collection in full 3D, inspect every angle, and find your next paint scheme.</p>
+    <div class="tp-hero-actions"><a class="tp-cta" href="#tp-viewer">Explore the 3D showroom</a><a class="tp-ghost" href="#tp-collection-title">Browse all paints</a></div>
+    <div class="tp-hero-stats" aria-label="Collection statistics"><div><strong id="tp-total">—</strong><span>Paint schemes</span></div><div><strong id="tp-live-count">—</strong><span>3D published</span></div><div><strong id="tp-vehicles">—</strong><span>Manufacturers</span></div></div>
+  </div>
+  <div class="tp-hero-visual">
+    <img src="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/calibration/camry/v9/costa/three_quarter.webp" alt="Costa Toyota Camry XSE in the approved HLRN showroom" width="900" height="550" fetchpriority="high" decoding="async">
+    <div class="tp-hero-caption"><span>FEATURED LIVERY</span><strong>Costa</strong><small>Toyota Camry XSE</small></div>
+    <button class="tp-feature-open" id="tp-feature-open" type="button" disabled>Inspect this paint</button>
+  </div>
+</section>
 <section class="tp-section tp-viewer-section" id="tp-viewer" aria-labelledby="tp-viewer-title">
-  <div class="tp-head"><h2 id="tp-viewer-title">Interactive showroom</h2><p id="tp-view-mode">Paint viewer</p></div>
+  <div class="tp-head"><div><h2 id="tp-viewer-title">Interactive garage</h2><p>Choose a paint from the collection and rotate the original 3D car.</p></div><a class="tp-profile-link" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Hunter’s Trading Paints profile</a></div>
+  <div class="tp-garage-toolbar">
+    <div class="tp-selected"><span id="tp-view-mode" class="tp-mode">Loading showroom</span><strong id="tp-selected-name">Choose a paint</strong><span id="tp-selected-car"></span></div>
+    <div class="tp-garage-actions"><button type="button" id="tp-paint-prev" disabled aria-label="Previous paint">Previous paint</button><button type="button" id="tp-paint-next" disabled aria-label="Next paint">Next paint</button><a id="tp-selected-link" class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">View on Trading Paints</a></div>
+  </div>
   <div id="tp-live-showroom" hidden>
-  <iframe id="tp-live-frame" title="HLRN approved 3D paint showroom" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
-  <div class="tp-live-actions"><span>Owner-approved 3D models · drag to rotate · six verification angles</span><div class="tp-actions"><a id="tp-live-open" href="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/?paint=tp-1264891&amp;live=1" target="_blank" rel="noopener">Open full 3D showroom</a><button type="button" id="tp-live-photos">View listing photos instead</button></div></div>
+    <iframe id="tp-live-frame" title="HLRN approved 3D paint showroom" loading="eager" allow="fullscreen" allowfullscreen></iframe>
+    <div class="tp-live-actions"><span>Drag to rotate · scroll to zoom · six camera angles</span><div class="tp-actions"><a id="tp-live-open" href="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/" target="_blank" rel="noopener">Open full-screen showroom</a><button type="button" id="tp-live-photos">Listing photos</button></div></div>
   </div>
   <div class="tp-viewer-panel">
     <div class="tp-viewer-stage" id="tp-stage" tabindex="0" role="group" aria-label="Interactive car image. Left and right arrows change views; plus and minus zoom.">
@@ -106,56 +63,28 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
     </div>
     <p id="tp-view-note" class="tp-view-note" aria-live="polite"></p>
   </div>
+
+  <button id="tp-back-live" type="button" class="tp-cta" hidden>Return to live 3D</button>
 </section>
-<section class="tp-section" aria-labelledby="tp-latest-title"><div class="tp-head"><h2 id="tp-latest-title">Latest uploads</h2><p>Newest releases</p></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
-<section class="tp-section" aria-labelledby="tp-collection-title"><div class="tp-head"><h2 id="tp-collection-title">Full collection</h2><p id="tp-count" aria-live="polite">Loading collection…</p></div>
-<div class="tp-tools"><div class="tp-field"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search name or vehicle"></div><div class="tp-field"><label for="tp-vehicle">Vehicle</label><select id="tp-vehicle"><option value="">All vehicles</option></select></div><div class="tp-field"><label for="tp-sort">Sort</label><select id="tp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Name A–Z</option></select></div></div>
-<div id="tp-all" class="tp-grid"></div><p id="tp-status" class="tp-status" role="status"></p>
-<noscript><p>Enable JavaScript for the gallery, or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view every paint on Trading Paints</a>.</p></noscript>
-</section></main>
+<section class="tp-section tp-latest-section" aria-labelledby="tp-latest-title"><div class="tp-head"><div><h2 id="tp-latest-title">Latest releases</h2><p>Fresh designs from the paint booth.</p></div><a class="tp-profile-link" href="#tp-collection-title">See full collection</a></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
+<section class="tp-section tp-library" aria-labelledby="tp-collection-title">
+  <div class="tp-head"><div><h2 id="tp-collection-title">The collection</h2><p>Every manufacturer. Every scheme. All in one place.</p></div><p id="tp-count" class="tp-count" aria-live="polite">Loading collection…</p></div>
+  <div class="tp-filter-panel">
+    <div class="tp-make-tabs" id="tp-make-tabs" aria-label="Filter by manufacturer"></div>
+    <div class="tp-tools">
+      <div class="tp-field tp-search"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search Ghost Energy, Costa, Lowe’s…" autocomplete="off"></div>
+      <div class="tp-field"><label for="tp-sort">Sort by</label><select id="tp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Name A–Z</option></select></div>
+      <button id="tp-clear" class="tp-reset" type="button">Clear filters</button>
+    </div>
+  </div>
+  <div id="tp-all" class="tp-grid"></div><p id="tp-status" class="tp-status" role="status"></p>
+  <noscript><p>Enable JavaScript or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view the entire collection on Trading Paints.</a></p></noscript>
+</section>
+<div class="tp-end"><div><strong>Find your next race-day look.</strong><p>Explore the full Trading Paints profile and follow Hunter Welborn for new liveries.</p></div><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Visit Trading Paints profile</a></div>
+</main>
 <script defer src="/assets/site-shell.js?v=20261229regularbrand1"></script>
 <script defer src="./viewer.js?v=1"></script>
-<script type="module">
-const boot=()=>{
- const viewer=window.HLRNPaintViewer;if(!viewer)return;
- const approved=new Set();
- const catalogURL='https://hlrn-published-paint-catalog.cuppedotter9.chatgpt.site/catalog';
- const base='https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site';
- const panel=document.getElementById('tp-live-showroom');
- const oldPanel=document.querySelector('.tp-viewer-panel');
- const frame=document.getElementById('tp-live-frame');
- const label=document.getElementById('tp-view-mode');
- const open=document.getElementById('tp-live-open');
- const photos=document.getElementById('tp-live-photos');
- let selected=null,initialized=false,want3D=false,userPicked=false,collection=[];
- const originalShow=viewer.show.bind(viewer),originalCollection=viewer.setCollection.bind(viewer);
- const fullURL=id=>base+'/?paint=tp-'+id+'&live=1';
- function sendSelection(){if(want3D&&selected&&approved.has(String(selected.id)))frame.contentWindow?.postMessage({type:'hlrn:select-paint',paint:'tp-'+selected.id},base)}
- frame.addEventListener('load',sendSelection);
- function display(p,scroll=false){
-  if(!p)return;selected=p;
-  originalShow(p,false);
-  const has3D=approved.has(String(p.id));
-  want3D=has3D;panel.hidden=!has3D;oldPanel.hidden=has3D;
-  if(has3D){label.textContent='Live 3D · approved paint';open.href=fullURL(p.id);if(!frame.getAttribute('src'))frame.src=fullURL(p.id)+'&embed=1';else sendSelection();}
-  else if(frame.getAttribute('src')){frame.removeAttribute('src');}
-  if(scroll)document.getElementById('tp-viewer').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
- }
- photos.addEventListener('click',()=>{if(!selected)return;want3D=false;panel.hidden=true;oldPanel.hidden=false;frame.removeAttribute('src');originalShow(selected,false);document.getElementById('tp-viewer-title').focus?.();});
- viewer.show=(p,scroll=false)=>{userPicked=true;display(p,scroll)};
- viewer.setCollection=paints=>{
-  collection=paints;originalCollection(paints);
-  const chosen=paints.find(p=>selected&&String(p.id)===String(selected.id))||paints.find(p=>String(p.id)==='1264891'&&approved.has('1264891'))||paints.find(p=>approved.has(String(p.id)))||paints[0];
-  if(!initialized||!selected||String(selected.id)!==String(chosen?.id)){initialized=true;display(chosen);}
-  else if(want3D){label.textContent='Live 3D · approved paint';}
- };
- fetch(catalogURL,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(({records})=>{
-  for(const r of records)if(r.status==='approved'&&r.listingId)approved.add(String(r.listingId));
-  const chosen=userPicked?selected:collection.find(p=>String(p.id)==='1264891'&&approved.has('1264891'))||collection.find(p=>approved.has(String(p.id)))||selected;
-  if(chosen)display(chosen);
- }).catch(()=>{if(selected)display(selected);});
-};
-if(window.HLRNPaintViewer)boot();else document.addEventListener('DOMContentLoaded',boot,{once:true});
-</script>
-<script defer src="./gallery.js?v=3"></script>
-</body></html>
+<script defer src="./gallery.js?v=20261230garage1"></script>
+</body>
+</html>
+
