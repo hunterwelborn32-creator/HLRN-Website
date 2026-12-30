@@ -9,30 +9,36 @@
 <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/site-shell.css?v=20261229regularbrand1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./showroom.css?v=20261230garage1">
+<link rel="stylesheet" href="./showroom-premium.css?v=20261230premium2">
 <link rel="stylesheet" href="./viewer.css?v=2">
 </head>
 <body class="tp-page">
 <main id="paint-showroom">
 <section class="tp-mast" aria-labelledby="tp-title">
   <div class="tp-hero-copy">
-    <p class="tp-byline">High Line Racing Network / Hunter Welborn</p>
-    <h1 id="tp-title">TRADING <span>PAINTS.</span></h1>
-    <p class="tp-sub">Custom NASCAR Next Gen liveries. Explore the collection in full 3D, inspect every angle, and find your next paint scheme.</p>
-    <div class="tp-hero-actions"><a class="tp-cta" href="#tp-viewer">Explore the 3D showroom</a><a class="tp-ghost" href="#tp-collection-title">Browse all paints</a></div>
-    <div class="tp-hero-stats" aria-label="Collection statistics"><div><strong id="tp-total">—</strong><span>Paint schemes</span></div><div><strong id="tp-live-count">—</strong><span>3D published</span></div><div><strong id="tp-vehicles">—</strong><span>Manufacturers</span></div></div>
+    <p class="tp-byline"><span class="tp-race-mark" aria-hidden="true"></span> HLRN / HUNTER WELBORN</p>
+    <h1 id="tp-title">TRADING <span>PAINTS</span></h1>
+    <p class="tp-sub">Custom NASCAR Next Gen liveries. Built for the grid. Explore every scheme in Pedley’s Garage and find your next race-day look.</p>
+    <div class="tp-hero-actions"><a class="tp-cta" href="#tp-viewer">Enter the garage <span aria-hidden="true">↗</span></a><a class="tp-ghost" href="#tp-collection-title">Browse collection</a></div>
+    <div class="tp-hero-stats" aria-label="Collection statistics"><div><strong id="tp-total">—</strong><span>Paint schemes</span></div><div><strong id="tp-live-count">—</strong><span>Live 3D paints</span></div><div><strong id="tp-vehicles">—</strong><span>Manufacturers</span></div></div>
   </div>
   <div class="tp-hero-visual">
     <img src="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/calibration/camry/v9/costa/three_quarter.webp" alt="Costa Toyota Camry XSE in the approved HLRN showroom" width="900" height="550" fetchpriority="high" decoding="async">
-    <div class="tp-hero-caption"><span>FEATURED LIVERY</span><strong>Costa</strong><small>Toyota Camry XSE</small></div>
-    <button class="tp-feature-open" id="tp-feature-open" type="button" disabled>Inspect this paint</button>
+    <div class="tp-hero-caption"><span>FEATURED PAINT</span><strong>Costa</strong><small>Toyota Camry XSE</small></div>
+    <button class="tp-feature-open" id="tp-feature-open" type="button" disabled>Inspect in 3D <span aria-hidden="true">↗</span></button>
   </div>
 </section>
+<nav class="tp-section-nav" aria-label="Showroom sections">
+  <a href="#tp-viewer"><span class="tp-nav-dot"></span> Interactive garage</a>
+  <a href="#tp-latest-title">Latest releases</a>
+  <a href="#tp-collection-title">All paints</a>
+  <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Trading Paints profile ↗</a>
+</nav>
 <section class="tp-section tp-viewer-section" id="tp-viewer" aria-labelledby="tp-viewer-title">
-  <div class="tp-head"><div><h2 id="tp-viewer-title">Interactive garage</h2><p>Choose a paint from the collection and rotate the original 3D car.</p></div><a class="tp-profile-link" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Hunter’s Trading Paints profile</a></div>
+  <div class="tp-head"><div><h2 id="tp-viewer-title">Pedley’s Garage</h2><p>Your interactive 3D paint showroom.</p></div><a class="tp-profile-link" href="#tp-collection-title">Choose another paint ↓</a></div>
   <div class="tp-garage-toolbar">
     <div class="tp-selected"><span id="tp-view-mode" class="tp-mode">Loading showroom</span><strong id="tp-selected-name">Choose a paint</strong><span id="tp-selected-car"></span></div>
-    <div class="tp-garage-actions"><button type="button" id="tp-paint-prev" disabled aria-label="Previous paint">Previous paint</button><button type="button" id="tp-paint-next" disabled aria-label="Next paint">Next paint</button><a id="tp-selected-link" class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">View on Trading Paints</a></div>
+    <div class="tp-garage-actions"><button type="button" id="tp-paint-prev" disabled aria-label="Previous paint"><span aria-hidden="true">←</span> Previous</button><button type="button" id="tp-paint-next" disabled aria-label="Next paint">Next <span aria-hidden="true">→</span></button><a id="tp-selected-link" class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">View on Trading Paints</a></div>
   </div>
   <div id="tp-live-showroom" hidden>
     <iframe id="tp-live-frame" title="HLRN approved 3D paint showroom" loading="eager" allow="fullscreen" allowfullscreen></iframe>
@@ -66,10 +72,11 @@
 
   <button id="tp-back-live" type="button" class="tp-cta" hidden>Return to live 3D</button>
 </section>
-<section class="tp-section tp-latest-section" aria-labelledby="tp-latest-title"><div class="tp-head"><div><h2 id="tp-latest-title">Latest releases</h2><p>Fresh designs from the paint booth.</p></div><a class="tp-profile-link" href="#tp-collection-title">See full collection</a></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
+<section class="tp-section tp-latest-section" aria-labelledby="tp-latest-title"><div class="tp-head"><div><h2 id="tp-latest-title">Latest releases</h2><p>The newest designs in the collection.</p></div><a class="tp-profile-link" href="#tp-collection-title">See full collection</a></div><div id="tp-latest" class="tp-grid"><p class="tp-status">Loading latest paints…</p></div></section>
 <section class="tp-section tp-library" aria-labelledby="tp-collection-title">
-  <div class="tp-head"><div><h2 id="tp-collection-title">The collection</h2><p>Every manufacturer. Every scheme. All in one place.</p></div><p id="tp-count" class="tp-count" aria-live="polite">Loading collection…</p></div>
+  <div class="tp-head"><div><h2 id="tp-collection-title">Paint collection</h2><p>Find your livery by name, manufacturer or model.</p></div><p id="tp-count" class="tp-count" aria-live="polite">Loading collection…</p></div>
   <div class="tp-filter-panel">
+    <div class="tp-filter-heading"><strong>Manufacturer</strong><label class="tp-live-filter"><input id="tp-only-live" type="checkbox"> 3D ready only</label></div>
     <div class="tp-make-tabs" id="tp-make-tabs" aria-label="Filter by manufacturer"></div>
     <div class="tp-tools">
       <div class="tp-field tp-search"><label for="tp-search">Find a paint</label><input id="tp-search" type="search" placeholder="Search Ghost Energy, Costa, Lowe’s…" autocomplete="off"></div>
@@ -77,14 +84,15 @@
       <button id="tp-clear" class="tp-reset" type="button">Clear filters</button>
     </div>
   </div>
-  <div id="tp-all" class="tp-grid"></div><p id="tp-status" class="tp-status" role="status"></p>
+  <div id="tp-all" class="tp-grid"></div><div class="tp-more" id="tp-more" hidden><span id="tp-more-count"></span><button id="tp-load-more" class="tp-cta" type="button">Show more paints ↓</button></div><p id="tp-status" class="tp-status" role="status"></p>
   <noscript><p>Enable JavaScript or <a href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn">view the entire collection on Trading Paints.</a></p></noscript>
 </section>
-<div class="tp-end"><div><strong>Find your next race-day look.</strong><p>Explore the full Trading Paints profile and follow Hunter Welborn for new liveries.</p></div><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Visit Trading Paints profile</a></div>
+<div class="tp-end"><div><strong>Hunter Welborn on Trading Paints</strong><p>Follow the profile for new liveries and add your favorites to iRacing.</p></div><a class="tp-cta" href="https://www.tradingpaints.com/profile/527551/Hunter-Welborn" target="_blank" rel="noopener">Visit Trading Paints profile</a></div>
 </main>
 <script defer src="/assets/site-shell.js?v=20261229regularbrand1"></script>
 <script defer src="./viewer.js?v=1"></script>
-<script defer src="./gallery.js?v=20261230garage1"></script>
+<script defer src="./gallery-premium.js?v=20261230premium2"></script>
 </body>
 </html>
+
 
