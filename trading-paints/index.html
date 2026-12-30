@@ -57,6 +57,15 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 @media(max-width:760px){html body.tp-page #paint-showroom{width:calc(100% - 32px)!important;padding-top:18px!important}#paint-showroom .tp-mast{grid-template-columns:1fr;gap:22px;padding:24px}#paint-showroom .tp-profile{min-width:0}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#paint-showroom .tp-tools{grid-template-columns:1fr 1fr}#paint-showroom .tp-field:first-child{grid-column:1/-1}}
 @media(max-width:480px){html body.tp-page #paint-showroom{width:calc(100% - 24px)!important}#paint-showroom .tp-mast{padding:21px 18px}#paint-showroom .tp-grid,#paint-showroom #tp-latest{grid-template-columns:1fr}#paint-showroom .tp-card h3{font-size:23px}#paint-showroom .tp-section{margin-top:25px}#paint-showroom .tp-tools{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#paint-showroom .tp-card{transition:none}}
+ 
+#paint-showroom #tp-live-showroom{background:#10151f;border:1px solid #34445a;border-radius:9px;overflow:hidden}
+#paint-showroom #tp-live-showroom[hidden],#paint-showroom .tp-viewer-panel[hidden]{display:none!important}
+#paint-showroom #tp-live-frame{display:block;border:0;width:100%;height:780px;background:#090c12}
+#paint-showroom .tp-live-actions{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;background:#131c29;color:#e2e9f4;font-size:14px}
+#paint-showroom .tp-live-actions a,#paint-showroom .tp-live-actions button{color:#fff!important;font-weight:700;padding:9px 13px;background:#26354b;border:1px solid #50627e;border-radius:5px;cursor:pointer;text-decoration:none!important;font:inherit}
+#paint-showroom .tp-live-actions a:hover,#paint-showroom .tp-live-actions button:hover{background:#d71937}
+@media(max-width:920px){#paint-showroom #tp-live-frame{height:930px}}
+@media(max-width:600px){#paint-showroom #tp-live-frame{height:820px}}
 </style>
 <link rel="stylesheet" href="./viewer.css?v=2">
 </head>
@@ -68,6 +77,10 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 </header>
 <section class="tp-section tp-viewer-section" id="tp-viewer" aria-labelledby="tp-viewer-title">
   <div class="tp-head"><h2 id="tp-viewer-title">Interactive showroom</h2><p id="tp-view-mode">Paint viewer</p></div>
+  <div id="tp-live-showroom" hidden>
+  <iframe id="tp-live-frame" title="HLRN approved 3D paint showroom" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+  <div class="tp-live-actions"><span>Owner-approved 3D models · drag to rotate · six verification angles</span><div class="tp-actions"><a id="tp-live-open" href="https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site/?paint=tp-1264891&amp;live=1" target="_blank" rel="noopener">Open full 3D showroom</a><button type="button" id="tp-live-photos">View listing photos instead</button></div></div>
+  </div>
   <div class="tp-viewer-panel">
     <div class="tp-viewer-stage" id="tp-stage" tabindex="0" role="group" aria-label="Interactive car image. Left and right arrows change views; plus and minus zoom.">
       <img id="tp-view-image" alt="" draggable="false" hidden>
@@ -102,5 +115,41 @@ html body.tp-page #paint-showroom{display:block!important;width:min(calc(100% - 
 </section></main>
 <script defer src="/assets/site-shell.js?v=20261229regularbrand1"></script>
 <script defer src="./viewer.js?v=1"></script>
+<script type="module">
+const boot=()=>{
+ const viewer=window.HLRNPaintViewer;if(!viewer)return;
+ const approved=new Set(['1264826','1264846','1264891']);
+ const base='https://hlrn-3d-paint-showroom.cuppedotter9.chatgpt.site';
+ const panel=document.getElementById('tp-live-showroom');
+ const oldPanel=document.querySelector('.tp-viewer-panel');
+ const frame=document.getElementById('tp-live-frame');
+ const label=document.getElementById('tp-view-mode');
+ const open=document.getElementById('tp-live-open');
+ const photos=document.getElementById('tp-live-photos');
+ let selected=null,initialized=false,want3D=false;
+ const originalShow=viewer.show.bind(viewer),originalCollection=viewer.setCollection.bind(viewer);
+ const fullURL=id=>base+'/?paint=tp-'+id+'&live=1';
+ function sendSelection(){if(want3D&&selected&&approved.has(String(selected.id)))frame.contentWindow?.postMessage({type:'hlrn:select-paint',paint:'tp-'+selected.id},base)}
+ frame.addEventListener('load',sendSelection);
+ function display(p,scroll=false){
+  if(!p)return;selected=p;
+  originalShow(p,false);
+  const has3D=approved.has(String(p.id));
+  want3D=has3D;panel.hidden=!has3D;oldPanel.hidden=has3D;
+  if(has3D){label.textContent='Live 3D · approved paint';open.href=fullURL(p.id);if(!frame.getAttribute('src'))frame.src=fullURL(p.id)+'&embed=1';else sendSelection();}
+  else if(frame.getAttribute('src')){frame.removeAttribute('src');}
+  if(scroll)document.getElementById('tp-viewer').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+ }
+ photos.addEventListener('click',()=>{if(!selected)return;want3D=false;panel.hidden=true;oldPanel.hidden=false;frame.removeAttribute('src');originalShow(selected,false);document.getElementById('tp-viewer-title').focus?.();});
+ viewer.show=display;
+ viewer.setCollection=paints=>{
+  originalCollection(paints);
+  const chosen=paints.find(p=>selected&&String(p.id)===String(selected.id))||paints.find(p=>String(p.id)==='1264891')||paints.find(p=>approved.has(String(p.id)))||paints[0];
+  if(!initialized||!selected||String(selected.id)!==String(chosen?.id)){initialized=true;display(chosen);}
+  else if(want3D){label.textContent='Live 3D · approved paint';}
+ };
+};
+if(window.HLRNPaintViewer)boot();else document.addEventListener('DOMContentLoaded',boot,{once:true});
+</script>
 <script defer src="./gallery.js?v=3"></script>
 </body></html>
