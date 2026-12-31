@@ -1,7 +1,7 @@
 name: Trading Paints gallery refresh
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
     paths:
