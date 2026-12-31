@@ -3,6 +3,39 @@
   "name": "Hunter Welborn",
   "paints": [
     {
+      "id": "1273035",
+      "title": "Walmart",
+      "vehicle": "NASCAR Cup Series Next Gen Toyota Camry",
+      "image": "https://showroom-assets.tradingpaints.gg/thumbs/1273035_1.jpg",
+      "url": "https://www.tradingpaints.com/showroom/view/1273035/Walmart-",
+      "photos": [
+        "https://showroom-assets.tradingpaints.gg/pics/1273035_1.jpg",
+        "https://showroom-assets.tradingpaints.gg/pics/1273035_2.jpg"
+      ]
+    },
+    {
+      "id": "1273033",
+      "title": "Walmart",
+      "vehicle": "NASCAR Cup Series Next Gen Ford Mustang",
+      "image": "https://showroom-assets.tradingpaints.gg/thumbs/1273033_1.jpg",
+      "url": "https://www.tradingpaints.com/showroom/view/1273033/Walmart-",
+      "photos": [
+        "https://showroom-assets.tradingpaints.gg/pics/1273033_1.jpg",
+        "https://showroom-assets.tradingpaints.gg/pics/1273033_2.jpg"
+      ]
+    },
+    {
+      "id": "1273031",
+      "title": "Walmart",
+      "vehicle": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+      "image": "https://showroom-assets.tradingpaints.gg/thumbs/1273031_1.jpg",
+      "url": "https://www.tradingpaints.com/showroom/view/1273031/Walmart",
+      "photos": [
+        "https://showroom-assets.tradingpaints.gg/pics/1273031_1.jpg",
+        "https://showroom-assets.tradingpaints.gg/pics/1273031_2.jpg"
+      ]
+    },
+    {
       "id": "1270618",
       "title": "Ghost Energy",
       "vehicle": "NASCAR Cup Series Next Gen Toyota Camry",
@@ -623,7 +656,11 @@
       "title": "DEWALT",
       "vehicle": "NASCAR Cup Series Next Gen Ford Mustang",
       "image": "https://showroom-assets.tradingpaints.gg/thumbs/1264473_1.jpg",
-      "url": "https://www.tradingpaints.com/showroom/view/1264473/DEWALT-"
+      "url": "https://www.tradingpaints.com/showroom/view/1264473/DEWALT-",
+      "photos": [
+        "https://showroom-assets.tradingpaints.gg/pics/1264473_1.jpg",
+        "https://showroom-assets.tradingpaints.gg/pics/1264473_2.jpg"
+      ]
     }
   ]
 }
