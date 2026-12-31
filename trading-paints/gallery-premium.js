@@ -31,7 +31,7 @@
     img.addEventListener("error",()=>{img.remove();wrap.prepend(el("span","tp-image-fallback","Preview on Trading Paints"));},{once:true});
     const badge=el("span","tp-card-tag"+(isApproved(p)?" ready":""),isApproved(p)?"3D READY":"LISTING PHOTOS");
     wrap.append(img,badge);copy.append(el("p","tp-card-make",makers[make(p)]||"Next Gen"),el("h3","",p.title),el("p","",car(p).replace(/^(Ford|Chevrolet|Toyota)\s+/,"")));b.append(wrap,copy);a.append(b);
-    const foot=el("div","tp-card-footer"),inspect=el("button","",isApproved(p)?"Inspect in 3D":"View photos"),link=el("a","","Trading Paints ↗");
+    const foot=el("div","tp-card-footer"),inspect=el("button","",isApproved(p)?"Inspect in 3D":"View photos"),link=el("a","","Trading Paints");
     inspect.type="button";inspect.onclick=()=>choose(p);link.href=p.url;link.target="_blank";link.rel="noopener";link.setAttribute("aria-label","View "+p.title+" on Trading Paints");foot.append(inspect,link);a.append(foot);return a;
   }
   function renderTabs(){
@@ -48,10 +48,19 @@
   function url(p,embed=false){const u=new URL(base+"/");u.searchParams.set("paint",approved.get(String(p.id)).id);u.searchParams.set("live","1");if(embed){u.searchParams.set("embed","1");u.searchParams.set("compact","1")}return u.href}
   function sendSelection(){if(want3D&&selected&&isApproved(selected))frame.contentWindow?.postMessage({type:"hlrn:select-paint",paint:approved.get(String(selected.id)).id},base)}
   frame.addEventListener("load",()=>{loaded=true;sendSelection()});
-  window.addEventListener("message",event=>{if(event.origin!==base||event.source!==frame.contentWindow||event.data?.type!=="hlrn:showroom-height")return;const h=Number(event.data.height);if(Number.isFinite(h)&&h>=300&&h<=1500)frame.style.height=Math.ceil(Math.max(360,Math.min(1150,h)))+"px"});
+  window.addEventListener("message",event=>{if(event.origin!==base||event.source!==frame.contentWindow||event.data?.type!=="hlrn:showroom-height")return;const h=Number(event.data.height);if(Number.isFinite(h)&&h>=250&&h<=6000)frame.style.height=Math.ceil(Math.max(300,h))+"px"});
+  function updateTools(p){
+    const candidate=isApproved(p)?p:paints.find(q=>q.id==="1264891"&&isApproved(q))||paints.find(isApproved);
+    if(!candidate)return;
+    const photo=new URL(url(candidate));photo.searchParams.set("photo","1");
+    const compare=new URL(base+"/compare.html");compare.searchParams.set("a",approved.get(String(candidate.id)).id);
+    for(const id of ["tp-photo-studio","tp-live-photo"])$(id).href=photo.href;
+    for(const id of ["tp-compare-studio","tp-live-compare"])$(id).href=compare.href;
+  }
   function display(p,scroll=false,forcePhotos=false){
     if(!p)return;
-    selected=p;showPhotos=forcePhotos;const has=isApproved(p);
+    selected=p;showPhotos=forcePhotos;const has=isApproved(p);updateTools(p);
+    if(scroll||userPicked){const q=new URL(location.href);q.searchParams.set("paint",p.id);history.replaceState(null,"",q);}
     $("tp-selected-name").textContent=p.title;$("tp-selected-car").textContent=car(p);$("tp-selected-link").href=p.url;
     const label=$("tp-view-mode");label.textContent=has&&!forcePhotos?"Live 3D · approved paint":"Listing photos";label.classList.toggle("ready",has&&!forcePhotos);
     want3D=has&&!forcePhotos;panel.hidden=!want3D;oldPanel.hidden=want3D;$("tp-back-live").hidden=!has||want3D;
@@ -82,11 +91,11 @@
     paints=sorted([...records.values()]);
     if(!paints.length)return;
     legacy?.setCollection(paints);
-    $("tp-total").textContent=paints.length;$("tp-live-count").textContent=apiOK?paints.filter(isApproved).length:"—";$("tp-vehicles").textContent=new Set(paints.map(make).filter(Boolean)).size;
+    $("tp-live-count").textContent=apiOK?paints.filter(isApproved).length:"—";$("tp-vehicles").textContent=new Set(paints.map(make).filter(Boolean)).size;
     $("tp-feature-open").disabled=!paints.some(p=>p.id==="1264891");
     const latest=[],names=new Set();for(const p of paints){const n=norm(p.title);if(!names.has(n)){names.add(n);latest.push(p)}if(latest.length===3)break}$("tp-latest").replaceChildren(...latest.map(p=>card(p,true)));
     renderTabs();render();
-    const p=paints.find(p=>p.id===selected?.id)||paints.find(p=>p.id==="1264891")||paints.find(isApproved)||paints[0];
+    const p=paints.find(p=>p.id===selected?.id)||paints.find(p=>p.id===new URLSearchParams(location.search).get("paint"))||paints.find(p=>p.id==="1264891")||paints.find(isApproved)||paints[0];
     if(!selected||selected.id!==p.id||want3D!==(!showPhotos&&isApproved(p)))display(p,false,showPhotos&&userPicked);else refreshSelection();
   }
   (async()=>{
@@ -100,4 +109,5 @@
     try{const fresh=await getListing(remote);const merged=new Map(paints.map(p=>[p.id,p]));fresh.forEach(p=>merged.set(p.id,p));paints=[...merged.values()];apply()}catch{}
   })();
 })();
+
 
