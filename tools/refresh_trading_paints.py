@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from time import sleep
 from playwright.sync_api import sync_playwright
+from validate_trading_paints import validate_snapshot
 
 PROFILE = "https://www.tradingpaints.com/profile/527551/Hunter-Welborn"
 OUT = Path("trading-paints/paints.json")
@@ -87,15 +88,7 @@ with sync_playwright() as playwright:
             except Exception as exc:
                 print(f"Photo angles unavailable for {ident}: {type(exc).__name__}")
     browser.close()
-if len(items) != expected or len({p.get("id") for p in items}) != expected:
-    raise RuntimeError(f"Incomplete collection: {len(items)} of {expected}")
-for p in items:
-    id = p.get("id", "")
-    if (not re.fullmatch(r"\d+", id) or not p.get("title") or not p.get("vehicle")
-            or not p.get("url", "").startswith(f"https://www.tradingpaints.com/showroom/view/{id}/")
-            or not p.get("image", "").startswith(f"https://showroom-assets.tradingpaints.gg/thumbs/{id}_")):
-        raise RuntimeError("Unexpected paint metadata")
-items.sort(key=lambda p: int(p["id"]), reverse=True)
+items = validate_snapshot(items, expected)
 data = {"profile": PROFILE, "name": "Hunter Welborn", "paints": items}
 if old != data:
     OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")

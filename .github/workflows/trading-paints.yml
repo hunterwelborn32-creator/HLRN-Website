@@ -1,12 +1,14 @@
 name: Trading Paints gallery refresh
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     paths:
       - ".github/workflows/trading-paints.yml"
       - "tools/refresh_trading_paints.py"
+      - "tools/validate_trading_paints.py"
+      - "tools/test_trading_paints_sync.py"
 permissions:
   contents: write
 concurrency:
@@ -22,10 +24,13 @@ jobs:
           sparse-checkout: |
             trading-paints
             tools/refresh_trading_paints.py
+            tools/validate_trading_paints.py
+            tools/test_trading_paints_sync.py
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: python tools/test_trading_paints_sync.py
       - run: pip install playwright==1.56.0
       - run: python -m playwright install --with-deps chromium
       - run: python tools/refresh_trading_paints.py
