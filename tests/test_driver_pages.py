@@ -105,6 +105,22 @@ class DriverPageTests(unittest.TestCase):
         self.assertNotIn('class="hlrn-ban-stamp"', html)
         self.assertNotIn('data-hlrn-banned-photo="1"', html)
 
+    def test_complete_hosted_history_for_existing_directory_drivers(self):
+        def row(race, name, finish):
+            return [race, "12/13/2026", "Talladega", name, str(finish), "66", "1", "20", "2", "4", "0:40", "0:41", "1500"]
+        archive = {"rows": [row("1", "Hunter Welborn", 1), row("2", "Hunter Welborn", 3),
+                            row("1", "Other Driver", 2), row("2", "Other Driver", 1),
+                            row("2", "League Driver", 2)]}
+        hlrn = {"hosted": {"rankings": [{"driver": "Hunter Welborn"}]}}
+        records, numbers, _ = mod.hosted_archive_records(hlrn, archive, ["League Driver"])
+        self.assertEqual(set(records), {"Hunter Welborn", "League Driver"})
+        self.assertEqual(records["Hunter Welborn"]["wins"], 1)
+        self.assertEqual(records["Hunter Welborn"]["lapsLed"], 4)
+        self.assertEqual(records["Hunter Welborn"]["incidents"], 8)
+        self.assertEqual(records["Hunter Welborn"]["results"][0]["raceId"], "2")
+        self.assertEqual(records["League Driver"]["races"], 1)
+        self.assertEqual(numbers["Hunter Welborn"], "66")
+
     def test_hosted_alias_and_records(self):
         hlrn = {
             "hosted": {

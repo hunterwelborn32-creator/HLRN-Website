@@ -26,6 +26,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 PROFILES_PATH = ROOT / "data" / "derived" / "profiles.json"
 HLRN_PATH = ROOT / "data" / "hlrn.json"
+HOSTED_RESULTS_PATH = ROOT / "data" / "hosted-results.json"
 DRIVERS_INDEX = ROOT / "drivers" / "index.html"
 MANIFEST_PATH = ROOT / "data" / "driver-pages.json"
 DRIVERS_ROOT = ROOT / "drivers"
@@ -299,7 +300,7 @@ def combined_history(records):
             row = dict(result)
             row["series"] = series
             rows.append(row)
-    rows.sort(key=lambda x: str(x.get("date") or ""), reverse=True)
+    rows.sort(key=lambda x: (str(x.get("date") or "")[:10], num(x.get("raceId"), 0)), reverse=True)
     return rows
 
 
@@ -830,6 +831,59 @@ def canonical_hosted_name(name):
     return HOSTED_NAME_ALIASES.get(keyify(raw), raw)
 
 
+def hosted_archive_records(hlrn, archive, league_names):
+    """Enrich only existing directory drivers and featured drivers from every recorded Hosted finish.
+    All other drivers remain searchable in the Hosted hub's own complete archive."""
+    known = {str(n).strip().casefold(): str(n).strip() for n in league_names if str(n).strip()}
+    featured = (hlrn.get("hosted") or {}).get("rankings") or []
+    for row in featured:
+        name = canonical_hosted_name(row.get("driver"))
+        if name:
+            known.setdefault(name.casefold(), name)
+    groups = defaultdict(list)
+    for row in archive["rows"]:
+        if len(row) < 13:
+            raise ValueError("Malformed Hosted archive")
+        groups[str(row[3]).strip()].append(row)
+    summaries = []
+    for name, races in groups.items():
+        finishes = [int(r[4]) for r in races]
+        avg = sum(finishes) / len(finishes)
+        summaries.append((name, races, len(finishes), finishes.count(1),
+                          sum(f <= 5 for f in finishes), sum(f <= 10 for f in finishes),
+                          float(f"{avg:.2f}")))
+    summaries.sort(key=lambda v: (-v[3], -v[4], -v[5], v[6], v[0].casefold()))
+    records, numbers, aliases = {}, {}, defaultdict(list)
+    for rank, (raw, races, starts, wins, top5, top10, average) in enumerate(summaries, 1):
+        canonical = canonical_hosted_name(raw)
+        name = known.get(canonical.casefold())
+        if not name:
+            continue
+        if name in records:
+            raise ValueError("Multiple Hosted archive identities for " + name)
+        if raw != name:
+            aliases[name].append(raw)
+        def race_date(row):
+            return datetime.strptime(row[1], "%m/%d/%Y")
+        races = sorted(races, key=lambda r: (race_date(r), int(r[0])), reverse=True)
+        numbers[name] = str(races[0][5])
+        records[name] = {
+            "rank": rank, "points": None, "races": starts, "wins": wins,
+            "top5": top5, "top10": top10, "avgFinish": average,
+            "laps": sum(int(r[7]) for r in races),
+            "lapsLed": sum(int(r[8]) for r in races),
+            "incidents": sum(int(r[9]) for r in races),
+            "results": [
+                {"raceId": r[0], "raceNumber": None, "track": r[2],
+                 "date": race_date(r).date().isoformat(), "start": int(r[6]),
+                 "finish": int(r[4]), "points": None, "lapsLed": int(r[8]),
+                 "incidents": int(r[9]), "status": None}
+                for r in races
+            ]
+        }
+    return records, numbers, aliases
+
+
 def hosted_profile_records(hlrn):
     """Build verified Hosted profile summaries from the shared Hosted snapshot."""
     hosted = (hlrn or {}).get("hosted") or {}
@@ -914,7 +968,13 @@ def main():
     teams_by_series = team_maps(hlrn)
     driver_rows_by_series = league_driver_maps(hlrn)
     irating_by_id, irating_by_name = latest_irating_maps(hlrn)
-    hosted_records, hosted_numbers, hosted_aliases = hosted_profile_records(hlrn)
+    if HOSTED_RESULTS_PATH.is_file():
+        archive = load_json(HOSTED_RESULTS_PATH)
+        league_names = [rec.get("name", "") for rec in profiles.get("drivers") or []
+                        if rec.get("series") in ("sunday", "monday")]
+        hosted_records, hosted_numbers, hosted_aliases = hosted_archive_records(hlrn, archive, league_names)
+    else:
+        hosted_records, hosted_numbers, hosted_aliases = hosted_profile_records(hlrn)
 
     grouped = defaultdict(dict)
     photo_slug_by_name = {}

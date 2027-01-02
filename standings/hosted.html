@@ -1030,6 +1030,7 @@ async function linkHostedDriverNames(key){
   // Make existing Hosted leaderboard driver links open their permanent HLRN profile.
   // The text-node linker below handles names that are not already wrapped in links.
   doc.querySelectorAll("a.driver-link, a[data-driver-name], #rankingsResults a").forEach(a=>{
+    if(key==="racing" && a.classList.contains("driver-link"))return; // All drivers have a verified Hosted modal.
     const label=String(a.dataset.driverName||a.textContent||"").trim();
     const key=label.toLowerCase().replace(/[^a-z0-9]/g,"");
     const rec=lookup.get(key);
@@ -1049,6 +1050,7 @@ async function linkHostedDriverNames(key){
       const target=event.target instanceof Element?event.target:event.target?.parentElement;
       const link=target?.closest("a.driver-link,a.hlrn-hosted-driver-photo-link,a[data-driver-name],#rankingsResults a");
       if(!link)return;
+      if(key==="racing" && link.classList.contains("driver-link"))return;
       const name=String(link.dataset.driverName||link.textContent||"").trim();
       const rec=lookup.get(name.toLowerCase().replace(/[^a-z0-9]/g,""));
       if(!name)return;
