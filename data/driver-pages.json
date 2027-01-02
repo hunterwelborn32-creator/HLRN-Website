@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:48:28Z",
+  "generatedAt": "2027-01-02T02:51:22Z",
   "count": 86,
   "drivers": [
     {
@@ -12,13 +12,16 @@
       "hasPhoto": false,
       "iRating": 1797,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "126021"
+        "sunday": "126021",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Rowdy"
+        "sunday": "Rowdy",
+        "hosted": null
       },
       "aliases": []
     },
@@ -31,13 +34,16 @@
       "hasPhoto": true,
       "iRating": 3054,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "116494"
+        "monday": "116494",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -50,16 +56,19 @@
       "hasPhoto": true,
       "iRating": 1795,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "63510",
-        "monday": "63510"
+        "monday": "63510",
+        "hosted": ""
       },
       "teams": {
         "sunday": "VRX",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -97,16 +106,19 @@
       "hasPhoto": true,
       "iRating": 5619,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "55842",
-        "monday": "55842"
+        "monday": "55842",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -119,13 +131,16 @@
       "hasPhoto": true,
       "iRating": 3366,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "98282"
+        "sunday": "98282",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "PrimeX"
+        "sunday": "PrimeX",
+        "hosted": null
       },
       "aliases": []
     },
@@ -138,16 +153,19 @@
       "hasPhoto": true,
       "iRating": 1640,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "109390",
-        "monday": "109390"
+        "monday": "109390",
+        "hosted": ""
       },
       "teams": {
         "sunday": "HLR",
-        "monday": "HLR"
+        "monday": "HLR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -160,16 +178,19 @@
       "hasPhoto": true,
       "iRating": 1536,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "112020",
-        "monday": "112020"
+        "monday": "112020",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": "HLR"
+        "monday": "HLR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -182,13 +203,16 @@
       "hasPhoto": true,
       "iRating": 4076,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "76649"
+        "sunday": "76649",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "VRX"
+        "sunday": "VRX",
+        "hosted": null
       },
       "aliases": []
     },
@@ -201,13 +225,16 @@
       "hasPhoto": true,
       "iRating": 2206,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "126849"
+        "sunday": "126849",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "LBS"
+        "sunday": "LBS",
+        "hosted": null
       },
       "aliases": []
     },
@@ -245,13 +272,16 @@
       "hasPhoto": true,
       "iRating": 4330,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "84782"
+        "monday": "84782",
+        "hosted": ""
       },
       "teams": {
-        "monday": "JSR"
+        "monday": "JSR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -264,13 +294,16 @@
       "hasPhoto": true,
       "iRating": 2342,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "101291"
+        "sunday": "101291",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Helix"
+        "sunday": "Helix",
+        "hosted": null
       },
       "aliases": []
     },
@@ -308,13 +341,16 @@
       "hasPhoto": true,
       "iRating": 3814,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "37043"
+        "sunday": "37043",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -349,13 +385,16 @@
       "hasPhoto": true,
       "iRating": 2012,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "126078"
+        "sunday": "126078",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Rowdy"
+        "sunday": "Rowdy",
+        "hosted": null
       },
       "aliases": []
     },
@@ -387,13 +426,16 @@
       "hasPhoto": true,
       "iRating": 2303,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "49145"
+        "monday": "49145",
+        "hosted": ""
       },
       "teams": {
-        "monday": "AWR"
+        "monday": "AWR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -406,16 +448,19 @@
       "hasPhoto": true,
       "iRating": 2238,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "118360",
-        "monday": "118360"
+        "monday": "118360",
+        "hosted": ""
       },
       "teams": {
         "sunday": "SMT",
-        "monday": "SMT Racing"
+        "monday": "SMT Racing",
+        "hosted": null
       },
       "aliases": []
     },
@@ -447,13 +492,16 @@
       "hasPhoto": true,
       "iRating": 1183,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "132261"
+        "sunday": "132261",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -466,13 +514,16 @@
       "hasPhoto": true,
       "iRating": 2441,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "71413"
+        "sunday": "71413",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -510,16 +561,19 @@
       "hasPhoto": true,
       "iRating": 5283,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "87070",
-        "monday": "87070"
+        "monday": "87070",
+        "hosted": ""
       },
       "teams": {
         "sunday": "Helix",
-        "monday": "JSR"
+        "monday": "JSR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -556,16 +610,19 @@
       "hasPhoto": true,
       "iRating": 1405,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "132994",
-        "monday": "132994"
+        "monday": "132994",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": "LBS"
+        "monday": "LBS",
+        "hosted": null
       },
       "aliases": []
     },
@@ -578,13 +635,16 @@
       "hasPhoto": true,
       "iRating": 4088,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "98668"
+        "monday": "98668",
+        "hosted": ""
       },
       "teams": {
-        "monday": "JSR"
+        "monday": "JSR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -597,16 +657,19 @@
       "hasPhoto": true,
       "iRating": 2638,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "103956",
-        "monday": "103956"
+        "monday": "103956",
+        "hosted": ""
       },
       "teams": {
         "sunday": "SMT",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -619,16 +682,19 @@
       "hasPhoto": true,
       "iRating": 2578,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "88906",
-        "monday": "88906"
+        "monday": "88906",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": "AWR"
+        "monday": "AWR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -641,13 +707,16 @@
       "hasPhoto": true,
       "iRating": 4187,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "34773"
+        "sunday": "34773",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "SMT"
+        "sunday": "SMT",
+        "hosted": null
       },
       "aliases": []
     },
@@ -660,13 +729,16 @@
       "hasPhoto": false,
       "iRating": 1716,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "57085"
+        "sunday": "57085",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -704,16 +776,19 @@
       "hasPhoto": true,
       "iRating": 1648,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "73693",
-        "monday": "73693"
+        "monday": "73693",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -726,13 +801,16 @@
       "hasPhoto": true,
       "iRating": 3467,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "115869"
+        "sunday": "115869",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "VRX"
+        "sunday": "VRX",
+        "hosted": null
       },
       "aliases": []
     },
@@ -745,13 +823,16 @@
       "hasPhoto": true,
       "iRating": 4131,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "48128"
+        "sunday": "48128",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "TWM"
+        "sunday": "TWM",
+        "hosted": null
       },
       "aliases": []
     },
@@ -764,16 +845,19 @@
       "hasPhoto": true,
       "iRating": 3519,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "62821",
-        "monday": "62821"
+        "monday": "62821",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -849,13 +933,16 @@
       "hasPhoto": true,
       "iRating": 1770,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "137810"
+        "monday": "137810",
+        "hosted": ""
       },
       "teams": {
-        "monday": "SMT Racing"
+        "monday": "SMT Racing",
+        "hosted": null
       },
       "aliases": []
     },
@@ -912,13 +999,16 @@
       "hasPhoto": false,
       "iRating": 2210,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "69977"
+        "monday": "69977",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -956,13 +1046,16 @@
       "hasPhoto": true,
       "iRating": 1995,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "109865"
+        "sunday": "109865",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Rowdy"
+        "sunday": "Rowdy",
+        "hosted": null
       },
       "aliases": []
     },
@@ -975,16 +1068,19 @@
       "hasPhoto": false,
       "iRating": 1470,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "141507",
-        "monday": "141507"
+        "monday": "141507",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1022,13 +1118,16 @@
       "hasPhoto": true,
       "iRating": 5159,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "9726"
+        "sunday": "9726",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "SMT"
+        "sunday": "SMT",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1060,13 +1159,16 @@
       "hasPhoto": true,
       "iRating": 1580,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "82788"
+        "sunday": "82788",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Helix"
+        "sunday": "Helix",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1079,13 +1181,16 @@
       "hasPhoto": true,
       "iRating": 4869,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "76958"
+        "monday": "76958",
+        "hosted": ""
       },
       "teams": {
-        "monday": "JSR"
+        "monday": "JSR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1098,16 +1203,19 @@
       "hasPhoto": true,
       "iRating": 4131,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "139594",
-        "monday": "139594"
+        "monday": "139594",
+        "hosted": ""
       },
       "teams": {
         "sunday": "LBS",
-        "monday": "LBS"
+        "monday": "LBS",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1120,13 +1228,16 @@
       "hasPhoto": false,
       "iRating": 3256,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "114101"
+        "monday": "114101",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1139,16 +1250,19 @@
       "hasPhoto": true,
       "iRating": 6307,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "66005",
-        "monday": "66005"
+        "monday": "66005",
+        "hosted": ""
       },
       "teams": {
         "sunday": "VRX",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1161,16 +1275,19 @@
       "hasPhoto": true,
       "iRating": 1633,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "106245",
-        "monday": "106245"
+        "monday": "106245",
+        "hosted": ""
       },
       "teams": {
         "sunday": "PrimeX",
-        "monday": "AWR"
+        "monday": "AWR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1203,18 +1320,21 @@
       "name": "Larry Fairman2",
       "slug": "larry-fairman2",
       "url": "/drivers/larry-fairman2/",
-      "number": "—",
+      "number": "18",
       "photoSlug": "",
       "hasPhoto": false,
       "iRating": 1872,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "71443"
+        "sunday": "71443",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1227,16 +1347,19 @@
       "hasPhoto": true,
       "iRating": 3069,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "116507",
-        "monday": "116507"
+        "monday": "116507",
+        "hosted": ""
       },
       "teams": {
         "sunday": "TWM",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1249,13 +1372,16 @@
       "hasPhoto": true,
       "iRating": 810,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "140056"
+        "sunday": "140056",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Rowdy"
+        "sunday": "Rowdy",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1268,13 +1394,16 @@
       "hasPhoto": false,
       "iRating": 4684,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "69907"
+        "monday": "69907",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1287,13 +1416,16 @@
       "hasPhoto": false,
       "iRating": 776,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "108633"
+        "monday": "108633",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1328,16 +1460,19 @@
       "hasPhoto": true,
       "iRating": 1296,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "115120",
-        "monday": "115120"
+        "monday": "115120",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": "SMT Racing"
+        "monday": "SMT Racing",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1350,16 +1485,19 @@
       "hasPhoto": false,
       "iRating": 1383,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "122861",
-        "monday": "122861"
+        "monday": "122861",
+        "hosted": ""
       },
       "teams": {
         "sunday": "GEN X",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1372,13 +1510,16 @@
       "hasPhoto": true,
       "iRating": 1355,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "74901"
+        "sunday": "74901",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1391,13 +1532,16 @@
       "hasPhoto": true,
       "iRating": 2169,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "101093"
+        "sunday": "101093",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "PrimeX"
+        "sunday": "PrimeX",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1410,13 +1554,16 @@
       "hasPhoto": true,
       "iRating": 1131,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "101290"
+        "monday": "101290",
+        "hosted": ""
       },
       "teams": {
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1429,13 +1576,16 @@
       "hasPhoto": true,
       "iRating": 1814,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "127180"
+        "sunday": "127180",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Helix"
+        "sunday": "Helix",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1492,13 +1642,16 @@
       "hasPhoto": true,
       "iRating": 2288,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "38810"
+        "sunday": "38810",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "TWM"
+        "sunday": "TWM",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1511,16 +1664,19 @@
       "hasPhoto": true,
       "iRating": 1466,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "114989",
-        "monday": "114989"
+        "monday": "114989",
+        "hosted": ""
       },
       "teams": {
         "sunday": "HLR",
-        "monday": null
+        "monday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1533,16 +1689,19 @@
       "hasPhoto": true,
       "iRating": 900,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "137126",
-        "monday": "137126"
+        "monday": "137126",
+        "hosted": ""
       },
       "teams": {
         "sunday": "TWM",
-        "monday": "SMT Racing"
+        "monday": "SMT Racing",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1580,13 +1739,16 @@
       "hasPhoto": true,
       "iRating": 1807,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "130000"
+        "sunday": "130000",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "DHR"
+        "sunday": "DHR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1599,16 +1761,19 @@
       "hasPhoto": true,
       "iRating": 1091,
       "series": [
+        "hosted",
         "monday",
         "sunday"
       ],
       "ids": {
         "sunday": "118777",
-        "monday": "118777"
+        "monday": "118777",
+        "hosted": ""
       },
       "teams": {
         "sunday": null,
-        "monday": "SMT Racing"
+        "monday": "SMT Racing",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1643,13 +1808,16 @@
       "hasPhoto": false,
       "iRating": 3731,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "110198"
+        "sunday": "110198",
+        "hosted": ""
       },
       "teams": {
-        "sunday": null
+        "sunday": null,
+        "hosted": null
       },
       "aliases": []
     },
@@ -1662,13 +1830,16 @@
       "hasPhoto": true,
       "iRating": 3962,
       "series": [
+        "hosted",
         "monday"
       ],
       "ids": {
-        "monday": "10188"
+        "monday": "10188",
+        "hosted": ""
       },
       "teams": {
-        "monday": "JSR"
+        "monday": "JSR",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1703,13 +1874,16 @@
       "hasPhoto": false,
       "iRating": 1797,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "125222"
+        "sunday": "125222",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "Rowdy"
+        "sunday": "Rowdy",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1722,13 +1896,16 @@
       "hasPhoto": true,
       "iRating": 2927,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "65049"
+        "sunday": "65049",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "VRX"
+        "sunday": "VRX",
+        "hosted": null
       },
       "aliases": []
     },
@@ -1760,13 +1937,16 @@
       "hasPhoto": false,
       "iRating": 2573,
       "series": [
+        "hosted",
         "sunday"
       ],
       "ids": {
-        "sunday": "107035"
+        "sunday": "107035",
+        "hosted": ""
       },
       "teams": {
-        "sunday": "TWM"
+        "sunday": "TWM",
+        "hosted": null
       },
       "aliases": []
     },
