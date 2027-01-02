@@ -5,8 +5,10 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {fetchDriverSheet,verifyArchive,verifiedHosted} from './hosted-verified.mjs';
 
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../data/hlrn.json');
+const HOSTED_OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../data/hosted-results.json');
 const METRICS_OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../data/results-race-metrics.json');
 export const LEAGUES = ['sunday', 'monday'];
 export const ACTIONS = ['drivers', 'teams', 'results'];
@@ -876,7 +878,8 @@ export async function sync({
   endpoint = process.env.HLRN_LEAGUE_WEBAPP_URL,
   hostedEndpoint = process.env.HLRN_HOSTED_WEBAPP_URL,
   output = OUT,
-  metricsOutput = METRICS_OUT
+  metricsOutput = METRICS_OUT,
+  hostedOutput = HOSTED_OUT
 } = {}) {
   if (!endpoint) throw new Error('Set HLRN_LEAGUE_WEBAPP_URL to your working League /exec URL.');
 
@@ -990,14 +993,27 @@ export async function sync({
   }
 
   let hosted = old.hosted ?? null;
+  let archiveChanged=false;
   if (hostedEndpoint) {
     try {
       const url = hostedDataRequestUrl(hostedEndpoint);
       let refreshedHosted = validateHosted(await request(url, 'hosted/data', {}, 90000));
       console.log('Hosted source latest:', hostedRaceIdentity(refreshedHosted));
       console.log('Hosted published latest:', hostedRaceIdentity(old?.hosted));
-      refreshedHosted = reconcileHostedHistory(old?.hosted, refreshedHosted);
-      assertHostedNotRegressed(old?.hosted, refreshedHosted);
+      // Recompute from the complete, independent DRIVER DATA finishing table.
+      // The API's winner/featured ranking lists may hide or incorrectly promote finishers.
+      const priorArchive=JSON.parse(await readFile(hostedOutput,'utf8'));
+      const archive=await fetchDriverSheet();
+      const audited=verifyArchive(priorArchive,archive);
+      refreshedHosted=verifiedHosted(refreshedHosted,archive,old?.hosted);
+      // Keep the audited row snapshot stable if the upstream data has not changed.
+      const normalized={...archive,rows:audited.rows};
+      archiveChanged=JSON.stringify(priorArchive)!==JSON.stringify(normalized);
+      if(archiveChanged){
+        const tmp=hostedOutput+'.tmp';
+        await writeFile(tmp,JSON.stringify(normalized)+'\n','utf8');
+        await rename(tmp,hostedOutput);
+      }
       const profileRatings = await requestHostedProfileRatings(hostedEndpoint, refreshedHosted.rankings);
       refreshedHosted.driverRatings = {
         ...(refreshedHosted.driverRatings || {}),
@@ -1027,7 +1043,7 @@ export async function sync({
     .sort((a,b)=>String(a.league).localeCompare(String(b.league))||(num(a.raceNumber)??999)-(num(b.raceNumber)??999)||String(a.raceId).localeCompare(String(b.raceId)));
   const metricsChanged = JSON.stringify(oldMetrics?.races||[]) !== JSON.stringify(metricRaces);
 
-  if (!dataChanged && !metricsChanged) {
+  if (!dataChanged && !metricsChanged && !archiveChanged) {
     console.log('No data or race-intelligence changes; prior snapshots kept.');
     return false;
   }

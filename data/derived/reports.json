@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:35:35.507Z",
+  "generatedAt": "2027-01-02T02:44:53.593Z",
   "reports": [
     {
       "key": "monday:396332",
@@ -1001,7 +1001,7 @@
       "raceId": "latest",
       "raceNumber": null,
       "track": "Talladega Superspeedway",
-      "date": "2026-12-13T00:00:00.000Z",
+      "date": "2026-12-13T05:00:00.000Z",
       "winner": {
         "name": "Thadeeus Freel Jr.",
         "id": "thadeeus-freel-jr"
